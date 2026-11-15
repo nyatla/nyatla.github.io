@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "it-2026-istat-it-limiti-adm-rev1",
   "sourceArchive": "it-2026-istat-it-limiti-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/it-2026-istat-it-limiti-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "italy_istat_2026.giswordbook",
         "size": 87112,
-        "sha256": "3bc975084bf3fc5a389dab40519f2234ca9c29338fac45f312c5c64f2b3396d4"
+        "sha256": "3bc975084bf3fc5a389dab40519f2234ca9c29338fac45f312c5c64f2b3396d4",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "italy_istat_2026.en.giswordbook",
+        "size": 85681,
+        "sha256": "1d97b70dc7b5d3c1f659232b7f949b96271496d2b05f2faa5002a08b130bae70"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "italy_istat_2026.names.csv",
       "size": 540389,
       "sha256": "c54f076e065341fa6e6140927a7b431f7f9fbf22623c9103111399ac2d1e1204"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 10535,
+        "sha256": "40bf0f0b70b779e8d3bceba63ca816bb8330e8546838ecea729f722fc7dd3038"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "italy_istat_2026.en.names.csv",
+        "size": 913565,
+        "sha256": "d246b4d31a8baf1fd9bce1d29b2fa0d0e99fa05d6cb1b34a08064978cd95b169"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

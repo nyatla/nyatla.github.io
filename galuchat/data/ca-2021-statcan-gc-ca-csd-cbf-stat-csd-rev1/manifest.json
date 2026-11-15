@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "ca-2021-statcan-gc-ca-csd-cbf-stat-csd-rev1",
   "sourceArchive": "ca-2021-statcan-gc-ca-csd-cbf-stat-csd-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/ca-2021-statcan-gc-ca-csd-cbf-stat-csd-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "statcan-csd-2021.giswordbook",
         "size": 113114,
-        "sha256": "edd4c2b15951ef270e6687d8cdb420792fa6a95adaae9217245272429c397365"
+        "sha256": "edd4c2b15951ef270e6687d8cdb420792fa6a95adaae9217245272429c397365",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "statcan-csd-2021.en.giswordbook",
+        "size": 112240,
+        "sha256": "ef99ac951c43b8b79c76ba4c799e71aed06d9a90a1f5e56e7f1600637156ddff"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "statcan-csd-2021.names.csv",
       "size": 342514,
       "sha256": "627f61876057b025361188a3d2cd650e359e7b39817aa2a60817a4aae28794f4"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 10937,
+        "sha256": "d57a780fa41c2f479c15a755f0d515f21216860790de049b4c7507fb4532715a"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "statcan-csd-2021.en.names.csv",
+        "size": 716762,
+        "sha256": "9df2eec0bb09153bb95aa4ba9e504b8db71775363cb30da2975f709ab12e4f06"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

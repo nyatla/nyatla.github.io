@@ -1,0 +1,362 @@
+wordbook_code,source_country,source_county,source_lad,en_country,en_county,en_lad,rule_id,adoption
+1,England,,Hartlepool,England,,Hartlepool,retain-source-english-ascii-v1,source-english
+2,England,,Middlesbrough,England,,Middlesbrough,retain-source-english-ascii-v1,source-english
+3,England,,Redcar and Cleveland,England,,Redcar and Cleveland,retain-source-english-ascii-v1,source-english
+4,England,,Stockton-on-Tees,England,,Stockton-on-Tees,retain-source-english-ascii-v1,source-english
+5,England,,Darlington,England,,Darlington,retain-source-english-ascii-v1,source-english
+6,England,,Halton,England,,Halton,retain-source-english-ascii-v1,source-english
+7,England,,Warrington,England,,Warrington,retain-source-english-ascii-v1,source-english
+8,England,,Blackburn with Darwen,England,,Blackburn with Darwen,retain-source-english-ascii-v1,source-english
+9,England,,Blackpool,England,,Blackpool,retain-source-english-ascii-v1,source-english
+10,England,,"Kingston upon Hull, City of",England,,"Kingston upon Hull, City of",retain-source-english-ascii-v1,source-english
+11,England,,East Riding of Yorkshire,England,,East Riding of Yorkshire,retain-source-english-ascii-v1,source-english
+12,England,,North East Lincolnshire,England,,North East Lincolnshire,retain-source-english-ascii-v1,source-english
+13,England,,North Lincolnshire,England,,North Lincolnshire,retain-source-english-ascii-v1,source-english
+14,England,,York,England,,York,retain-source-english-ascii-v1,source-english
+15,England,,Derby,England,,Derby,retain-source-english-ascii-v1,source-english
+16,England,,Leicester,England,,Leicester,retain-source-english-ascii-v1,source-english
+17,England,,Rutland,England,,Rutland,retain-source-english-ascii-v1,source-english
+18,England,,Nottingham,England,,Nottingham,retain-source-english-ascii-v1,source-english
+19,England,,"Herefordshire, County of",England,,"Herefordshire, County of",retain-source-english-ascii-v1,source-english
+20,England,,Telford and Wrekin,England,,Telford and Wrekin,retain-source-english-ascii-v1,source-english
+21,England,,Stoke-on-Trent,England,,Stoke-on-Trent,retain-source-english-ascii-v1,source-english
+22,England,,Bath and North East Somerset,England,,Bath and North East Somerset,retain-source-english-ascii-v1,source-english
+23,England,,"Bristol, City of",England,,"Bristol, City of",retain-source-english-ascii-v1,source-english
+24,England,,North Somerset,England,,North Somerset,retain-source-english-ascii-v1,source-english
+25,England,,South Gloucestershire,England,,South Gloucestershire,retain-source-english-ascii-v1,source-english
+26,England,,Plymouth,England,,Plymouth,retain-source-english-ascii-v1,source-english
+27,England,,Torbay,England,,Torbay,retain-source-english-ascii-v1,source-english
+28,England,,Swindon,England,,Swindon,retain-source-english-ascii-v1,source-english
+29,England,,Peterborough,England,,Peterborough,retain-source-english-ascii-v1,source-english
+30,England,,Luton,England,,Luton,retain-source-english-ascii-v1,source-english
+31,England,,Southend-on-Sea,England,,Southend-on-Sea,retain-source-english-ascii-v1,source-english
+32,England,,Thurrock,England,,Thurrock,retain-source-english-ascii-v1,source-english
+33,England,,Medway,England,,Medway,retain-source-english-ascii-v1,source-english
+34,England,,Bracknell Forest,England,,Bracknell Forest,retain-source-english-ascii-v1,source-english
+35,England,,West Berkshire,England,,West Berkshire,retain-source-english-ascii-v1,source-english
+36,England,,Reading,England,,Reading,retain-source-english-ascii-v1,source-english
+37,England,,Slough,England,,Slough,retain-source-english-ascii-v1,source-english
+38,England,,Windsor and Maidenhead,England,,Windsor and Maidenhead,retain-source-english-ascii-v1,source-english
+39,England,,Wokingham,England,,Wokingham,retain-source-english-ascii-v1,source-english
+40,England,,Milton Keynes,England,,Milton Keynes,retain-source-english-ascii-v1,source-english
+41,England,,Brighton and Hove,England,,Brighton and Hove,retain-source-english-ascii-v1,source-english
+42,England,,Portsmouth,England,,Portsmouth,retain-source-english-ascii-v1,source-english
+43,England,,Southampton,England,,Southampton,retain-source-english-ascii-v1,source-english
+44,England,,Isle of Wight,England,,Isle of Wight,retain-source-english-ascii-v1,source-english
+45,England,,County Durham,England,,County Durham,retain-source-english-ascii-v1,source-english
+46,England,,Cheshire East,England,,Cheshire East,retain-source-english-ascii-v1,source-english
+47,England,,Cheshire West and Chester,England,,Cheshire West and Chester,retain-source-english-ascii-v1,source-english
+48,England,,Shropshire,England,,Shropshire,retain-source-english-ascii-v1,source-english
+49,England,,Cornwall,England,,Cornwall,retain-source-english-ascii-v1,source-english
+50,England,,Isles of Scilly,England,,Isles of Scilly,retain-source-english-ascii-v1,source-english
+51,England,,Wiltshire,England,,Wiltshire,retain-source-english-ascii-v1,source-english
+52,England,,Bedford,England,,Bedford,retain-source-english-ascii-v1,source-english
+53,England,,Central Bedfordshire,England,,Central Bedfordshire,retain-source-english-ascii-v1,source-english
+54,England,,Northumberland,England,,Northumberland,retain-source-english-ascii-v1,source-english
+55,England,,"Bournemouth, Christchurch and Poole",England,,"Bournemouth, Christchurch and Poole",retain-source-english-ascii-v1,source-english
+56,England,,Dorset,England,,Dorset,retain-source-english-ascii-v1,source-english
+57,England,,Buckinghamshire,England,,Buckinghamshire,retain-source-english-ascii-v1,source-english
+58,England,,North Northamptonshire,England,,North Northamptonshire,retain-source-english-ascii-v1,source-english
+59,England,,West Northamptonshire,England,,West Northamptonshire,retain-source-english-ascii-v1,source-english
+60,England,,Cumberland,England,,Cumberland,retain-source-english-ascii-v1,source-english
+61,England,,Westmorland and Furness,England,,Westmorland and Furness,retain-source-english-ascii-v1,source-english
+62,England,,North Yorkshire,England,,North Yorkshire,retain-source-english-ascii-v1,source-english
+63,England,,Somerset,England,,Somerset,retain-source-english-ascii-v1,source-english
+64,England,Cambridgeshire,Cambridge,England,Cambridgeshire,Cambridge,retain-source-english-ascii-v1,source-english
+65,England,Cambridgeshire,East Cambridgeshire,England,Cambridgeshire,East Cambridgeshire,retain-source-english-ascii-v1,source-english
+66,England,Cambridgeshire,Fenland,England,Cambridgeshire,Fenland,retain-source-english-ascii-v1,source-english
+67,England,Cambridgeshire,Huntingdonshire,England,Cambridgeshire,Huntingdonshire,retain-source-english-ascii-v1,source-english
+68,England,Cambridgeshire,South Cambridgeshire,England,Cambridgeshire,South Cambridgeshire,retain-source-english-ascii-v1,source-english
+69,England,Derbyshire,Amber Valley,England,Derbyshire,Amber Valley,retain-source-english-ascii-v1,source-english
+70,England,Derbyshire,Bolsover,England,Derbyshire,Bolsover,retain-source-english-ascii-v1,source-english
+71,England,Derbyshire,Chesterfield,England,Derbyshire,Chesterfield,retain-source-english-ascii-v1,source-english
+72,England,Derbyshire,Derbyshire Dales,England,Derbyshire,Derbyshire Dales,retain-source-english-ascii-v1,source-english
+73,England,Derbyshire,Erewash,England,Derbyshire,Erewash,retain-source-english-ascii-v1,source-english
+74,England,Derbyshire,High Peak,England,Derbyshire,High Peak,retain-source-english-ascii-v1,source-english
+75,England,Derbyshire,North East Derbyshire,England,Derbyshire,North East Derbyshire,retain-source-english-ascii-v1,source-english
+76,England,Derbyshire,South Derbyshire,England,Derbyshire,South Derbyshire,retain-source-english-ascii-v1,source-english
+77,England,Devon,East Devon,England,Devon,East Devon,retain-source-english-ascii-v1,source-english
+78,England,Devon,Exeter,England,Devon,Exeter,retain-source-english-ascii-v1,source-english
+79,England,Devon,Mid Devon,England,Devon,Mid Devon,retain-source-english-ascii-v1,source-english
+80,England,Devon,North Devon,England,Devon,North Devon,retain-source-english-ascii-v1,source-english
+81,England,Devon,South Hams,England,Devon,South Hams,retain-source-english-ascii-v1,source-english
+82,England,Devon,Teignbridge,England,Devon,Teignbridge,retain-source-english-ascii-v1,source-english
+83,England,Devon,Torridge,England,Devon,Torridge,retain-source-english-ascii-v1,source-english
+84,England,Devon,West Devon,England,Devon,West Devon,retain-source-english-ascii-v1,source-english
+85,England,East Sussex,Eastbourne,England,East Sussex,Eastbourne,retain-source-english-ascii-v1,source-english
+86,England,East Sussex,Hastings,England,East Sussex,Hastings,retain-source-english-ascii-v1,source-english
+87,England,East Sussex,Lewes,England,East Sussex,Lewes,retain-source-english-ascii-v1,source-english
+88,England,East Sussex,Rother,England,East Sussex,Rother,retain-source-english-ascii-v1,source-english
+89,England,East Sussex,Wealden,England,East Sussex,Wealden,retain-source-english-ascii-v1,source-english
+90,England,Essex,Basildon,England,Essex,Basildon,retain-source-english-ascii-v1,source-english
+91,England,Essex,Braintree,England,Essex,Braintree,retain-source-english-ascii-v1,source-english
+92,England,Essex,Brentwood,England,Essex,Brentwood,retain-source-english-ascii-v1,source-english
+93,England,Essex,Castle Point,England,Essex,Castle Point,retain-source-english-ascii-v1,source-english
+94,England,Essex,Chelmsford,England,Essex,Chelmsford,retain-source-english-ascii-v1,source-english
+95,England,Essex,Colchester,England,Essex,Colchester,retain-source-english-ascii-v1,source-english
+96,England,Essex,Epping Forest,England,Essex,Epping Forest,retain-source-english-ascii-v1,source-english
+97,England,Essex,Harlow,England,Essex,Harlow,retain-source-english-ascii-v1,source-english
+98,England,Essex,Maldon,England,Essex,Maldon,retain-source-english-ascii-v1,source-english
+99,England,Essex,Rochford,England,Essex,Rochford,retain-source-english-ascii-v1,source-english
+100,England,Essex,Tendring,England,Essex,Tendring,retain-source-english-ascii-v1,source-english
+101,England,Essex,Uttlesford,England,Essex,Uttlesford,retain-source-english-ascii-v1,source-english
+102,England,Gloucestershire,Cheltenham,England,Gloucestershire,Cheltenham,retain-source-english-ascii-v1,source-english
+103,England,Gloucestershire,Cotswold,England,Gloucestershire,Cotswold,retain-source-english-ascii-v1,source-english
+104,England,Gloucestershire,Forest of Dean,England,Gloucestershire,Forest of Dean,retain-source-english-ascii-v1,source-english
+105,England,Gloucestershire,Gloucester,England,Gloucestershire,Gloucester,retain-source-english-ascii-v1,source-english
+106,England,Gloucestershire,Stroud,England,Gloucestershire,Stroud,retain-source-english-ascii-v1,source-english
+107,England,Gloucestershire,Tewkesbury,England,Gloucestershire,Tewkesbury,retain-source-english-ascii-v1,source-english
+108,England,Hampshire,Basingstoke and Deane,England,Hampshire,Basingstoke and Deane,retain-source-english-ascii-v1,source-english
+109,England,Hampshire,East Hampshire,England,Hampshire,East Hampshire,retain-source-english-ascii-v1,source-english
+110,England,Hampshire,Eastleigh,England,Hampshire,Eastleigh,retain-source-english-ascii-v1,source-english
+111,England,Hampshire,Fareham,England,Hampshire,Fareham,retain-source-english-ascii-v1,source-english
+112,England,Hampshire,Gosport,England,Hampshire,Gosport,retain-source-english-ascii-v1,source-english
+113,England,Hampshire,Hart,England,Hampshire,Hart,retain-source-english-ascii-v1,source-english
+114,England,Hampshire,Havant,England,Hampshire,Havant,retain-source-english-ascii-v1,source-english
+115,England,Hampshire,New Forest,England,Hampshire,New Forest,retain-source-english-ascii-v1,source-english
+116,England,Hampshire,Rushmoor,England,Hampshire,Rushmoor,retain-source-english-ascii-v1,source-english
+117,England,Hampshire,Test Valley,England,Hampshire,Test Valley,retain-source-english-ascii-v1,source-english
+118,England,Hampshire,Winchester,England,Hampshire,Winchester,retain-source-english-ascii-v1,source-english
+119,England,Hertfordshire,Broxbourne,England,Hertfordshire,Broxbourne,retain-source-english-ascii-v1,source-english
+120,England,Hertfordshire,Dacorum,England,Hertfordshire,Dacorum,retain-source-english-ascii-v1,source-english
+121,England,Hertfordshire,Hertsmere,England,Hertfordshire,Hertsmere,retain-source-english-ascii-v1,source-english
+122,England,Hertfordshire,North Hertfordshire,England,Hertfordshire,North Hertfordshire,retain-source-english-ascii-v1,source-english
+123,England,Hertfordshire,Three Rivers,England,Hertfordshire,Three Rivers,retain-source-english-ascii-v1,source-english
+124,England,Hertfordshire,Watford,England,Hertfordshire,Watford,retain-source-english-ascii-v1,source-english
+125,England,Kent,Ashford,England,Kent,Ashford,retain-source-english-ascii-v1,source-english
+126,England,Kent,Canterbury,England,Kent,Canterbury,retain-source-english-ascii-v1,source-english
+127,England,Kent,Dartford,England,Kent,Dartford,retain-source-english-ascii-v1,source-english
+128,England,Kent,Dover,England,Kent,Dover,retain-source-english-ascii-v1,source-english
+129,England,Kent,Gravesham,England,Kent,Gravesham,retain-source-english-ascii-v1,source-english
+130,England,Kent,Maidstone,England,Kent,Maidstone,retain-source-english-ascii-v1,source-english
+131,England,Kent,Sevenoaks,England,Kent,Sevenoaks,retain-source-english-ascii-v1,source-english
+132,England,Kent,Folkestone and Hythe,England,Kent,Folkestone and Hythe,retain-source-english-ascii-v1,source-english
+133,England,Kent,Swale,England,Kent,Swale,retain-source-english-ascii-v1,source-english
+134,England,Kent,Thanet,England,Kent,Thanet,retain-source-english-ascii-v1,source-english
+135,England,Kent,Tonbridge and Malling,England,Kent,Tonbridge and Malling,retain-source-english-ascii-v1,source-english
+136,England,Kent,Tunbridge Wells,England,Kent,Tunbridge Wells,retain-source-english-ascii-v1,source-english
+137,England,Lancashire,Burnley,England,Lancashire,Burnley,retain-source-english-ascii-v1,source-english
+138,England,Lancashire,Chorley,England,Lancashire,Chorley,retain-source-english-ascii-v1,source-english
+139,England,Lancashire,Fylde,England,Lancashire,Fylde,retain-source-english-ascii-v1,source-english
+140,England,Lancashire,Hyndburn,England,Lancashire,Hyndburn,retain-source-english-ascii-v1,source-english
+141,England,Lancashire,Lancaster,England,Lancashire,Lancaster,retain-source-english-ascii-v1,source-english
+142,England,Lancashire,Pendle,England,Lancashire,Pendle,retain-source-english-ascii-v1,source-english
+143,England,Lancashire,Preston,England,Lancashire,Preston,retain-source-english-ascii-v1,source-english
+144,England,Lancashire,Ribble Valley,England,Lancashire,Ribble Valley,retain-source-english-ascii-v1,source-english
+145,England,Lancashire,Rossendale,England,Lancashire,Rossendale,retain-source-english-ascii-v1,source-english
+146,England,Lancashire,South Ribble,England,Lancashire,South Ribble,retain-source-english-ascii-v1,source-english
+147,England,Lancashire,West Lancashire,England,Lancashire,West Lancashire,retain-source-english-ascii-v1,source-english
+148,England,Lancashire,Wyre,England,Lancashire,Wyre,retain-source-english-ascii-v1,source-english
+149,England,Leicestershire,Blaby,England,Leicestershire,Blaby,retain-source-english-ascii-v1,source-english
+150,England,Leicestershire,Charnwood,England,Leicestershire,Charnwood,retain-source-english-ascii-v1,source-english
+151,England,Leicestershire,Harborough,England,Leicestershire,Harborough,retain-source-english-ascii-v1,source-english
+152,England,Leicestershire,Hinckley and Bosworth,England,Leicestershire,Hinckley and Bosworth,retain-source-english-ascii-v1,source-english
+153,England,Leicestershire,Melton,England,Leicestershire,Melton,retain-source-english-ascii-v1,source-english
+154,England,Leicestershire,North West Leicestershire,England,Leicestershire,North West Leicestershire,retain-source-english-ascii-v1,source-english
+155,England,Leicestershire,Oadby and Wigston,England,Leicestershire,Oadby and Wigston,retain-source-english-ascii-v1,source-english
+156,England,Lincolnshire,Boston,England,Lincolnshire,Boston,retain-source-english-ascii-v1,source-english
+157,England,Lincolnshire,East Lindsey,England,Lincolnshire,East Lindsey,retain-source-english-ascii-v1,source-english
+158,England,Lincolnshire,Lincoln,England,Lincolnshire,Lincoln,retain-source-english-ascii-v1,source-english
+159,England,Lincolnshire,North Kesteven,England,Lincolnshire,North Kesteven,retain-source-english-ascii-v1,source-english
+160,England,Lincolnshire,South Holland,England,Lincolnshire,South Holland,retain-source-english-ascii-v1,source-english
+161,England,Lincolnshire,South Kesteven,England,Lincolnshire,South Kesteven,retain-source-english-ascii-v1,source-english
+162,England,Lincolnshire,West Lindsey,England,Lincolnshire,West Lindsey,retain-source-english-ascii-v1,source-english
+163,England,Norfolk,Breckland,England,Norfolk,Breckland,retain-source-english-ascii-v1,source-english
+164,England,Norfolk,Broadland,England,Norfolk,Broadland,retain-source-english-ascii-v1,source-english
+165,England,Norfolk,Great Yarmouth,England,Norfolk,Great Yarmouth,retain-source-english-ascii-v1,source-english
+166,England,Norfolk,King's Lynn and West Norfolk,England,Norfolk,King's Lynn and West Norfolk,retain-source-english-ascii-v1,source-english
+167,England,Norfolk,North Norfolk,England,Norfolk,North Norfolk,retain-source-english-ascii-v1,source-english
+168,England,Norfolk,Norwich,England,Norfolk,Norwich,retain-source-english-ascii-v1,source-english
+169,England,Norfolk,South Norfolk,England,Norfolk,South Norfolk,retain-source-english-ascii-v1,source-english
+170,England,Nottinghamshire,Ashfield,England,Nottinghamshire,Ashfield,retain-source-english-ascii-v1,source-english
+171,England,Nottinghamshire,Bassetlaw,England,Nottinghamshire,Bassetlaw,retain-source-english-ascii-v1,source-english
+172,England,Nottinghamshire,Broxtowe,England,Nottinghamshire,Broxtowe,retain-source-english-ascii-v1,source-english
+173,England,Nottinghamshire,Gedling,England,Nottinghamshire,Gedling,retain-source-english-ascii-v1,source-english
+174,England,Nottinghamshire,Mansfield,England,Nottinghamshire,Mansfield,retain-source-english-ascii-v1,source-english
+175,England,Nottinghamshire,Newark and Sherwood,England,Nottinghamshire,Newark and Sherwood,retain-source-english-ascii-v1,source-english
+176,England,Nottinghamshire,Rushcliffe,England,Nottinghamshire,Rushcliffe,retain-source-english-ascii-v1,source-english
+177,England,Oxfordshire,Cherwell,England,Oxfordshire,Cherwell,retain-source-english-ascii-v1,source-english
+178,England,Oxfordshire,Oxford,England,Oxfordshire,Oxford,retain-source-english-ascii-v1,source-english
+179,England,Oxfordshire,South Oxfordshire,England,Oxfordshire,South Oxfordshire,retain-source-english-ascii-v1,source-english
+180,England,Oxfordshire,Vale of White Horse,England,Oxfordshire,Vale of White Horse,retain-source-english-ascii-v1,source-english
+181,England,Oxfordshire,West Oxfordshire,England,Oxfordshire,West Oxfordshire,retain-source-english-ascii-v1,source-english
+182,England,Staffordshire,Cannock Chase,England,Staffordshire,Cannock Chase,retain-source-english-ascii-v1,source-english
+183,England,Staffordshire,East Staffordshire,England,Staffordshire,East Staffordshire,retain-source-english-ascii-v1,source-english
+184,England,Staffordshire,Lichfield,England,Staffordshire,Lichfield,retain-source-english-ascii-v1,source-english
+185,England,Staffordshire,Newcastle-under-Lyme,England,Staffordshire,Newcastle-under-Lyme,retain-source-english-ascii-v1,source-english
+186,England,Staffordshire,South Staffordshire,England,Staffordshire,South Staffordshire,retain-source-english-ascii-v1,source-english
+187,England,Staffordshire,Stafford,England,Staffordshire,Stafford,retain-source-english-ascii-v1,source-english
+188,England,Staffordshire,Staffordshire Moorlands,England,Staffordshire,Staffordshire Moorlands,retain-source-english-ascii-v1,source-english
+189,England,Staffordshire,Tamworth,England,Staffordshire,Tamworth,retain-source-english-ascii-v1,source-english
+190,England,Suffolk,Babergh,England,Suffolk,Babergh,retain-source-english-ascii-v1,source-english
+191,England,Suffolk,Ipswich,England,Suffolk,Ipswich,retain-source-english-ascii-v1,source-english
+192,England,Suffolk,Mid Suffolk,England,Suffolk,Mid Suffolk,retain-source-english-ascii-v1,source-english
+193,England,Surrey,Elmbridge,England,Surrey,Elmbridge,retain-source-english-ascii-v1,source-english
+194,England,Surrey,Epsom and Ewell,England,Surrey,Epsom and Ewell,retain-source-english-ascii-v1,source-english
+195,England,Surrey,Guildford,England,Surrey,Guildford,retain-source-english-ascii-v1,source-english
+196,England,Surrey,Mole Valley,England,Surrey,Mole Valley,retain-source-english-ascii-v1,source-english
+197,England,Surrey,Reigate and Banstead,England,Surrey,Reigate and Banstead,retain-source-english-ascii-v1,source-english
+198,England,Surrey,Runnymede,England,Surrey,Runnymede,retain-source-english-ascii-v1,source-english
+199,England,Surrey,Spelthorne,England,Surrey,Spelthorne,retain-source-english-ascii-v1,source-english
+200,England,Surrey,Surrey Heath,England,Surrey,Surrey Heath,retain-source-english-ascii-v1,source-english
+201,England,Surrey,Tandridge,England,Surrey,Tandridge,retain-source-english-ascii-v1,source-english
+202,England,Surrey,Waverley,England,Surrey,Waverley,retain-source-english-ascii-v1,source-english
+203,England,Surrey,Woking,England,Surrey,Woking,retain-source-english-ascii-v1,source-english
+204,England,Warwickshire,North Warwickshire,England,Warwickshire,North Warwickshire,retain-source-english-ascii-v1,source-english
+205,England,Warwickshire,Nuneaton and Bedworth,England,Warwickshire,Nuneaton and Bedworth,retain-source-english-ascii-v1,source-english
+206,England,Warwickshire,Rugby,England,Warwickshire,Rugby,retain-source-english-ascii-v1,source-english
+207,England,Warwickshire,Stratford-on-Avon,England,Warwickshire,Stratford-on-Avon,retain-source-english-ascii-v1,source-english
+208,England,Warwickshire,Warwick,England,Warwickshire,Warwick,retain-source-english-ascii-v1,source-english
+209,England,West Sussex,Adur,England,West Sussex,Adur,retain-source-english-ascii-v1,source-english
+210,England,West Sussex,Arun,England,West Sussex,Arun,retain-source-english-ascii-v1,source-english
+211,England,West Sussex,Chichester,England,West Sussex,Chichester,retain-source-english-ascii-v1,source-english
+212,England,West Sussex,Crawley,England,West Sussex,Crawley,retain-source-english-ascii-v1,source-english
+213,England,West Sussex,Horsham,England,West Sussex,Horsham,retain-source-english-ascii-v1,source-english
+214,England,West Sussex,Mid Sussex,England,West Sussex,Mid Sussex,retain-source-english-ascii-v1,source-english
+215,England,West Sussex,Worthing,England,West Sussex,Worthing,retain-source-english-ascii-v1,source-english
+216,England,Worcestershire,Bromsgrove,England,Worcestershire,Bromsgrove,retain-source-english-ascii-v1,source-english
+217,England,Worcestershire,Malvern Hills,England,Worcestershire,Malvern Hills,retain-source-english-ascii-v1,source-english
+218,England,Worcestershire,Redditch,England,Worcestershire,Redditch,retain-source-english-ascii-v1,source-english
+219,England,Worcestershire,Worcester,England,Worcestershire,Worcester,retain-source-english-ascii-v1,source-english
+220,England,Worcestershire,Wychavon,England,Worcestershire,Wychavon,retain-source-english-ascii-v1,source-english
+221,England,Worcestershire,Wyre Forest,England,Worcestershire,Wyre Forest,retain-source-english-ascii-v1,source-english
+222,England,Hertfordshire,St Albans,England,Hertfordshire,St Albans,retain-source-english-ascii-v1,source-english
+223,England,Hertfordshire,Welwyn Hatfield,England,Hertfordshire,Welwyn Hatfield,retain-source-english-ascii-v1,source-english
+224,England,Hertfordshire,East Hertfordshire,England,Hertfordshire,East Hertfordshire,retain-source-english-ascii-v1,source-english
+225,England,Hertfordshire,Stevenage,England,Hertfordshire,Stevenage,retain-source-english-ascii-v1,source-english
+226,England,Suffolk,East Suffolk,England,Suffolk,East Suffolk,retain-source-english-ascii-v1,source-english
+227,England,Suffolk,West Suffolk,England,Suffolk,West Suffolk,retain-source-english-ascii-v1,source-english
+228,England,,Bolton,England,,Bolton,retain-source-english-ascii-v1,source-english
+229,England,,Bury,England,,Bury,retain-source-english-ascii-v1,source-english
+230,England,,Manchester,England,,Manchester,retain-source-english-ascii-v1,source-english
+231,England,,Oldham,England,,Oldham,retain-source-english-ascii-v1,source-english
+232,England,,Rochdale,England,,Rochdale,retain-source-english-ascii-v1,source-english
+233,England,,Salford,England,,Salford,retain-source-english-ascii-v1,source-english
+234,England,,Stockport,England,,Stockport,retain-source-english-ascii-v1,source-english
+235,England,,Tameside,England,,Tameside,retain-source-english-ascii-v1,source-english
+236,England,,Trafford,England,,Trafford,retain-source-english-ascii-v1,source-english
+237,England,,Wigan,England,,Wigan,retain-source-english-ascii-v1,source-english
+238,England,,Knowsley,England,,Knowsley,retain-source-english-ascii-v1,source-english
+239,England,,Liverpool,England,,Liverpool,retain-source-english-ascii-v1,source-english
+240,England,,St. Helens,England,,St. Helens,retain-source-english-ascii-v1,source-english
+241,England,,Sefton,England,,Sefton,retain-source-english-ascii-v1,source-english
+242,England,,Wirral,England,,Wirral,retain-source-english-ascii-v1,source-english
+243,England,,Doncaster,England,,Doncaster,retain-source-english-ascii-v1,source-english
+244,England,,Rotherham,England,,Rotherham,retain-source-english-ascii-v1,source-english
+245,England,,Newcastle upon Tyne,England,,Newcastle upon Tyne,retain-source-english-ascii-v1,source-english
+246,England,,North Tyneside,England,,North Tyneside,retain-source-english-ascii-v1,source-english
+247,England,,South Tyneside,England,,South Tyneside,retain-source-english-ascii-v1,source-english
+248,England,,Sunderland,England,,Sunderland,retain-source-english-ascii-v1,source-english
+249,England,,Birmingham,England,,Birmingham,retain-source-english-ascii-v1,source-english
+250,England,,Coventry,England,,Coventry,retain-source-english-ascii-v1,source-english
+251,England,,Dudley,England,,Dudley,retain-source-english-ascii-v1,source-english
+252,England,,Sandwell,England,,Sandwell,retain-source-english-ascii-v1,source-english
+253,England,,Solihull,England,,Solihull,retain-source-english-ascii-v1,source-english
+254,England,,Walsall,England,,Walsall,retain-source-english-ascii-v1,source-english
+255,England,,Wolverhampton,England,,Wolverhampton,retain-source-english-ascii-v1,source-english
+256,England,,Bradford,England,,Bradford,retain-source-english-ascii-v1,source-english
+257,England,,Calderdale,England,,Calderdale,retain-source-english-ascii-v1,source-english
+258,England,,Kirklees,England,,Kirklees,retain-source-english-ascii-v1,source-english
+259,England,,Leeds,England,,Leeds,retain-source-english-ascii-v1,source-english
+260,England,,Wakefield,England,,Wakefield,retain-source-english-ascii-v1,source-english
+261,England,,Gateshead,England,,Gateshead,retain-source-english-ascii-v1,source-english
+262,England,,Barnsley,England,,Barnsley,retain-source-english-ascii-v1,source-english
+263,England,,Sheffield,England,,Sheffield,retain-source-english-ascii-v1,source-english
+264,England,,City of London,England,,City of London,retain-source-english-ascii-v1,source-english
+265,England,,Barking and Dagenham,England,,Barking and Dagenham,retain-source-english-ascii-v1,source-english
+266,England,,Barnet,England,,Barnet,retain-source-english-ascii-v1,source-english
+267,England,,Bexley,England,,Bexley,retain-source-english-ascii-v1,source-english
+268,England,,Brent,England,,Brent,retain-source-english-ascii-v1,source-english
+269,England,,Bromley,England,,Bromley,retain-source-english-ascii-v1,source-english
+270,England,,Camden,England,,Camden,retain-source-english-ascii-v1,source-english
+271,England,,Croydon,England,,Croydon,retain-source-english-ascii-v1,source-english
+272,England,,Ealing,England,,Ealing,retain-source-english-ascii-v1,source-english
+273,England,,Enfield,England,,Enfield,retain-source-english-ascii-v1,source-english
+274,England,,Greenwich,England,,Greenwich,retain-source-english-ascii-v1,source-english
+275,England,,Hackney,England,,Hackney,retain-source-english-ascii-v1,source-english
+276,England,,Hammersmith and Fulham,England,,Hammersmith and Fulham,retain-source-english-ascii-v1,source-english
+277,England,,Haringey,England,,Haringey,retain-source-english-ascii-v1,source-english
+278,England,,Harrow,England,,Harrow,retain-source-english-ascii-v1,source-english
+279,England,,Havering,England,,Havering,retain-source-english-ascii-v1,source-english
+280,England,,Hillingdon,England,,Hillingdon,retain-source-english-ascii-v1,source-english
+281,England,,Hounslow,England,,Hounslow,retain-source-english-ascii-v1,source-english
+282,England,,Islington,England,,Islington,retain-source-english-ascii-v1,source-english
+283,England,,Kensington and Chelsea,England,,Kensington and Chelsea,retain-source-english-ascii-v1,source-english
+284,England,,Kingston upon Thames,England,,Kingston upon Thames,retain-source-english-ascii-v1,source-english
+285,England,,Lambeth,England,,Lambeth,retain-source-english-ascii-v1,source-english
+286,England,,Lewisham,England,,Lewisham,retain-source-english-ascii-v1,source-english
+287,England,,Merton,England,,Merton,retain-source-english-ascii-v1,source-english
+288,England,,Newham,England,,Newham,retain-source-english-ascii-v1,source-english
+289,England,,Redbridge,England,,Redbridge,retain-source-english-ascii-v1,source-english
+290,England,,Richmond upon Thames,England,,Richmond upon Thames,retain-source-english-ascii-v1,source-english
+291,England,,Southwark,England,,Southwark,retain-source-english-ascii-v1,source-english
+292,England,,Sutton,England,,Sutton,retain-source-english-ascii-v1,source-english
+293,England,,Tower Hamlets,England,,Tower Hamlets,retain-source-english-ascii-v1,source-english
+294,England,,Waltham Forest,England,,Waltham Forest,retain-source-english-ascii-v1,source-english
+295,England,,Wandsworth,England,,Wandsworth,retain-source-english-ascii-v1,source-english
+296,England,,Westminster,England,,Westminster,retain-source-english-ascii-v1,source-english
+297,Scotland,,Clackmannanshire,Scotland,,Clackmannanshire,retain-source-english-ascii-v1,source-english
+298,Scotland,,Dumfries and Galloway,Scotland,,Dumfries and Galloway,retain-source-english-ascii-v1,source-english
+299,Scotland,,East Ayrshire,Scotland,,East Ayrshire,retain-source-english-ascii-v1,source-english
+300,Scotland,,East Lothian,Scotland,,East Lothian,retain-source-english-ascii-v1,source-english
+301,Scotland,,East Renfrewshire,Scotland,,East Renfrewshire,retain-source-english-ascii-v1,source-english
+302,Scotland,,Na h-Eileanan Siar,Scotland,,Na h-Eileanan Siar,retain-source-english-ascii-v1,source-english
+303,Scotland,,Falkirk,Scotland,,Falkirk,retain-source-english-ascii-v1,source-english
+304,Scotland,,Highland,Scotland,,Highland,retain-source-english-ascii-v1,source-english
+305,Scotland,,Inverclyde,Scotland,,Inverclyde,retain-source-english-ascii-v1,source-english
+306,Scotland,,Midlothian,Scotland,,Midlothian,retain-source-english-ascii-v1,source-english
+307,Scotland,,Moray,Scotland,,Moray,retain-source-english-ascii-v1,source-english
+308,Scotland,,North Ayrshire,Scotland,,North Ayrshire,retain-source-english-ascii-v1,source-english
+309,Scotland,,Orkney Islands,Scotland,,Orkney Islands,retain-source-english-ascii-v1,source-english
+310,Scotland,,Scottish Borders,Scotland,,Scottish Borders,retain-source-english-ascii-v1,source-english
+311,Scotland,,Shetland Islands,Scotland,,Shetland Islands,retain-source-english-ascii-v1,source-english
+312,Scotland,,South Ayrshire,Scotland,,South Ayrshire,retain-source-english-ascii-v1,source-english
+313,Scotland,,South Lanarkshire,Scotland,,South Lanarkshire,retain-source-english-ascii-v1,source-english
+314,Scotland,,Stirling,Scotland,,Stirling,retain-source-english-ascii-v1,source-english
+315,Scotland,,Aberdeen City,Scotland,,Aberdeen City,retain-source-english-ascii-v1,source-english
+316,Scotland,,Aberdeenshire,Scotland,,Aberdeenshire,retain-source-english-ascii-v1,source-english
+317,Scotland,,Argyll and Bute,Scotland,,Argyll and Bute,retain-source-english-ascii-v1,source-english
+318,Scotland,,City of Edinburgh,Scotland,,City of Edinburgh,retain-source-english-ascii-v1,source-english
+319,Scotland,,Renfrewshire,Scotland,,Renfrewshire,retain-source-english-ascii-v1,source-english
+320,Scotland,,West Dunbartonshire,Scotland,,West Dunbartonshire,retain-source-english-ascii-v1,source-english
+321,Scotland,,West Lothian,Scotland,,West Lothian,retain-source-english-ascii-v1,source-english
+322,Scotland,,Angus,Scotland,,Angus,retain-source-english-ascii-v1,source-english
+323,Scotland,,Dundee City,Scotland,,Dundee City,retain-source-english-ascii-v1,source-english
+324,Scotland,,East Dunbartonshire,Scotland,,East Dunbartonshire,retain-source-english-ascii-v1,source-english
+325,Scotland,,Fife,Scotland,,Fife,retain-source-english-ascii-v1,source-english
+326,Scotland,,Perth and Kinross,Scotland,,Perth and Kinross,retain-source-english-ascii-v1,source-english
+327,Scotland,,Glasgow City,Scotland,,Glasgow City,retain-source-english-ascii-v1,source-english
+328,Scotland,,North Lanarkshire,Scotland,,North Lanarkshire,retain-source-english-ascii-v1,source-english
+329,Wales,,Isle of Anglesey,Wales,,Isle of Anglesey,retain-source-english-ascii-v1,source-english
+330,Wales,,Gwynedd,Wales,,Gwynedd,retain-source-english-ascii-v1,source-english
+331,Wales,,Conwy,Wales,,Conwy,retain-source-english-ascii-v1,source-english
+332,Wales,,Denbighshire,Wales,,Denbighshire,retain-source-english-ascii-v1,source-english
+333,Wales,,Flintshire,Wales,,Flintshire,retain-source-english-ascii-v1,source-english
+334,Wales,,Wrexham,Wales,,Wrexham,retain-source-english-ascii-v1,source-english
+335,Wales,,Ceredigion,Wales,,Ceredigion,retain-source-english-ascii-v1,source-english
+336,Wales,,Pembrokeshire,Wales,,Pembrokeshire,retain-source-english-ascii-v1,source-english
+337,Wales,,Carmarthenshire,Wales,,Carmarthenshire,retain-source-english-ascii-v1,source-english
+338,Wales,,Swansea,Wales,,Swansea,retain-source-english-ascii-v1,source-english
+339,Wales,,Neath Port Talbot,Wales,,Neath Port Talbot,retain-source-english-ascii-v1,source-english
+340,Wales,,Bridgend,Wales,,Bridgend,retain-source-english-ascii-v1,source-english
+341,Wales,,Vale of Glamorgan,Wales,,Vale of Glamorgan,retain-source-english-ascii-v1,source-english
+342,Wales,,Cardiff,Wales,,Cardiff,retain-source-english-ascii-v1,source-english
+343,Wales,,Rhondda Cynon Taf,Wales,,Rhondda Cynon Taf,retain-source-english-ascii-v1,source-english
+344,Wales,,Caerphilly,Wales,,Caerphilly,retain-source-english-ascii-v1,source-english
+345,Wales,,Blaenau Gwent,Wales,,Blaenau Gwent,retain-source-english-ascii-v1,source-english
+346,Wales,,Torfaen,Wales,,Torfaen,retain-source-english-ascii-v1,source-english
+347,Wales,,Monmouthshire,Wales,,Monmouthshire,retain-source-english-ascii-v1,source-english
+348,Wales,,Newport,Wales,,Newport,retain-source-english-ascii-v1,source-english
+349,Wales,,Powys,Wales,,Powys,retain-source-english-ascii-v1,source-english
+350,Wales,,Merthyr Tydfil,Wales,,Merthyr Tydfil,retain-source-english-ascii-v1,source-english
+351,Northern Ireland,,Antrim and Newtownabbey,Northern Ireland,,Antrim and Newtownabbey,retain-source-english-ascii-v1,source-english
+352,Northern Ireland,,"Armagh City, Banbridge and Craigavon",Northern Ireland,,"Armagh City, Banbridge and Craigavon",retain-source-english-ascii-v1,source-english
+353,Northern Ireland,,Belfast,Northern Ireland,,Belfast,retain-source-english-ascii-v1,source-english
+354,Northern Ireland,,Causeway Coast and Glens,Northern Ireland,,Causeway Coast and Glens,retain-source-english-ascii-v1,source-english
+355,Northern Ireland,,Derry City and Strabane,Northern Ireland,,Derry City and Strabane,retain-source-english-ascii-v1,source-english
+356,Northern Ireland,,Fermanagh and Omagh,Northern Ireland,,Fermanagh and Omagh,retain-source-english-ascii-v1,source-english
+357,Northern Ireland,,Lisburn and Castlereagh,Northern Ireland,,Lisburn and Castlereagh,retain-source-english-ascii-v1,source-english
+358,Northern Ireland,,Mid and East Antrim,Northern Ireland,,Mid and East Antrim,retain-source-english-ascii-v1,source-english
+359,Northern Ireland,,Mid Ulster,Northern Ireland,,Mid Ulster,retain-source-english-ascii-v1,source-english
+360,Northern Ireland,,"Newry, Mourne and Down",Northern Ireland,,"Newry, Mourne and Down",retain-source-english-ascii-v1,source-english
+361,Northern Ireland,,Ards and North Down,Northern Ireland,,Ards and North Down,retain-source-english-ascii-v1,source-english

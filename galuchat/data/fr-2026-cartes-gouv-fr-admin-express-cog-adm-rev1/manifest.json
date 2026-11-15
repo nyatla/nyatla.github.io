@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "fr-2026-cartes-gouv-fr-admin-express-cog-adm-rev1",
   "sourceArchive": "fr-2026-cartes-gouv-fr-admin-express-cog-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/fr-2026-cartes-gouv-fr-admin-express-cog-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "france_admin_2026.giswordbook",
         "size": 592406,
-        "sha256": "19fa594810046d13639df473427f25619099d22bdf22995f47b208c20acf1ab1"
+        "sha256": "19fa594810046d13639df473427f25619099d22bdf22995f47b208c20acf1ab1",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "france_admin_2026.en.giswordbook",
+        "size": 560006,
+        "sha256": "af0f86bebda3892b083f84276e499e4b44b14d0c55e5b76a3b4da4fc1a65fbc3"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "france_admin_2026.names.csv",
       "size": 3390357,
       "sha256": "13b733a63d60d7fd0ed5b945ab90e6cf28efbe3707dcae18206b841dad02169d"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 14557,
+        "sha256": "7fb31c9af7c71cae053c25a976c007d3127f8c0b508202d847579fbd7be3fdb7"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "france_admin_2026.en.names.csv",
+        "size": 4674850,
+        "sha256": "e2e15201f821cfd6c55774df0c24637f54e89001ae63be8df1dd4b5d9b299cf1"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

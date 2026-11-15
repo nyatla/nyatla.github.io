@@ -1,9 +1,39 @@
 "use strict";
 
+// Dataset ZIPs follow their actual release, independently of the SDK version.
+window.GaluchatSdkRelease = {
+  version: "0.2.8",
+  datasetUrl(id) { return window.GaluchatMapDatasets.find(dataset => dataset.id === id)?.sourceReleaseUrl; },
+};
+
 // Keep revisionless dataset IDs usable in existing map URLs.
 window.GaluchatDatasetAliases = Object.fromEntries(
   window.GaluchatMapDatasets.map((dataset) => [dataset.id.replace(/-rev\d+$/, ""), dataset.id]),
 );
+for (const [id, current] of Object.entries({
+  "jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev1": "jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2",
+  "jp-2026-nyatla-jp-estat-coastline-rev1": "jp-2026-nyatla-jp-estat-coastline-rev2",
+  "world-2024-geoboundaries-org-cgaz-adm-rev1": "world-2024-geoboundaries-org-cgaz-adm-rev2",
+})) window.GaluchatDatasetAliases[id] = current;
+
+window.GaluchatDictionarySelect = {
+  labels: {
+    "place-name-utf8": ["元の名称", "Original names"],
+    "place-name-en": ["英字表記（English / ASCII）", "English / ASCII names"],
+    "place-name-subdiv-utf8": ["4階層の名称（e-Stat）", "Four-level names (e-Stat)"],
+    "place-name-subdiv-en": ["4階層の英字表記（e-Stat）", "Four-level English / ASCII names (e-Stat)"],
+  },
+  populate(select, records, previous = select.value) {
+    select.replaceChildren();
+    for (const record of records) {
+      const option = document.createElement("option");
+      option.value = record.codemap ?? "place-name-utf8";
+      option.textContent = this.labels[option.value][window.GaluchatLocale.locale === "ja" ? 0 : 1];
+      select.append(option);
+    }
+    select.value = records.some(record => record.codemap === previous) ? previous : "place-name-utf8";
+  },
+};
 
 // Country order is shared by the map and reverse-geocoding selectors.
 window.GaluchatDatasetGroups = [

@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "sg-2019-data-gov-sg-master-plan-subzone-no-sea-rev1",
   "sourceArchive": "sg-2019-data-gov-sg-master-plan-subzone-no-sea-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/sg-2019-data-gov-sg-master-plan-subzone-no-sea-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "singapore_masterplan_2019.giswordbook",
         "size": 5131,
-        "sha256": "99fa6819847761e7e42637befe54d11dde615e48019be1c5461f0cf1b0e6c05f"
+        "sha256": "99fa6819847761e7e42637befe54d11dde615e48019be1c5461f0cf1b0e6c05f",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "singapore_masterplan_2019.en.giswordbook",
+        "size": 5226,
+        "sha256": "eb5297935e3dce0c0530875d0b7aec76eb874c15d19bfc8d09b8c3dab57fd42a"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "singapore_masterplan_2019.names.csv",
       "size": 19229,
       "sha256": "8ac227b9fd38b1144a7d5104f7ebe5ed760d3eb3dca26bfd087767538e37df24"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 8392,
+        "sha256": "34a6f8c8a5855e8a71356538c45614e96b663942d95c2deb307a9f52a8b696fd"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "singapore_masterplan_2019.en.names.csv",
+        "size": 41241,
+        "sha256": "a0fd1ec5b90a12e50df8fd9916d6fb213fadbed40b6849bc9c722ea4f26c1a65"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

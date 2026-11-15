@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "dk-2026-datafordeler-dk-dagi-adm-rev1",
   "sourceArchive": "dk-2026-datafordeler-dk-dagi-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/dk-2026-datafordeler-dk-dagi-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "denmark_dagi_2026.giswordbook",
         "size": 2237,
-        "sha256": "42814668329531003d0cd5fc7ed9cea470b02387c1f7fac883492f21c39348d1"
+        "sha256": "42814668329531003d0cd5fc7ed9cea470b02387c1f7fac883492f21c39348d1",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "denmark_dagi_2026.en.giswordbook",
+        "size": 2447,
+        "sha256": "6277a2c31b32bd9f0a7d71c941db40710eef7b228be3fbb4a417bb0fb51b9b12"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "denmark_dagi_2026.names.csv",
       "size": 4711,
       "sha256": "704c00e367a75c1c02ead75664f62dcbd7c72c227a4599aaa3719db74907fba6"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 9867,
+        "sha256": "575ab4f89fb8caec3d489c41a4f287feab75b83ec1fd7095b341185b13c1bfbc"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "denmark_dagi_2026.en.names.csv",
+        "size": 11124,
+        "sha256": "179276ce8a9492140e23676a2a71f9bd1a5fd78652501e5e903705494b8784ac"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

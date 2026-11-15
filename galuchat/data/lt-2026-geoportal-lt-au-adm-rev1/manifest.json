@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "lt-2026-geoportal-lt-au-adm-rev1",
   "sourceArchive": "lt-2026-geoportal-lt-au-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/lt-2026-geoportal-lt-au-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "lithuania_au_2026.giswordbook",
         "size": 9256,
-        "sha256": "9e8d1d24bef3e5027353941aa1f2f3bd30ff9453a0e14a634ee15e43349ddd09"
+        "sha256": "9e8d1d24bef3e5027353941aa1f2f3bd30ff9453a0e14a634ee15e43349ddd09",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "lithuania_au_2026.en.giswordbook",
+        "size": 8447,
+        "sha256": "d222339de9cb39f1590af303811d9a7a73a3aa59e3227a7c67c6817dbe4ba25e"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "lithuania_au_2026.names.csv",
       "size": 49165,
       "sha256": "d0369c4b270b2a8c04d9b0e65eeff1fc575ff59abc3216c0e2487f9982e579a1"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 14283,
+        "sha256": "ce74970a2be933ecdd426e4f021930dacd753e5ff4c2ebaf2b739cb6f0991f2d"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "lithuania_au_2026.en.names.csv",
+        "size": 87339,
+        "sha256": "4dde9924db94738400c620dbe6a0d5b84db6f528c8a5c707c2f3169df2ab6cd7"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

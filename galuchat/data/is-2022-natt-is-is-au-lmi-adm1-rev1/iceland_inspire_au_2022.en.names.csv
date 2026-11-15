@@ -1,0 +1,65 @@
+wordbook_code,source_area_1,en_area_1,rule_id,adoption
+1,Reykjavíkurborg,Reykjavikurborg,retain-source-latin-ascii-cldr48-v1,source-latin
+2,Kópavogsbær,Kopavogsbaer,retain-source-latin-ascii-cldr48-v1,source-latin
+3,Seltjarnarnesbær,Seltjarnarnesbaer,retain-source-latin-ascii-cldr48-v1,source-latin
+4,Garðabær,Gardabaer,retain-source-latin-ascii-cldr48-v1,source-latin
+5,Hafnarfjarðarkaupstaður,Hafnarfjardarkaupstadur,retain-source-latin-ascii-cldr48-v1,source-latin
+6,Mosfellsbær,Mosfellsbaer,retain-source-latin-ascii-cldr48-v1,source-latin
+7,Kjósarhreppur,Kjosarhreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+8,Reykjanesbær,Reykjanesbaer,retain-source-latin-ascii-cldr48-v1,source-latin
+9,Grindavíkurbær,Grindavikurbaer,retain-source-latin-ascii-cldr48-v1,source-latin
+10,Sveitarfélagið Vogar,Sveitarfelagid Vogar,retain-source-latin-ascii-cldr48-v1,source-latin
+11,Suðurnesjabær,Sudurnesjabaer,retain-source-latin-ascii-cldr48-v1,source-latin
+12,Akraneskaupstaður,Akraneskaupstadur,retain-source-latin-ascii-cldr48-v1,source-latin
+13,Skorradalshreppur,Skorradalshreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+14,Hvalfjarðarsveit,Hvalfjardarsveit,retain-source-latin-ascii-cldr48-v1,source-latin
+15,Borgarbyggð,Borgarbyggd,retain-source-latin-ascii-cldr48-v1,source-latin
+16,Grundarfjarðarbær,Grundarfjardarbaer,retain-source-latin-ascii-cldr48-v1,source-latin
+17,Eyja- og Miklaholtshreppur,Eyja- og Miklaholtshreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+18,Snæfellsbær,Snaefellsbaer,retain-source-latin-ascii-cldr48-v1,source-latin
+19,Sameinað sveitarfélag Stykkishólmsbæjar og Helgafellssveitar,Sameinad sveitarfelag Stykkisholmsbaejar og Helgafellssveitar,retain-source-latin-ascii-cldr48-v1,source-latin
+20,Dalabyggð,Dalabyggd,retain-source-latin-ascii-cldr48-v1,source-latin
+21,Bolungarvíkurkaupstaður,Bolungarvikurkaupstadur,retain-source-latin-ascii-cldr48-v1,source-latin
+22,Ísafjarðarbær,Isafjardarbaer,retain-source-latin-ascii-cldr48-v1,source-latin
+23,Reykhólahreppur,Reykholahreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+24,Tálknafjarðarhreppur,Talknafjardarhreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+25,Vesturbyggð,Vesturbyggd,retain-source-latin-ascii-cldr48-v1,source-latin
+26,Súðavíkurhreppur,Sudavikurhreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+27,Árneshreppur,Arneshreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+28,Kaldrananeshreppur,Kaldrananeshreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+29,Strandabyggð,Strandabyggd,retain-source-latin-ascii-cldr48-v1,source-latin
+30,Húnaþing vestra,Hunathing vestra,retain-source-latin-ascii-cldr48-v1,source-latin
+31,Sveitarfélagið Skagaströnd,Sveitarfelagid Skagastrond,retain-source-latin-ascii-cldr48-v1,source-latin
+32,Skagabyggð,Skagabyggd,retain-source-latin-ascii-cldr48-v1,source-latin
+33,Húnabyggð,Hunabyggd,retain-source-latin-ascii-cldr48-v1,source-latin
+34,Skagafjörður,Skagafjordur,retain-source-latin-ascii-cldr48-v1,source-latin
+35,Akureyrarbær,Akureyrarbaer,retain-source-latin-ascii-cldr48-v1,source-latin
+36,Norðurþing,Nordurthing,retain-source-latin-ascii-cldr48-v1,source-latin
+37,Fjallabyggð,Fjallabyggd,retain-source-latin-ascii-cldr48-v1,source-latin
+38,Dalvíkurbyggð,Dalvikurbyggd,retain-source-latin-ascii-cldr48-v1,source-latin
+39,Eyjafjarðarsveit,Eyjafjardarsveit,retain-source-latin-ascii-cldr48-v1,source-latin
+40,Hörgársveit,Horgarsveit,retain-source-latin-ascii-cldr48-v1,source-latin
+41,Svalbarðsstrandarhreppur,Svalbardsstrandarhreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+42,Grýtubakkahreppur,Grytubakkahreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+43,Tjörneshreppur,Tjorneshreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+44,Þingeyjarsveit,THingeyjarsveit,retain-source-latin-ascii-cldr48-v1,source-latin
+45,Langanesbyggð,Langanesbyggd,retain-source-latin-ascii-cldr48-v1,source-latin
+46,Fjarðabyggð,Fjardabyggd,retain-source-latin-ascii-cldr48-v1,source-latin
+47,Múlaþing,Mulathing,retain-source-latin-ascii-cldr48-v1,source-latin
+48,Vopnafjarðarhreppur,Vopnafjardarhreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+49,Fljótsdalshreppur,Fljotsdalshreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+50,Vestmannaeyjabær,Vestmannaeyjabaer,retain-source-latin-ascii-cldr48-v1,source-latin
+51,Sveitarfélagið Árborg,Sveitarfelagid Arborg,retain-source-latin-ascii-cldr48-v1,source-latin
+52,Sveitarfélagið Hornafjörður,Sveitarfelagid Hornafjordur,retain-source-latin-ascii-cldr48-v1,source-latin
+53,Mýrdalshreppur,Myrdalshreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+54,Skaftárhreppur,Skaftarhreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+55,Ásahreppur,Asahreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+56,Rangárþing eystra,Rangarthing eystra,retain-source-latin-ascii-cldr48-v1,source-latin
+57,Rangárþing ytra,Rangarthing ytra,retain-source-latin-ascii-cldr48-v1,source-latin
+58,Hrunamannahreppur,Hrunamannahreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+59,Hveragerðisbær,Hveragerdisbaer,retain-source-latin-ascii-cldr48-v1,source-latin
+60,Sveitarfélagið Ölfus,Sveitarfelagid Olfus,retain-source-latin-ascii-cldr48-v1,source-latin
+61,Grímsnes- og Grafningshreppur,Grimsnes- og Grafningshreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+62,Skeiða- og Gnúpverjahreppur,Skeida- og Gnupverjahreppur,retain-source-latin-ascii-cldr48-v1,source-latin
+63,Bláskógabyggð,Blaskogabyggd,retain-source-latin-ascii-cldr48-v1,source-latin
+64,Flóahreppur,Floahreppur,retain-source-latin-ascii-cldr48-v1,source-latin

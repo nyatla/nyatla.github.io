@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "at-2026-data-statistik-gv-at-gem-adm-rev1",
   "sourceArchive": "at-2026-data-statistik-gv-at-gem-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/at-2026-data-statistik-gv-at-gem-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "austria_gem_2026.giswordbook",
         "size": 31627,
-        "sha256": "7debad5f53159361b8b2cb67049411c007a0f837c214b9381270793a7091ad2b"
+        "sha256": "7debad5f53159361b8b2cb67049411c007a0f837c214b9381270793a7091ad2b",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "austria_gem_2026.en.giswordbook",
+        "size": 30659,
+        "sha256": "3770114e73eb184c36aed305a2335af22593ad24efec0fa1a3fc802a0d68070b"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "austria_gem_2026.names.csv",
       "size": 123038,
       "sha256": "b769bfdbd31d64ed31a2762b81d7942e7e45744ce36c2d317cab45c1dfd4db2a"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 12405,
+        "sha256": "eb12e8655a045a4573b4125948cc74ef1c7ab931d4ce49f93665595f5add539c"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "austria_gem_2026.en.names.csv",
+        "size": 224381,
+        "sha256": "42e97ee9d3dfe1be7b6962f9ba5da4e4db691d2d5f11da512a6a2ac3fee19bba"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

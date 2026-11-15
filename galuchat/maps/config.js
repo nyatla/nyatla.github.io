@@ -3,6 +3,7 @@
 window.GaluchatMapDatasets = [
   {
     id: "jp-2024-mlit-go-jp-n03-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/jp-2024-mlit-go-jp-n03-adm-rev1.zip",
     title: ["日本の行政区域（2024）", "Japan administrative areas (2024)"],
     description: ["2024年版の都道府県・市区町村の境界を表示します。", "Explore 2024 prefecture and municipality boundaries."],
     area: ["対象: 日本の都道府県・市区町村", "Coverage: Japan's prefectures and municipalities"],
@@ -15,6 +16,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "jp-2025-mlit-go-jp-n03-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/jp-2025-mlit-go-jp-n03-adm-rev1.zip",
     title: ["日本の行政区域（2025）", "Japan administrative areas (2025)"],
     description: ["2025年版の都道府県・市区町村の境界を表示します。", "Explore 2025 prefecture and municipality boundaries."],
     area: ["対象: 日本の都道府県・市区町村", "Coverage: Japan's prefectures and municipalities"],
@@ -27,6 +29,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "jp-2026-mlit-go-jp-n03-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/jp-2026-mlit-go-jp-n03-adm-rev1.zip",
     title: ["日本の行政区域（2026）", "Japan administrative areas (2026)"],
     description: ["都道府県・市区町村の境界を表示します。", "Explore prefecture and municipality boundaries."],
     area: ["対象: 日本の都道府県・市区町村", "Coverage: Japan's prefectures and municipalities"],
@@ -38,7 +41,8 @@ window.GaluchatMapDatasets = [
     samples: [["津田沼", 140.0206, 35.6911], ["東京", 139.7671, 35.6812], ["京都", 135.7588, 34.9858]],
   },
   {
-    id: "jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev1",
+    id: "jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.6/jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2.zip",
     title: ["日本の町丁・字等境界（2020）", "Japanese town-block and small-area boundaries (2020)"],
     description: ["町丁・字等の小地域を表示します。", "Explore town blocks and census small areas."],
     area: ["対象: 日本の町丁・字等境界", "Coverage: Japan's town blocks and census small areas"],
@@ -50,7 +54,8 @@ window.GaluchatMapDatasets = [
     samples: [["津田沼", 140.0206, 35.6911], ["東京", 139.7671, 35.6812], ["京都", 135.7588, 34.9858]],
   },
   {
-    id: "jp-2026-nyatla-jp-estat-coastline-rev1",
+    id: "jp-2026-nyatla-jp-estat-coastline-rev2",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.6/jp-2026-nyatla-jp-estat-coastline-rev2.zip",
     title: ["日本の海岸線反映区域（2026・2020）", "Japan coastline-adjusted areas (2026 and 2020)"],
     description: ["2026年版の行政区域と2020年の町丁・字等境界を統合した区域を表示します。", "Explore areas combining 2026 administrative boundaries with 2020 census small-area boundaries."],
     area: ["対象: 日本の海岸線反映区域", "Coverage: Japan's coastline-adjusted areas"],
@@ -64,6 +69,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "tw-2026-maps-nlsc-gov-tw-village-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/tw-2026-maps-nlsc-gov-tw-village-adm-rev1.zip",
     title: ["台湾の村里界（2026）", "Taiwan village boundaries (2026)"],
     description: ["縣市・鄉鎮市區・村里の境界を表示します。", "Explore county, district, and village boundaries."],
     area: ["対象: 台湾の村里界", "Coverage: Taiwan's village boundaries"],
@@ -75,6 +81,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "gb-2025-geoportal-statistics-gov-uk-lad-adm-bfc-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/gb-2025-geoportal-statistics-gov-uk-lad-adm-bfc-rev1.zip",
     title: ["英国の地方自治体地区（2025）", "UK local authority districts (2025)"],
     description: ["構成国・County・Local Authority Districtを表示します。", "Explore constituent countries, counties, and local authority districts."],
     area: ["対象: 英国のLocal Authority District", "Coverage: UK local authority districts"],
@@ -87,6 +94,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "us-2025-census-gov-tl-county-adm2-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/us-2025-census-gov-tl-county-adm2-rev1.zip",
     title: ["米国のCounty境界（2025）", "U.S. county boundaries (2025)"],
     description: ["州とCounty、Parish、Boroughなどの境界を表示します。", "Explore states, counties, parishes, boroughs, and equivalents."],
     area: ["対象: 米国50州・District of ColumbiaのCounty等", "Coverage: counties and equivalents in the 50 U.S. states and District of Columbia"],
@@ -98,7 +106,27 @@ window.GaluchatMapDatasets = [
     samples: [["New York", -74.0060, 40.7128], ["Los Angeles", -118.2437, 34.0522], ["Honolulu", -157.8583, 21.3069]],
   },
   {
+    id: "us-2025-census-gov-tl-stat-cousub-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.6/us-2025-census-gov-tl-stat-cousub-rev1.zip",
+    title: ["米国のCounty Subdivision境界（2025）", "U.S. county subdivision boundaries (2025)"],
+    description: ["州・County・County Subdivisionの区域と、County／末端区域の種別を表示します。", "Explore State, County, and County Subdivision areas, with county and subdivision type attributes."],
+    area: ["対象: 米国50州・DC・Puerto Rico・4つのIsland Areas", "Coverage: the 50 U.S. states, DC, Puerto Rico, and four Island Areas"],
+    center: { lon: -71.08, lat: 42.366 },
+    initialLevelIndex: 3,
+    credit: ["Source: U.S. Census Bureau, 2025 TIGER/Line® Shapefiles, County Subdivisions, Counties and Equivalent Entities, States and Equivalent Entities; Legal/Statistical Area Description definitions. Derived and processed by the Galuchat project. This product is not endorsed by the U.S. Census Bureau.", "Source: U.S. Census Bureau, 2025 TIGER/Line® Shapefiles, County Subdivisions, Counties and Equivalent Entities, States and Equivalent Entities; Legal/Statistical Area Description definitions. Derived and processed by the Galuchat project. This product is not endorsed by the U.S. Census Bureau."],
+    creditLinks: [["U.S. Census Bureau 2025 TIGER/Line", "https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2025.html"]],
+    license: ["U.S. Census Bureau TIGER/Line", "U.S. Census Bureau TIGER/Line", "https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2025.html"],
+    caveat: ["行政区域と統計区域が混在し、全国一律の自治体区分ではありません。水域も含みます。名称3スロットに続く2スロットはCounty／末端区域の種別属性です。海外地域の座標の扱いはdata-specを参照してください。", "These mixed legal/statistical subdivisions are not a uniform municipality system and include water areas. Three name slots are followed by county/subdivision type attributes. See data-spec for coordinate handling in overseas areas."],
+    samples: [["Boston", -71.0589, 42.3601], ["Cambridge", -71.1097, 42.3736], ["San Juan", -66.1057, 18.4655], ["Honolulu", -157.8583, 21.3069]],
+    reverseGeocoding: {
+      area: { west: -179.2311, south: -14.6018, east: 179.8598, north: 71.4399 },
+      sourceName: "U.S. Census Bureau 2025 TIGER/Line County Subdivisions",
+      sourceUrl: "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/",
+    },
+  },
+  {
     id: "us-2025-census-gov-tl-state-adm1-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/us-2025-census-gov-tl-state-adm1-rev1.zip",
     title: ["米国のState境界（2025）", "U.S. state boundaries (2025)"],
     description: ["50州とDistrict of Columbiaの境界を表示します。", "Explore boundaries of the 50 states and District of Columbia."],
     area: ["対象: 米国50州・District of Columbia", "Coverage: the 50 U.S. states and District of Columbia"],
@@ -111,6 +139,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "ca-2021-statcan-gc-ca-csd-cbf-stat-csd-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/ca-2021-statcan-gc-ca-csd-cbf-stat-csd-rev1.zip",
     title: ["カナダのCensus Subdivision（2021）", "Canada census subdivisions (2021)"],
     description: ["2021年国勢調査のCensus Subdivision境界を表示します。", "Explore 2021 census subdivision boundaries."],
     area: ["対象: カナダのCensus Subdivision", "Coverage: Canada's census subdivisions"],
@@ -121,7 +150,8 @@ window.GaluchatMapDatasets = [
     samples: [["Ottawa", -75.6972, 45.4215], ["Toronto", -79.3832, 43.6532], ["Vancouver", -123.1207, 49.2827]],
   },
   {
-    id: "world-2024-geoboundaries-org-cgaz-adm-rev1",
+    id: "world-2024-geoboundaries-org-cgaz-adm-rev2",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.7/world-2024-geoboundaries-org-cgaz-adm-rev2.zip",
     title: ["世界の行政区域（2024）", "Administrative areas worldwide (2024)"],
     description: ["国と、各地域で利用可能な最詳細の行政区域を表示します。", "Explore countries and the most detailed available administrative area in each region."],
     area: ["対象: 世界の行政区域（地域によって粒度が異なります）", "Coverage: worldwide administrative areas (detail varies by region)"],
@@ -133,6 +163,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "au-2021-abs-gov-au-sal-stat-sal-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/au-2021-abs-gov-au-sal-stat-sal-rev1.zip",
     title: ["オーストラリアのSuburb・Locality（2021）", "Australia suburbs and localities (2021)"],
     description: ["ASGSのSuburb・Locality区域を表示します。", "Explore ASGS suburb and locality areas."],
     area: ["対象: オーストラリアのSuburb・Locality", "Coverage: Australia's suburbs and localities"],
@@ -144,6 +175,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "de-2026-gdz-bkg-bund-de-vg250-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/de-2026-gdz-bkg-bund-de-vg250-adm-rev1.zip",
     title: ["ドイツの行政区域（2026）", "Germany administrative areas (2026)"],
     description: ["VG250の行政区域を表示します。", "Explore administrative areas from VG250."],
     area: ["対象: ドイツの行政区域", "Coverage: Germany's administrative areas"],
@@ -156,6 +188,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "fr-2026-cartes-gouv-fr-admin-express-cog-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/fr-2026-cartes-gouv-fr-admin-express-cog-adm-rev1.zip",
     title: ["フランスの行政区域（2026）", "France administrative areas (2026)"],
     description: ["ADMIN EXPRESS COGの行政区域を表示します。", "Explore administrative areas from ADMIN EXPRESS COG."],
     area: ["対象: フランスの行政区域", "Coverage: France's administrative areas"],
@@ -167,6 +200,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "nl-2026-cbs-nl-wijkbuurtkaart-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/nl-2026-cbs-nl-wijkbuurtkaart-adm-rev1.zip",
     title: ["オランダの自治体区域（2026）", "Netherlands municipalities (2026)"],
     description: ["CBS Wijk- en Buurtkaartの自治体区域を表示します。", "Explore municipalities from the CBS Wijk- en Buurtkaart."],
     area: ["対象: 欧州側オランダの自治体区域", "Coverage: municipalities in the European Netherlands"],
@@ -179,6 +213,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "nl-2026-cbs-nl-wijkbuurtkaart-stat-buurt-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/nl-2026-cbs-nl-wijkbuurtkaart-stat-buurt-rev1.zip",
     title: ["オランダのWijk・Buurt（2026）", "Netherlands Wijk and Buurt areas (2026)"],
     description: ["CBS Wijk- en BuurtkaartのBuurt区域とWijkの名称階層を表示します。", "Explore Buurt areas and their Wijk name hierarchy from the CBS Wijk- en Buurtkaart."],
     area: ["対象: 欧州側オランダのBuurt区域", "Coverage: Buurt areas in the European Netherlands"],
@@ -191,6 +226,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "es-2026-cnig-es-lilim-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/es-2026-cnig-es-lilim-adm-rev1.zip",
     title: ["スペインの行政区域（2026）", "Spanish administrative areas (2026)"],
     description: ["BDDAEの市町村・特殊区域を表示します。", "Explore municipalities and special areas from BDDAE."],
     area: ["対象: スペインの市町村・特殊区域", "Coverage: Spanish municipalities and special areas"],
@@ -201,6 +237,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "nz-2026-stats-govt-nz-sa2-stat-sa2-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/nz-2026-stats-govt-nz-sa2-stat-sa2-rev1.zip",
     title: ["ニュージーランドのStatistical Area 2（2026）", "New Zealand Statistical Area 2 (2026)"],
     description: ["Stats NZのSA2統計区域を表示します。", "Explore Stats NZ Statistical Area 2 boundaries."],
     area: ["対象: ニュージーランドのSA2統計区域", "Coverage: New Zealand SA2 statistical areas"],
@@ -211,6 +248,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "kr-2025-sgis-mods-go-kr-admin-boundary-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/kr-2025-sgis-mods-go-kr-admin-boundary-adm-rev1.zip",
     title: ["韓国の行政洞境界（2025年第2四半期）", "South Korean administrative dongs (2025 Q2)"],
     description: ["SGISの行政洞境界を表示します。", "Explore SGIS administrative-dong boundaries."],
     area: ["対象: 韓国の行政洞", "Coverage: South Korean administrative dongs"],
@@ -221,6 +259,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "at-2026-data-statistik-gv-at-gem-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/at-2026-data-statistik-gv-at-gem-adm-rev1.zip",
     title: ["オーストリアの自治体・ウィーン区（2026）", "Austrian municipalities and Vienna districts (2026)"],
     description: ["自治体とウィーンの区を表示します。", "Explore municipalities and Vienna districts."],
     area: ["対象: オーストリアの自治体・ウィーン区", "Coverage: Austrian municipalities and Vienna districts"],
@@ -231,6 +270,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "be-2026-statbel-fgov-be-statistical-sectors-stat-sector-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/be-2026-statbel-fgov-be-statistical-sectors-stat-sector-rev1.zip",
     title: ["ベルギーの統計区（2026）", "Belgian statistical sectors (2026)"],
     description: ["Statbelの統計区を表示します。", "Explore Statbel statistical sectors."],
     area: ["対象: ベルギーの統計区", "Coverage: Belgian statistical sectors"],
@@ -241,6 +281,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "ch-2026-swisstopo-admin-ch-swissboundaries3d-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/ch-2026-swisstopo-admin-ch-swissboundaries3d-adm-rev1.zip",
     title: ["スイスの基礎区域（2026）", "Swiss base areas (2026)"],
     description: ["swissBOUNDARIES3Dの基礎区域を表示します。", "Explore swissBOUNDARIES3D base areas."],
     area: ["対象: スイスの基礎区域", "Coverage: Swiss base areas"],
@@ -251,6 +292,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "cz-2026-cuzk-gov-cz-ruian-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/cz-2026-cuzk-gov-cz-ruian-adm-rev1.zip",
     title: ["チェコの自治体区域（2026）", "Czech municipalities (2026)"],
     description: ["RÚIANの自治体・軍事区域を表示します。", "Explore RÚIAN municipalities and military areas."],
     area: ["対象: チェコの自治体・軍事区域", "Coverage: Czech municipalities and military areas"],
@@ -261,6 +303,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "dk-2026-datafordeler-dk-dagi-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/dk-2026-datafordeler-dk-dagi-adm-rev1.zip",
     title: ["デンマークの自治体区域（2026）", "Danish municipalities (2026)"],
     description: ["DAGIの自治体・Christiansøを表示します。", "Explore DAGI municipalities and Christiansø."],
     area: ["対象: デンマークの自治体・Christiansø", "Coverage: Danish municipalities and Christiansø"],
@@ -271,6 +314,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "ee-2026-geoportaal-maaamet-ee-asustusyksus-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/ee-2026-geoportaal-maaamet-ee-asustusyksus-adm-rev1.zip",
     title: ["エストニアの居住区域（2026）", "Estonian settlement units (2026)"],
     description: ["居住区域を表示します。", "Explore Estonian settlement units."],
     area: ["対象: エストニアの居住区域", "Coverage: Estonian settlement units"],
@@ -281,6 +325,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "fi-2026-maanmittauslaitos-fi-kuntajako-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/fi-2026-maanmittauslaitos-fi-kuntajako-adm-rev1.zip",
     title: ["フィンランドの自治体区域（2026）", "Finnish municipal divisions (2026)"],
     description: ["自治体区分を表示します。", "Explore Finnish municipal divisions."],
     area: ["対象: フィンランドの自治体", "Coverage: Finnish municipalities"],
@@ -291,6 +336,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "hr-2026-dgu-gov-hr-au-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/hr-2026-dgu-gov-hr-au-adm-rev1.zip",
     title: ["クロアチアの集落区域（2026）", "Croatian settlements (2026)"],
     description: ["集落（Naselje）を表示します。", "Explore Croatian settlements (Naselje)."],
     area: ["対象: クロアチアの集落", "Coverage: Croatian settlements"],
@@ -301,6 +347,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "it-2026-istat-it-limiti-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/it-2026-istat-it-limiti-adm-rev1.zip",
     title: ["イタリアの自治体区域（2026）", "Italian municipalities (2026)"],
     description: ["ISTATの自治体区域を表示します。", "Explore ISTAT municipalities."],
     area: ["対象: イタリアの自治体", "Coverage: Italian municipalities"],
@@ -311,6 +358,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "lt-2026-geoportal-lt-au-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/lt-2026-geoportal-lt-au-adm-rev1.zip",
     title: ["リトアニアの行政単位（2026）", "Lithuanian administrative units (2026)"],
     description: ["INSPIRE行政単位を表示します。", "Explore Lithuanian INSPIRE administrative units."],
     area: ["対象: リトアニアの行政単位", "Coverage: Lithuanian administrative units"],
@@ -321,6 +369,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "lv-2026-data-gov-lv-varis-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/lv-2026-data-gov-lv-varis-adm-rev1.zip",
     title: ["ラトビアの行政区域（2026）", "Latvian administrative areas (2026)"],
     description: ["住所登録簿の市・Pagastsを表示します。", "Explore address-register cities and parishes."],
     area: ["対象: ラトビアの市・Pagasts", "Coverage: Latvian cities and parishes"],
@@ -331,6 +380,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "ro-2025-ancpi-ro-uat-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/ro-2025-ancpi-ro-uat-adm-rev1.zip",
     title: ["ルーマニアの地方行政区域（2025）", "Romanian local administrative areas (2025)"],
     description: ["ANCPIのUATとブカレスト区を表示します。", "Explore ANCPI UAT areas and Bucharest sectors."],
     area: ["対象: ルーマニアのUAT・ブカレスト区", "Coverage: Romanian UAT areas and Bucharest sectors"],
@@ -341,6 +391,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "se-2025-scb-se-regso-stat-regso-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/se-2025-scb-se-regso-stat-regso-rev1.zip",
     title: ["スウェーデンのRegSO統計区域（2025）", "Swedish RegSO statistical areas (2025)"],
     description: ["SCBのRegSO統計区域を表示します。", "Explore SCB RegSO statistical areas."],
     area: ["対象: スウェーデンのRegSO統計区域", "Coverage: Swedish RegSO statistical areas"],
@@ -351,6 +402,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "ci-2021-anstat-ci-sprefectures-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/ci-2021-anstat-ci-sprefectures-adm-rev1.zip",
     title: ["コートジボワールの副県区域（RGPH 2021由来）", "Côte d’Ivoire sub-prefecture boundaries (RGPH 2021-derived)"],
     description: ["ANStatの副県区域と上位名称階層を表示します。", "Explore ANStat sub-prefectures and their parent name hierarchy."],
     area: ["対象: コートジボワールの副県区域", "Coverage: Côte d’Ivoire sub-prefecture boundaries"],
@@ -370,6 +422,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "cy-2024-data-gov-cy-administrative-units-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/cy-2024-data-gov-cy-administrative-units-adm-rev1.zip",
     title: ["キプロスの行政区域（2024年8月）", "Cyprus administrative units (August 2024)"],
     description: ["市・共同体等の細区画と街区の行政境界を表示します。", "Explore local administrative units and quarters."],
     area: ["対象: キプロスの行政区域", "Coverage: Cyprus administrative units"],
@@ -389,6 +442,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "qa-2015-data-gov-qa-npc-od-c0-00621-adm1-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/qa-2015-data-gov-qa-npc-od-c0-00621-adm1-rev1.zip",
     title: ["カタールの自治体区域（2015年国勢調査付属）", "Qatar municipalities (2015 census source)"],
     description: ["国勢調査に付属する8自治体の区域を表示します。", "Explore eight municipal boundaries accompanying the census data."],
     area: ["対象: カタールの自治体区域", "Coverage: Qatar municipalities"],
@@ -408,6 +462,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "sg-2019-data-gov-sg-master-plan-subzone-no-sea-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/sg-2019-data-gov-sg-master-plan-subzone-no-sea-rev1.zip",
     title: ["シンガポールの計画区域（No Sea）（Master Plan 2019）", "Singapore planning subzones (no sea) (Master Plan 2019)"],
     description: ["URAのMaster Plan 2019の計画区域を表示します。", "Explore URA Master Plan 2019 planning subzones."],
     area: ["対象: シンガポールの計画区域（No Sea）", "Coverage: Singapore planning subzones (no sea)"],
@@ -427,6 +482,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "lu-2026-data-public-lu-limadmin-cadastral-section-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/lu-2026-data-public-lu-limadmin-cadastral-section-rev1.zip",
     title: ["ルクセンブルクの地籍区域（2026-10-05版）", "Luxembourg cadastral sections (2026-10-05 edition)"],
     description: ["limadminの地籍区域を表示します。", "Explore cadastral sections from limadmin."],
     area: ["対象: ルクセンブルクの地籍区域", "Coverage: Luxembourg cadastral sections"],
@@ -446,6 +502,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "br-2022-ibge-gov-br-distritos-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/br-2022-ibge-gov-br-distritos-adm-rev1.zip",
     title: ["ブラジルのIBGE地区区域（2022年国勢調査）", "Brazil IBGE district boundaries (2022 census)"],
     description: ["IBGEの2022年国勢調査の地区区域を表示します。", "Explore IBGE districts from the final 2022 census territorial grid."],
     area: ["対象: ブラジルのIBGE地区区域", "Coverage: Brazil ibge district boundaries"],
@@ -465,6 +522,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "cl-2023-ine-gob-cl-apc-stat-distrito-censal-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/cl-2023-ine-gob-cl-apc-stat-distrito-censal-rev1.zip",
     title: ["チリの国勢調査地区（APC 2023）", "Chile census districts (APC 2023)"],
     description: ["INEのActualización Precensal 2023の調査地区を表示します。", "Explore census districts from INE Actualización Precensal 2023."],
     area: ["対象: チリの国勢調査地区", "Coverage: Chile census districts"],
@@ -484,6 +542,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "si-2026-ipi-eprostor-gov-si-rpe-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/si-2026-ipi-eprostor-gov-si-rpe-adm-rev1.zip",
     title: ["スロベニアの集落区域（2026-09-27配布版）", "Slovenia settlement boundaries (2026-09-27 distribution)"],
     description: ["RPEの集落（Naselje）区域を表示します。", "Explore RPE settlement (Naselje) boundaries."],
     area: ["対象: スロベニアの集落区域", "Coverage: Slovenia settlement boundaries"],
@@ -503,6 +562,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "lr-2022-lisgis-gov-lr-geography-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/lr-2022-lisgis-gov-lr-geography-adm-rev1.zip",
     title: ["リベリアのClan区域（2022）", "Liberia clan boundaries (2022)"],
     description: ["LISGISのCounty・District・Clan名称階層を持つClan区域を表示します。", "Explore LISGIS clans with County, District and Clan names."],
     area: ["対象: リベリアのClan区域", "Coverage: Liberia clan boundaries"],
@@ -522,6 +582,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "is-2022-natt-is-is-au-lmi-adm1-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/is-2022-natt-is-is-au-lmi-adm1-rev1.zip",
     title: ["アイスランドの自治体区域（INSPIRE 2022）", "Iceland municipalities (INSPIRE 2022)"],
     description: ["INSPIRE版の自治体区域を表示します。", "Explore municipality boundaries from the INSPIRE edition."],
     area: ["対象: アイスランドの自治体区域", "Coverage: Iceland municipalities"],
@@ -541,6 +602,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "me-undated-opendata-gov-me-opstine-adm1-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/me-undated-opendata-gov-me-opstine-adm1-rev1.zip",
     title: ["モンテネグロの自治体区域（基準年不詳）", "Montenegro municipalities (reference year unknown)"],
     description: ["原典Opštineの自治体区域を表示します。", "Explore municipal areas from the source Opštine layer."],
     area: ["対象: モンテネグロの自治体区域", "Coverage: Montenegro municipalities"],
@@ -560,6 +622,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "sk-2026-skgeodesy-sk-zbgis-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/sk-2026-skgeodesy-sk-zbgis-adm-rev1.zip",
     title: ["スロバキアの自治体相当区域（2026・一部2024）", "Slovakia municipality-level areas (2026 / some 2024)"],
     description: ["ZBGISの基本レベルの自治体相当区域を表示します。", "Explore ZBGIS basic municipality-level boundaries."],
     area: ["対象: スロバキアの自治体相当区域", "Coverage: Slovakia municipality-level areas"],
@@ -579,6 +642,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "rs-undated-data-gov-rs-hypso-struct-settl-adm-rev1",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/rs-undated-data-gov-rs-hypso-struct-settl-adm-rev1.zip",
     title: ["セルビアの集落区域（基準年不詳）", "Serbia settlement boundaries (reference year unknown)"],
     description: ["GeoanalitičariのHypso_Struct_Settlに由来する集落区域を表示します。", "Explore settlement boundaries derived from Geoanalitičari Hypso_Struct_Settl."],
     area: ["対象: セルビアの集落区域", "Coverage: Serbia settlement boundaries"],

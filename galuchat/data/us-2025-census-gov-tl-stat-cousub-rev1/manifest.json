@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "type": "galuchat-gis-dataset-subset",
+  "id": "us-2025-census-gov-tl-stat-cousub-rev1",
+  "sourceArchive": "us-2025-census-gov-tl-stat-cousub-rev1.zip",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.6/us-2025-census-gov-tl-stat-cousub-rev1.zip",
+  "sdkVersion": "0.2.8",
+  "formats": {
+    "wgsmapset": 3,
+    "imageChunk": "GI01",
+    "gisWordBook": 0
+  },
+  "files": {
+    "maps": [
+      {
+        "id": "unit-inv-10000",
+        "unitInv": 10000,
+        "cellSize": 16384,
+        "path": "tl_2025_us_cousub_WGS84-grid-16384-10000.wgsmapset.glc",
+        "size": 24375014,
+        "sha256": "d0123d896c7eb1478579d8cda4c332458f9ee878b8540d4555838788b4e96e57",
+        "default": false
+      },
+      {
+        "id": "unit-inv-1000",
+        "unitInv": 1000,
+        "cellSize": 8192,
+        "path": "tl_2025_us_cousub_WGS84-grid-8192-1000.wgsmapset.glc",
+        "size": 3953814,
+        "sha256": "aa63e7a0696a69867670509e545d68fe0c482798e9dbb60b4772b34a54831453",
+        "default": true
+      },
+      {
+        "id": "unit-inv-100",
+        "unitInv": 100,
+        "cellSize": 512,
+        "path": "tl_2025_us_cousub_WGS84-grid-512-100.wgsmapset.glc",
+        "size": 715342,
+        "sha256": "7f2b4f7d90fe40023cc2d3994066bf565b1e59cbea58c8baa712b253f7e90ff8",
+        "default": false
+      }
+    ],
+    "wordbooks": [
+      {
+        "id": "utf8",
+        "textEncoding": "utf8",
+        "tokenEncoding": "utf-8",
+        "default": true,
+        "path": "tl_2025_us_cousub.giswordbook",
+        "size": 545658,
+        "sha256": "7fbc86077a7c74747b4af5441253cbb2b6d55db78b7805347311d2e43c16c586",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "tl_2025_us_cousub.en.giswordbook",
+        "size": 545575,
+        "sha256": "0f14588bc0c6e1be9990947d1f71bf6f22ad7b99b805c0065cca2eba0dbbb3a3"
+      }
+    ],
+    "notice": {
+      "path": "NOTICE.md",
+      "size": 6780,
+      "sha256": "4127c9c6ce976c305e26fcce62cf61a786f0b31e3f03371906f4e04b8c5ad927"
+    },
+    "dataSpec": {
+      "path": "data-spec.md",
+      "size": 11958,
+      "sha256": "a7fc3dd8f7bfda918d4ed21f04bf7feb54396102b38842afb8d2df23b195c97c"
+    },
+    "names": {
+      "path": "tl_2025_us_cousub.names.csv",
+      "size": 4972913,
+      "sha256": "c8eae5784ed0397c6a40270566f7a8cd0bfd8732c3c1d09388bfc226154a0744"
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 14653,
+        "sha256": "9350f1274bdcf3eb00d24739753c758ceaa5512f2dc415b6b7422021b649ad98"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "tl_2025_us_cousub.en.names.csv",
+        "size": 5167649,
+        "sha256": "239d981b3cdf8737d411771fbd7b95c8dfbc87d7bcbc7513a9ed4ebde6c87469"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
+  }
+}

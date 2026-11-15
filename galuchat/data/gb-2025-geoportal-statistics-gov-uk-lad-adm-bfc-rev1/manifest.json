@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "gb-2025-geoportal-statistics-gov-uk-lad-adm-bfc-rev1",
   "sourceArchive": "gb-2025-geoportal-statistics-gov-uk-lad-adm-bfc-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/gb-2025-geoportal-statistics-gov-uk-lad-adm-bfc-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "LAD_DEC_2025_UK_BFC.giswordbook",
         "size": 6379,
-        "sha256": "28b7bbf991a8cec4b85293855192ba86cb649936f6aa2602b606a56087ba5759"
+        "sha256": "28b7bbf991a8cec4b85293855192ba86cb649936f6aa2602b606a56087ba5759",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "LAD_DEC_2025_UK_BFC.en.giswordbook",
+        "size": 6438,
+        "sha256": "72a9fc6657a761a9a9f171dbc6260c347bb9540597ecdcd88c96db590c12ac16"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "LAD_DEC_2025_UK_BFC.names.csv",
       "size": 29450,
       "sha256": "3bfd7e13010d7a01c76e675bd54baa12ecdc3178cfeefc7aa431690caeb230a2"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 8248,
+        "sha256": "d58b7d749a705638bb12af0b3afa6728e9db21455dcd246e6f18bb618fd313ab"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "LAD_DEC_2025_UK_BFC.en.names.csv",
+        "size": 36993,
+        "sha256": "855e1e274a7e9ba21d9ffc94cca79f3ab64366e428968f54f2c6fe69940404f2"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

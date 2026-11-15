@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "qa-2015-data-gov-qa-npc-od-c0-00621-adm1-rev1",
   "sourceArchive": "qa-2015-data-gov-qa-npc-od-c0-00621-adm1-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/qa-2015-data-gov-qa-npc-od-c0-00621-adm1-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "qatar_municipalities_2015.giswordbook",
         "size": 431,
-        "sha256": "6e9372d9c64c9ec4f9614c7800f60e25f9bc2129800fa57b916589bc787ff054"
+        "sha256": "6e9372d9c64c9ec4f9614c7800f60e25f9bc2129800fa57b916589bc787ff054",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "qatar_municipalities_2015.en.giswordbook",
+        "size": 599,
+        "sha256": "4efbd3b4c6feb33b1c12cf2d612e9624876d72fbab41e913ce82f1b21b3052f7"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "qatar_municipalities_2015.names.csv",
       "size": 168,
       "sha256": "c9cf4b71646474cd5b04fba48aadc0eac6f0e59479a2c15714d30f72f72b43df"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 10129,
+        "sha256": "fce01610975fb310b7e2530b92d9881bc57d3f3ba0e75c7b79713974c21c1b4c"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "qatar_municipalities_2015.en.names.csv",
+        "size": 635,
+        "sha256": "215d99940b895c59cba099652e53ad2cfa60d0cd91dc54decce46fa6beab6702"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

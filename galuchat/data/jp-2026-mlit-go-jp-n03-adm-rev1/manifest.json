@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "jp-2026-mlit-go-jp-n03-adm-rev1",
   "sourceArchive": "jp-2026-mlit-go-jp-n03-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/jp-2026-mlit-go-jp-n03-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "N03-20260101.giswordbook",
         "size": 31922,
-        "sha256": "84512bf7f7f1fa004da6379ea7eb560eaa75806f08020a27c175e93691004449"
+        "sha256": "84512bf7f7f1fa004da6379ea7eb560eaa75806f08020a27c175e93691004449",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "N03-20260101.en.giswordbook",
+        "size": 31277,
+        "sha256": "31b1b8be7c35df48a74672bfbb970c2e7cd656d202ff63fc8d931ed3d949173c"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "X7115_metadata.xml",
       "size": 6741,
       "sha256": "fc9c29f0b6933cfeaf0ed3efd0fa4acf3238faad486234cf302b13148ad88f84"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 7532,
+        "sha256": "9e7f8a8457126044d7ca95c53a63ad85233689e81428867b52ef3727214b8b74"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "N03-20260101.en.names.csv",
+        "size": 575668,
+        "sha256": "832a7b936b60996a228f6ce03fde77360eef1bde52c0c49371ad5aac768a2b1f"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

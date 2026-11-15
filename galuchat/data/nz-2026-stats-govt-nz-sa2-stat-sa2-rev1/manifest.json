@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "nz-2026-stats-govt-nz-sa2-stat-sa2-rev1",
   "sourceArchive": "nz-2026-stats-govt-nz-sa2-stat-sa2-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/nz-2026-stats-govt-nz-sa2-stat-sa2-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "statsnz-sa2-2026.giswordbook",
         "size": 41633,
-        "sha256": "641b3a03e443ae6f549570ff2af0e1e8f65cd8beb1773ed0d695a4cda087c6bf"
+        "sha256": "641b3a03e443ae6f549570ff2af0e1e8f65cd8beb1773ed0d695a4cda087c6bf",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "statsnz-sa2-2026.en.giswordbook",
+        "size": 41114,
+        "sha256": "a7b4130e5c057e816fddb0afa63c66b1330b89192eb411bd425164cbaccbc2d5"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "statsnz-sa2-2026.names.csv",
       "size": 231580,
       "sha256": "fb62fa06d173ac5f42b0b2480caf7cc27fddfcf8cdfaf6252fecfb640f7ae9db"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 11829,
+        "sha256": "4276540e3b73201d5f6cdc2cfda606875197d724b48c7530e9286d08513eebe9"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "statsnz-sa2-2026.en.names.csv",
+        "size": 273225,
+        "sha256": "8f76627e0101dd4f2740d15e481e8633dd3f6929fa965f440cb4cce9064d0792"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

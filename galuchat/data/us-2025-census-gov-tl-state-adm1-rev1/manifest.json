@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "us-2025-census-gov-tl-state-adm1-rev1",
   "sourceArchive": "us-2025-census-gov-tl-state-adm1-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/us-2025-census-gov-tl-state-adm1-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "tl_2025_us_state.giswordbook",
         "size": 1283,
-        "sha256": "30adc1e795bbfd1c960133f7cfd9bc9e7a12b5e04925f6e767104a86f13c6217"
+        "sha256": "30adc1e795bbfd1c960133f7cfd9bc9e7a12b5e04925f6e767104a86f13c6217",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "tl_2025_us_state.en.giswordbook",
+        "size": 1156,
+        "sha256": "a1aad847f1a5af1e7b3377ea2bd543d5c17b3bf656c743dfed1271702a7b4eac"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "tl_2025_us_state.names.csv",
       "size": 1762,
       "sha256": "2539698c9f4bb03e50f0b636c871e771d3d5b6ae8ebfa01681df7a7f0b3fa1e8"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 7459,
+        "sha256": "b0f03fd0dc34e1d6609b207fdb48fcc759eecc5e2f2b84d76ef0d8806c0a7e2f"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "tl_2025_us_state.en.names.csv",
+        "size": 3529,
+        "sha256": "c0a1a9262b376009bc6b82b80804633975ab727ed8873b4899debbe3c384adbb"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

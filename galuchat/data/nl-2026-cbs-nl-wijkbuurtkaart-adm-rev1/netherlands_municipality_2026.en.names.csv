@@ -1,0 +1,424 @@
+wordbook_code,source_area_1,source_area_2,source_attribute_1,en_area_1,en_area_2,en_attribute_1,rule_id,adoption
+1,Groningen,Groningen,NEE,Groningen,Groningen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+2,Flevoland,Almere,JA,Flevoland,Almere,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+3,Flevoland,Almere,NEE,Flevoland,Almere,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+4,Groningen,Stadskanaal,NEE,Groningen,Stadskanaal,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+5,Groningen,Veendam,NEE,Groningen,Veendam,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+6,Flevoland,Zeewolde,JA,Flevoland,Zeewolde,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+7,Flevoland,Zeewolde,NEE,Flevoland,Zeewolde,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+8,Fryslân,Achtkarspelen,NEE,Fryslan,Achtkarspelen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+9,Fryslân,Ameland,JA,Fryslan,Ameland,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+10,Fryslân,Ameland,NEE,Fryslan,Ameland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+11,Fryslân,Harlingen,JA,Fryslan,Harlingen,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+12,Fryslân,Harlingen,NEE,Fryslan,Harlingen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+13,Fryslân,Heerenveen,NEE,Fryslan,Heerenveen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+14,Fryslân,Leeuwarden,NEE,Fryslan,Leeuwarden,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+15,Fryslân,Ooststellingwerf,NEE,Fryslan,Ooststellingwerf,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+16,Fryslân,Opsterland,NEE,Fryslan,Opsterland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+17,Fryslân,Schiermonnikoog,JA,Fryslan,Schiermonnikoog,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+18,Fryslân,Schiermonnikoog,NEE,Fryslan,Schiermonnikoog,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+19,Fryslân,Smallingerland,NEE,Fryslan,Smallingerland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+20,Fryslân,Terschelling,JA,Fryslan,Terschelling,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+21,Fryslân,Terschelling,NEE,Fryslan,Terschelling,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+22,Fryslân,Vlieland,JA,Fryslan,Vlieland,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+23,Fryslân,Vlieland,NEE,Fryslan,Vlieland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+24,Fryslân,Weststellingwerf,NEE,Fryslan,Weststellingwerf,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+25,Drenthe,Assen,NEE,Drenthe,Assen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+26,Drenthe,Coevorden,NEE,Drenthe,Coevorden,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+27,Drenthe,Emmen,NEE,Drenthe,Emmen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+28,Drenthe,Hoogeveen,NEE,Drenthe,Hoogeveen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+29,Drenthe,Meppel,NEE,Drenthe,Meppel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+30,Overijssel,Almelo,NEE,Overijssel,Almelo,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+31,Overijssel,Borne,NEE,Overijssel,Borne,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+32,Overijssel,Dalfsen,NEE,Overijssel,Dalfsen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+33,Overijssel,Deventer,NEE,Overijssel,Deventer,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+34,Overijssel,Enschede,NEE,Overijssel,Enschede,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+35,Overijssel,Haaksbergen,NEE,Overijssel,Haaksbergen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+36,Overijssel,Hardenberg,NEE,Overijssel,Hardenberg,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+37,Overijssel,Hellendoorn,NEE,Overijssel,Hellendoorn,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+38,Overijssel,Hengelo (O.),NEE,Overijssel,Hengelo (O.),NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+39,Overijssel,Kampen,JA,Overijssel,Kampen,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+40,Overijssel,Kampen,NEE,Overijssel,Kampen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+41,Overijssel,Losser,NEE,Overijssel,Losser,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+42,Flevoland,Noordoostpolder,JA,Flevoland,Noordoostpolder,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+43,Flevoland,Noordoostpolder,NEE,Flevoland,Noordoostpolder,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+44,Overijssel,Oldenzaal,NEE,Overijssel,Oldenzaal,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+45,Overijssel,Ommen,NEE,Overijssel,Ommen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+46,Overijssel,Raalte,NEE,Overijssel,Raalte,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+47,Overijssel,Staphorst,NEE,Overijssel,Staphorst,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+48,Overijssel,Tubbergen,NEE,Overijssel,Tubbergen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+49,Flevoland,Urk,JA,Flevoland,Urk,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+50,Flevoland,Urk,NEE,Flevoland,Urk,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+51,Overijssel,Wierden,NEE,Overijssel,Wierden,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+52,Overijssel,Zwolle,NEE,Overijssel,Zwolle,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+53,Gelderland,Aalten,NEE,Gelderland,Aalten,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+54,Gelderland,Apeldoorn,NEE,Gelderland,Apeldoorn,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+55,Gelderland,Arnhem,NEE,Gelderland,Arnhem,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+56,Gelderland,Barneveld,NEE,Gelderland,Barneveld,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+57,Gelderland,Beuningen,NEE,Gelderland,Beuningen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+58,Gelderland,Brummen,NEE,Gelderland,Brummen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+59,Gelderland,Buren,NEE,Gelderland,Buren,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+60,Gelderland,Culemborg,NEE,Gelderland,Culemborg,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+61,Gelderland,Doesburg,NEE,Gelderland,Doesburg,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+62,Gelderland,Doetinchem,NEE,Gelderland,Doetinchem,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+63,Gelderland,Druten,NEE,Gelderland,Druten,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+64,Gelderland,Duiven,NEE,Gelderland,Duiven,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+65,Gelderland,Ede,NEE,Gelderland,Ede,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+66,Gelderland,Elburg,JA,Gelderland,Elburg,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+67,Gelderland,Elburg,NEE,Gelderland,Elburg,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+68,Gelderland,Epe,NEE,Gelderland,Epe,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+69,Gelderland,Ermelo,JA,Gelderland,Ermelo,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+70,Gelderland,Ermelo,NEE,Gelderland,Ermelo,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+71,Gelderland,Harderwijk,JA,Gelderland,Harderwijk,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+72,Gelderland,Harderwijk,NEE,Gelderland,Harderwijk,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+73,Gelderland,Hattem,NEE,Gelderland,Hattem,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+74,Gelderland,Heerde,NEE,Gelderland,Heerde,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+75,Gelderland,Heumen,NEE,Gelderland,Heumen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+76,Gelderland,Lochem,NEE,Gelderland,Lochem,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+77,Gelderland,Maasdriel,NEE,Gelderland,Maasdriel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+78,Gelderland,Nijkerk,JA,Gelderland,Nijkerk,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+79,Gelderland,Nijkerk,NEE,Gelderland,Nijkerk,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+80,Gelderland,Nijmegen,NEE,Gelderland,Nijmegen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+81,Gelderland,Oldebroek,JA,Gelderland,Oldebroek,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+82,Gelderland,Oldebroek,NEE,Gelderland,Oldebroek,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+83,Gelderland,Putten,JA,Gelderland,Putten,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+84,Gelderland,Putten,NEE,Gelderland,Putten,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+85,Gelderland,Renkum,NEE,Gelderland,Renkum,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+86,Gelderland,Rheden,NEE,Gelderland,Rheden,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+87,Gelderland,Rozendaal,NEE,Gelderland,Rozendaal,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+88,Gelderland,Scherpenzeel,NEE,Gelderland,Scherpenzeel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+89,Gelderland,Tiel,NEE,Gelderland,Tiel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+90,Gelderland,Voorst,NEE,Gelderland,Voorst,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+91,Gelderland,Wageningen,NEE,Gelderland,Wageningen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+92,Gelderland,Westervoort,NEE,Gelderland,Westervoort,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+93,Gelderland,Winterswijk,NEE,Gelderland,Winterswijk,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+94,Gelderland,Wijchen,NEE,Gelderland,Wijchen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+95,Gelderland,Zaltbommel,NEE,Gelderland,Zaltbommel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+96,Gelderland,Zevenaar,NEE,Gelderland,Zevenaar,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+97,Gelderland,Zutphen,NEE,Gelderland,Zutphen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+98,Gelderland,Nunspeet,JA,Gelderland,Nunspeet,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+99,Gelderland,Nunspeet,NEE,Gelderland,Nunspeet,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+100,Flevoland,Dronten,JA,Flevoland,Dronten,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+101,Flevoland,Dronten,NEE,Flevoland,Dronten,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+102,Utrecht,Amersfoort,NEE,Utrecht,Amersfoort,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+103,Utrecht,Baarn,NEE,Utrecht,Baarn,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+104,Utrecht,De Bilt,NEE,Utrecht,De Bilt,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+105,Utrecht,Bunnik,NEE,Utrecht,Bunnik,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+106,Utrecht,Bunschoten,JA,Utrecht,Bunschoten,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+107,Utrecht,Bunschoten,NEE,Utrecht,Bunschoten,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+108,Utrecht,Eemnes,JA,Utrecht,Eemnes,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+109,Utrecht,Eemnes,NEE,Utrecht,Eemnes,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+110,Utrecht,Houten,NEE,Utrecht,Houten,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+111,Utrecht,Leusden,NEE,Utrecht,Leusden,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+112,Utrecht,Lopik,NEE,Utrecht,Lopik,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+113,Utrecht,Montfoort,NEE,Utrecht,Montfoort,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+114,Utrecht,Renswoude,NEE,Utrecht,Renswoude,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+115,Utrecht,Rhenen,NEE,Utrecht,Rhenen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+116,Utrecht,Soest,NEE,Utrecht,Soest,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+117,Utrecht,Utrecht,NEE,Utrecht,Utrecht,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+118,Utrecht,Veenendaal,NEE,Utrecht,Veenendaal,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+119,Utrecht,Woudenberg,NEE,Utrecht,Woudenberg,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+120,Utrecht,Wijk bij Duurstede,NEE,Utrecht,Wijk bij Duurstede,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+121,Utrecht,IJsselstein,NEE,Utrecht,IJsselstein,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+122,Utrecht,Zeist,NEE,Utrecht,Zeist,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+123,Utrecht,Nieuwegein,NEE,Utrecht,Nieuwegein,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+124,Noord-Holland,Aalsmeer,NEE,Noord-Holland,Aalsmeer,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+125,Noord-Holland,Alkmaar,NEE,Noord-Holland,Alkmaar,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+126,Noord-Holland,Amstelveen,NEE,Noord-Holland,Amstelveen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+127,Noord-Holland,Amsterdam,JA,Noord-Holland,Amsterdam,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+128,Noord-Holland,Amsterdam,NEE,Noord-Holland,Amsterdam,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+129,Noord-Holland,Bergen (NH.),JA,Noord-Holland,Bergen (NH.),JA,retain-source-latin-ascii-cldr48-v1,source-latin
+130,Noord-Holland,Bergen (NH.),NEE,Noord-Holland,Bergen (NH.),NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+131,Noord-Holland,Beverwijk,JA,Noord-Holland,Beverwijk,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+132,Noord-Holland,Beverwijk,NEE,Noord-Holland,Beverwijk,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+133,Noord-Holland,Blaricum,JA,Noord-Holland,Blaricum,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+134,Noord-Holland,Blaricum,NEE,Noord-Holland,Blaricum,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+135,Noord-Holland,Bloemendaal,JA,Noord-Holland,Bloemendaal,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+136,Noord-Holland,Bloemendaal,NEE,Noord-Holland,Bloemendaal,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+137,Noord-Holland,Castricum,JA,Noord-Holland,Castricum,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+138,Noord-Holland,Castricum,NEE,Noord-Holland,Castricum,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+139,Noord-Holland,Diemen,JA,Noord-Holland,Diemen,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+140,Noord-Holland,Diemen,NEE,Noord-Holland,Diemen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+141,Noord-Holland,Edam-Volendam,JA,Noord-Holland,Edam-Volendam,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+142,Noord-Holland,Edam-Volendam,NEE,Noord-Holland,Edam-Volendam,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+143,Noord-Holland,Enkhuizen,JA,Noord-Holland,Enkhuizen,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+144,Noord-Holland,Enkhuizen,NEE,Noord-Holland,Enkhuizen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+145,Noord-Holland,Haarlem,NEE,Noord-Holland,Haarlem,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+146,Noord-Holland,Haarlemmermeer,NEE,Noord-Holland,Haarlemmermeer,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+147,Noord-Holland,Heemskerk,JA,Noord-Holland,Heemskerk,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+148,Noord-Holland,Heemskerk,NEE,Noord-Holland,Heemskerk,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+149,Noord-Holland,Heemstede,NEE,Noord-Holland,Heemstede,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+150,Noord-Holland,Heiloo,NEE,Noord-Holland,Heiloo,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+151,Noord-Holland,Den Helder,JA,Noord-Holland,Den Helder,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+152,Noord-Holland,Den Helder,NEE,Noord-Holland,Den Helder,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+153,Noord-Holland,Hilversum,NEE,Noord-Holland,Hilversum,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+154,Noord-Holland,Hoorn,JA,Noord-Holland,Hoorn,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+155,Noord-Holland,Hoorn,NEE,Noord-Holland,Hoorn,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+156,Noord-Holland,Huizen,JA,Noord-Holland,Huizen,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+157,Noord-Holland,Huizen,NEE,Noord-Holland,Huizen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+158,Noord-Holland,Landsmeer,NEE,Noord-Holland,Landsmeer,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+159,Noord-Holland,Laren (NH.),NEE,Noord-Holland,Laren (NH.),NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+160,Noord-Holland,Medemblik,JA,Noord-Holland,Medemblik,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+161,Noord-Holland,Medemblik,NEE,Noord-Holland,Medemblik,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+162,Noord-Holland,Oostzaan,NEE,Noord-Holland,Oostzaan,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+163,Noord-Holland,Opmeer,NEE,Noord-Holland,Opmeer,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+164,Noord-Holland,Ouder-Amstel,NEE,Noord-Holland,Ouder-Amstel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+165,Noord-Holland,Purmerend,NEE,Noord-Holland,Purmerend,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+166,Noord-Holland,Schagen,JA,Noord-Holland,Schagen,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+167,Noord-Holland,Schagen,NEE,Noord-Holland,Schagen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+168,Noord-Holland,Texel,JA,Noord-Holland,Texel,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+169,Noord-Holland,Texel,NEE,Noord-Holland,Texel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+170,Noord-Holland,Uitgeest,NEE,Noord-Holland,Uitgeest,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+171,Noord-Holland,Uithoorn,NEE,Noord-Holland,Uithoorn,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+172,Noord-Holland,Velsen,JA,Noord-Holland,Velsen,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+173,Noord-Holland,Velsen,NEE,Noord-Holland,Velsen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+174,Noord-Holland,Zandvoort,JA,Noord-Holland,Zandvoort,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+175,Noord-Holland,Zandvoort,NEE,Noord-Holland,Zandvoort,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+176,Noord-Holland,Zaanstad,NEE,Noord-Holland,Zaanstad,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+177,Zuid-Holland,Alblasserdam,NEE,Zuid-Holland,Alblasserdam,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+178,Zuid-Holland,Alphen aan den Rijn,NEE,Zuid-Holland,Alphen aan den Rijn,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+179,Zuid-Holland,Barendrecht,NEE,Zuid-Holland,Barendrecht,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+180,Noord-Holland,Drechterland,JA,Noord-Holland,Drechterland,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+181,Noord-Holland,Drechterland,NEE,Noord-Holland,Drechterland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+182,Zuid-Holland,Capelle aan den IJssel,NEE,Zuid-Holland,Capelle aan den IJssel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+183,Zuid-Holland,Delft,NEE,Zuid-Holland,Delft,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+184,Zuid-Holland,Dordrecht,JA,Zuid-Holland,Dordrecht,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+185,Zuid-Holland,Dordrecht,NEE,Zuid-Holland,Dordrecht,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+186,Zuid-Holland,Gorinchem,NEE,Zuid-Holland,Gorinchem,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+187,Zuid-Holland,Gouda,NEE,Zuid-Holland,Gouda,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+188,Zuid-Holland,'s-Gravenhage,JA,Zuid-Holland,'s-Gravenhage,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+189,Zuid-Holland,'s-Gravenhage,NEE,Zuid-Holland,'s-Gravenhage,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+190,Zuid-Holland,Hardinxveld-Giessendam,NEE,Zuid-Holland,Hardinxveld-Giessendam,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+191,Zuid-Holland,Hendrik-Ido-Ambacht,NEE,Zuid-Holland,Hendrik-Ido-Ambacht,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+192,Noord-Holland,Stede Broec,JA,Noord-Holland,Stede Broec,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+193,Noord-Holland,Stede Broec,NEE,Noord-Holland,Stede Broec,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+194,Zuid-Holland,Hillegom,NEE,Zuid-Holland,Hillegom,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+195,Zuid-Holland,Katwijk,JA,Zuid-Holland,Katwijk,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+196,Zuid-Holland,Katwijk,NEE,Zuid-Holland,Katwijk,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+197,Zuid-Holland,Krimpen aan den IJssel,NEE,Zuid-Holland,Krimpen aan den IJssel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+198,Zuid-Holland,Leiden,NEE,Zuid-Holland,Leiden,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+199,Zuid-Holland,Leiderdorp,NEE,Zuid-Holland,Leiderdorp,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+200,Zuid-Holland,Lisse,NEE,Zuid-Holland,Lisse,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+201,Zuid-Holland,Maassluis,NEE,Zuid-Holland,Maassluis,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+202,Zuid-Holland,Nieuwkoop,NEE,Zuid-Holland,Nieuwkoop,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+203,Zuid-Holland,Noordwijk,JA,Zuid-Holland,Noordwijk,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+204,Zuid-Holland,Noordwijk,NEE,Zuid-Holland,Noordwijk,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+205,Zuid-Holland,Oegstgeest,NEE,Zuid-Holland,Oegstgeest,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+206,Utrecht,Oudewater,NEE,Utrecht,Oudewater,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+207,Zuid-Holland,Papendrecht,NEE,Zuid-Holland,Papendrecht,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+208,Zuid-Holland,Ridderkerk,NEE,Zuid-Holland,Ridderkerk,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+209,Zuid-Holland,Rotterdam,JA,Zuid-Holland,Rotterdam,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+210,Zuid-Holland,Rotterdam,NEE,Zuid-Holland,Rotterdam,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+211,Zuid-Holland,Rijswijk (ZH.),NEE,Zuid-Holland,Rijswijk (ZH.),NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+212,Zuid-Holland,Schiedam,NEE,Zuid-Holland,Schiedam,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+213,Zuid-Holland,Sliedrecht,NEE,Zuid-Holland,Sliedrecht,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+214,Zuid-Holland,Albrandswaard,NEE,Zuid-Holland,Albrandswaard,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+215,Zuid-Holland,Vlaardingen,NEE,Zuid-Holland,Vlaardingen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+216,Zuid-Holland,Voorschoten,NEE,Zuid-Holland,Voorschoten,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+217,Zuid-Holland,Waddinxveen,NEE,Zuid-Holland,Waddinxveen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+218,Zuid-Holland,Wassenaar,JA,Zuid-Holland,Wassenaar,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+219,Zuid-Holland,Wassenaar,NEE,Zuid-Holland,Wassenaar,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+220,Utrecht,Woerden,NEE,Utrecht,Woerden,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+221,Zuid-Holland,Zoetermeer,NEE,Zuid-Holland,Zoetermeer,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+222,Zuid-Holland,Zoeterwoude,NEE,Zuid-Holland,Zoeterwoude,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+223,Zuid-Holland,Zwijndrecht,NEE,Zuid-Holland,Zwijndrecht,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+224,Zeeland,Borsele,JA,Zeeland,Borsele,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+225,Zeeland,Borsele,NEE,Zeeland,Borsele,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+226,Zeeland,Goes,JA,Zeeland,Goes,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+227,Zeeland,Goes,NEE,Zeeland,Goes,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+228,Gelderland,West Maas en Waal,NEE,Gelderland,West Maas en Waal,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+229,Zeeland,Hulst,JA,Zeeland,Hulst,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+230,Zeeland,Hulst,NEE,Zeeland,Hulst,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+231,Zeeland,Kapelle,JA,Zeeland,Kapelle,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+232,Zeeland,Kapelle,NEE,Zeeland,Kapelle,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+233,Zeeland,Middelburg (Z.),JA,Zeeland,Middelburg (Z.),JA,retain-source-latin-ascii-cldr48-v1,source-latin
+234,Zeeland,Middelburg (Z.),NEE,Zeeland,Middelburg (Z.),NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+235,Zeeland,Reimerswaal,JA,Zeeland,Reimerswaal,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+236,Zeeland,Reimerswaal,NEE,Zeeland,Reimerswaal,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+237,Zeeland,Terneuzen,JA,Zeeland,Terneuzen,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+238,Zeeland,Terneuzen,NEE,Zeeland,Terneuzen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+239,Zeeland,Tholen,JA,Zeeland,Tholen,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+240,Zeeland,Tholen,NEE,Zeeland,Tholen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+241,Zeeland,Veere,JA,Zeeland,Veere,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+242,Zeeland,Veere,NEE,Zeeland,Veere,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+243,Zeeland,Vlissingen,JA,Zeeland,Vlissingen,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+244,Zeeland,Vlissingen,NEE,Zeeland,Vlissingen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+245,Utrecht,De Ronde Venen,NEE,Utrecht,De Ronde Venen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+246,Fryslân,Tytsjerksteradiel,NEE,Fryslan,Tytsjerksteradiel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+247,Noord-Brabant,Asten,NEE,Noord-Brabant,Asten,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+248,Noord-Brabant,Baarle-Nassau,NEE,Noord-Brabant,Baarle-Nassau,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+249,Noord-Brabant,Bergen op Zoom,NEE,Noord-Brabant,Bergen op Zoom,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+250,Noord-Brabant,Best,NEE,Noord-Brabant,Best,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+251,Noord-Brabant,Boekel,NEE,Noord-Brabant,Boekel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+252,Noord-Brabant,Boxtel,NEE,Noord-Brabant,Boxtel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+253,Noord-Brabant,Breda,NEE,Noord-Brabant,Breda,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+254,Noord-Brabant,Deurne,NEE,Noord-Brabant,Deurne,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+255,Groningen,Pekela,NEE,Groningen,Pekela,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+256,Noord-Brabant,Dongen,NEE,Noord-Brabant,Dongen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+257,Noord-Brabant,Eersel,NEE,Noord-Brabant,Eersel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+258,Noord-Brabant,Eindhoven,NEE,Noord-Brabant,Eindhoven,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+259,Noord-Brabant,Etten-Leur,NEE,Noord-Brabant,Etten-Leur,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+260,Noord-Brabant,Geertruidenberg,NEE,Noord-Brabant,Geertruidenberg,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+261,Noord-Brabant,Gilze en Rijen,NEE,Noord-Brabant,Gilze en Rijen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+262,Noord-Brabant,Goirle,NEE,Noord-Brabant,Goirle,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+263,Noord-Brabant,Helmond,NEE,Noord-Brabant,Helmond,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+264,Noord-Brabant,'s-Hertogenbosch,NEE,Noord-Brabant,'s-Hertogenbosch,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+265,Noord-Brabant,Heusden,NEE,Noord-Brabant,Heusden,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+266,Noord-Brabant,Hilvarenbeek,NEE,Noord-Brabant,Hilvarenbeek,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+267,Noord-Brabant,Loon op Zand,NEE,Noord-Brabant,Loon op Zand,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+268,Noord-Brabant,"Nuenen, Gerwen en Nederwetten",NEE,Noord-Brabant,"Nuenen, Gerwen en Nederwetten",NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+269,Noord-Brabant,Oirschot,NEE,Noord-Brabant,Oirschot,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+270,Noord-Brabant,Oisterwijk,NEE,Noord-Brabant,Oisterwijk,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+271,Noord-Brabant,Oosterhout,NEE,Noord-Brabant,Oosterhout,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+272,Noord-Brabant,Oss,NEE,Noord-Brabant,Oss,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+273,Noord-Brabant,Rucphen,NEE,Noord-Brabant,Rucphen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+274,Noord-Brabant,Sint-Michielsgestel,NEE,Noord-Brabant,Sint-Michielsgestel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+275,Noord-Brabant,Someren,NEE,Noord-Brabant,Someren,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+276,Noord-Brabant,Son en Breugel,NEE,Noord-Brabant,Son en Breugel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+277,Noord-Brabant,Steenbergen,JA,Noord-Brabant,Steenbergen,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+278,Noord-Brabant,Steenbergen,NEE,Noord-Brabant,Steenbergen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+279,Noord-Holland,Waterland,JA,Noord-Holland,Waterland,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+280,Noord-Holland,Waterland,NEE,Noord-Holland,Waterland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+281,Noord-Brabant,Tilburg,NEE,Noord-Brabant,Tilburg,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+282,Noord-Brabant,Valkenswaard,NEE,Noord-Brabant,Valkenswaard,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+283,Noord-Brabant,Veldhoven,NEE,Noord-Brabant,Veldhoven,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+284,Noord-Brabant,Vught,NEE,Noord-Brabant,Vught,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+285,Noord-Brabant,Waalre,NEE,Noord-Brabant,Waalre,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+286,Noord-Brabant,Waalwijk,NEE,Noord-Brabant,Waalwijk,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+287,Noord-Brabant,Woensdrecht,NEE,Noord-Brabant,Woensdrecht,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+288,Noord-Brabant,Zundert,NEE,Noord-Brabant,Zundert,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+289,Noord-Holland,Wormerland,NEE,Noord-Holland,Wormerland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+290,Limburg,Landgraaf,NEE,Limburg,Landgraaf,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+291,Limburg,Beek (L.),NEE,Limburg,Beek (L.),NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+292,Limburg,Beesel,NEE,Limburg,Beesel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+293,Limburg,Bergen (L.),NEE,Limburg,Bergen (L.),NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+294,Limburg,Brunssum,NEE,Limburg,Brunssum,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+295,Limburg,Gennep,NEE,Limburg,Gennep,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+296,Limburg,Heerlen,NEE,Limburg,Heerlen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+297,Limburg,Kerkrade,NEE,Limburg,Kerkrade,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+298,Limburg,Maastricht,NEE,Limburg,Maastricht,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+299,Limburg,Meerssen,NEE,Limburg,Meerssen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+300,Limburg,Mook en Middelaar,NEE,Limburg,Mook en Middelaar,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+301,Limburg,Nederweert,NEE,Limburg,Nederweert,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+302,Limburg,Roermond,NEE,Limburg,Roermond,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+303,Limburg,Simpelveld,NEE,Limburg,Simpelveld,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+304,Limburg,Stein (L.),NEE,Limburg,Stein (L.),NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+305,Limburg,Vaals,NEE,Limburg,Vaals,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+306,Limburg,Venlo,NEE,Limburg,Venlo,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+307,Limburg,Venray,NEE,Limburg,Venray,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+308,Limburg,Voerendaal,NEE,Limburg,Voerendaal,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+309,Limburg,Weert,NEE,Limburg,Weert,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+310,Limburg,Valkenburg aan de Geul,NEE,Limburg,Valkenburg aan de Geul,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+311,Flevoland,Lelystad,JA,Flevoland,Lelystad,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+312,Flevoland,Lelystad,NEE,Flevoland,Lelystad,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+313,Limburg,Horst aan de Maas,NEE,Limburg,Horst aan de Maas,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+314,Gelderland,Oude IJsselstreek,NEE,Gelderland,Oude IJsselstreek,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+315,Zuid-Holland,Teylingen,NEE,Zuid-Holland,Teylingen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+316,Utrecht,Utrechtse Heuvelrug,NEE,Utrecht,Utrechtse Heuvelrug,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+317,Gelderland,Oost Gelre,NEE,Gelderland,Oost Gelre,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+318,Noord-Holland,Koggenland,JA,Noord-Holland,Koggenland,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+319,Noord-Holland,Koggenland,NEE,Noord-Holland,Koggenland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+320,Zuid-Holland,Lansingerland,NEE,Zuid-Holland,Lansingerland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+321,Limburg,Leudal,NEE,Limburg,Leudal,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+322,Limburg,Maasgouw,NEE,Limburg,Maasgouw,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+323,Noord-Brabant,Gemert-Bakel,NEE,Noord-Brabant,Gemert-Bakel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+324,Noord-Brabant,Halderberge,NEE,Noord-Brabant,Halderberge,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+325,Noord-Brabant,Heeze-Leende,NEE,Noord-Brabant,Heeze-Leende,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+326,Noord-Brabant,Laarbeek,NEE,Noord-Brabant,Laarbeek,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+327,Noord-Brabant,Reusel-De Mierden,NEE,Noord-Brabant,Reusel-De Mierden,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+328,Limburg,Roerdalen,NEE,Limburg,Roerdalen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+329,Noord-Brabant,Roosendaal,NEE,Noord-Brabant,Roosendaal,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+330,Zeeland,Schouwen-Duiveland,JA,Zeeland,Schouwen-Duiveland,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+331,Zeeland,Schouwen-Duiveland,NEE,Zeeland,Schouwen-Duiveland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+332,Drenthe,Aa en Hunze,NEE,Drenthe,Aa en Hunze,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+333,Drenthe,Borger-Odoorn,NEE,Drenthe,Borger-Odoorn,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+334,Drenthe,De Wolden,NEE,Drenthe,De Wolden,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+335,Zeeland,Noord-Beveland,JA,Zeeland,Noord-Beveland,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+336,Zeeland,Noord-Beveland,NEE,Zeeland,Noord-Beveland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+337,Noord-Holland,Wijdemeren,NEE,Noord-Holland,Wijdemeren,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+338,Drenthe,Noordenveld,NEE,Drenthe,Noordenveld,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+339,Overijssel,Twenterand,NEE,Overijssel,Twenterand,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+340,Drenthe,Westerveld,NEE,Drenthe,Westerveld,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+341,Gelderland,Lingewaard,NEE,Gelderland,Lingewaard,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+342,Noord-Brabant,Cranendonck,NEE,Noord-Brabant,Cranendonck,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+343,Overijssel,Steenwijkerland,JA,Overijssel,Steenwijkerland,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+344,Overijssel,Steenwijkerland,NEE,Overijssel,Steenwijkerland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+345,Noord-Brabant,Moerdijk,JA,Noord-Brabant,Moerdijk,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+346,Noord-Brabant,Moerdijk,NEE,Noord-Brabant,Moerdijk,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+347,Limburg,Echt-Susteren,NEE,Limburg,Echt-Susteren,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+348,Zeeland,Sluis,JA,Zeeland,Sluis,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+349,Zeeland,Sluis,NEE,Zeeland,Sluis,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+350,Noord-Brabant,Drimmelen,NEE,Noord-Brabant,Drimmelen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+351,Noord-Brabant,Bernheze,NEE,Noord-Brabant,Bernheze,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+352,Noord-Brabant,Alphen-Chaam,NEE,Noord-Brabant,Alphen-Chaam,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+353,Noord-Brabant,Bergeijk,NEE,Noord-Brabant,Bergeijk,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+354,Noord-Brabant,Bladel,NEE,Noord-Brabant,Bladel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+355,Limburg,Gulpen-Wittem,NEE,Limburg,Gulpen-Wittem,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+356,Drenthe,Tynaarlo,NEE,Drenthe,Tynaarlo,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+357,Drenthe,Midden-Drenthe,NEE,Drenthe,Midden-Drenthe,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+358,Gelderland,Overbetuwe,NEE,Gelderland,Overbetuwe,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+359,Overijssel,Hof van Twente,NEE,Overijssel,Hof van Twente,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+360,Gelderland,Neder-Betuwe,NEE,Gelderland,Neder-Betuwe,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+361,Overijssel,Rijssen-Holten,NEE,Overijssel,Rijssen-Holten,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+362,Noord-Brabant,Geldrop-Mierlo,NEE,Noord-Brabant,Geldrop-Mierlo,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+363,Overijssel,Olst-Wijhe,NEE,Overijssel,Olst-Wijhe,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+364,Overijssel,Dinkelland,NEE,Overijssel,Dinkelland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+365,Zuid-Holland,Westland,JA,Zuid-Holland,Westland,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+366,Zuid-Holland,Westland,NEE,Zuid-Holland,Westland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+367,Zuid-Holland,Midden-Delfland,NEE,Zuid-Holland,Midden-Delfland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+368,Gelderland,Berkelland,NEE,Gelderland,Berkelland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+369,Gelderland,Bronckhorst,NEE,Gelderland,Bronckhorst,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+370,Limburg,Sittard-Geleen,NEE,Limburg,Sittard-Geleen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+371,Zuid-Holland,Kaag en Braassem,NEE,Zuid-Holland,Kaag en Braassem,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+372,Fryslân,Dantumadiel,NEE,Fryslan,Dantumadiel,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+373,Zuid-Holland,Zuidplas,NEE,Zuid-Holland,Zuidplas,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+374,Limburg,Peel en Maas,NEE,Limburg,Peel en Maas,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+375,Groningen,Oldambt,JA,Groningen,Oldambt,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+376,Groningen,Oldambt,NEE,Groningen,Oldambt,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+377,Overijssel,Zwartewaterland,JA,Overijssel,Zwartewaterland,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+378,Overijssel,Zwartewaterland,NEE,Overijssel,Zwartewaterland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+379,Fryslân,Súdwest-Fryslân,JA,Fryslan,Sudwest-Fryslan,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+380,Fryslân,Súdwest-Fryslân,NEE,Fryslan,Sudwest-Fryslan,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+381,Zuid-Holland,Bodegraven-Reeuwijk,NEE,Zuid-Holland,Bodegraven-Reeuwijk,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+382,Limburg,Eijsden-Margraten,NEE,Limburg,Eijsden-Margraten,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+383,Utrecht,Stichtse Vecht,NEE,Utrecht,Stichtse Vecht,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+384,Noord-Holland,Hollands Kroon,JA,Noord-Holland,Hollands Kroon,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+385,Noord-Holland,Hollands Kroon,NEE,Noord-Holland,Hollands Kroon,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+386,Zuid-Holland,Leidschendam-Voorburg,NEE,Zuid-Holland,Leidschendam-Voorburg,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+387,Zuid-Holland,Goeree-Overflakkee,JA,Zuid-Holland,Goeree-Overflakkee,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+388,Zuid-Holland,Goeree-Overflakkee,NEE,Zuid-Holland,Goeree-Overflakkee,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+389,Zuid-Holland,Pijnacker-Nootdorp,NEE,Zuid-Holland,Pijnacker-Nootdorp,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+390,Zuid-Holland,Nissewaard,JA,Zuid-Holland,Nissewaard,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+391,Zuid-Holland,Nissewaard,NEE,Zuid-Holland,Nissewaard,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+392,Zuid-Holland,Krimpenerwaard,NEE,Zuid-Holland,Krimpenerwaard,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+393,Fryslân,De Fryske Marren,JA,Fryslan,De Fryske Marren,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+394,Fryslân,De Fryske Marren,NEE,Fryslan,De Fryske Marren,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+395,Noord-Holland,Gooise Meren,JA,Noord-Holland,Gooise Meren,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+396,Noord-Holland,Gooise Meren,NEE,Noord-Holland,Gooise Meren,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+397,Gelderland,Berg en Dal,NEE,Gelderland,Berg en Dal,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+398,Noord-Brabant,Meierijstad,NEE,Noord-Brabant,Meierijstad,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+399,Fryslân,Waadhoeke,JA,Fryslan,Waadhoeke,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+400,Fryslân,Waadhoeke,NEE,Fryslan,Waadhoeke,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+401,Groningen,Westerwolde,NEE,Groningen,Westerwolde,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+402,Groningen,Midden-Groningen,NEE,Groningen,Midden-Groningen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+403,Limburg,Beekdaelen,NEE,Limburg,Beekdaelen,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+404,Gelderland,Montferland,NEE,Gelderland,Montferland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+405,Noord-Brabant,Altena,NEE,Noord-Brabant,Altena,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+406,Gelderland,West Betuwe,NEE,Gelderland,West Betuwe,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+407,Utrecht,Vijfheerenlanden,NEE,Utrecht,Vijfheerenlanden,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+408,Zuid-Holland,Hoeksche Waard,JA,Zuid-Holland,Hoeksche Waard,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+409,Zuid-Holland,Hoeksche Waard,NEE,Zuid-Holland,Hoeksche Waard,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+410,Groningen,Het Hogeland,JA,Groningen,Het Hogeland,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+411,Groningen,Het Hogeland,NEE,Groningen,Het Hogeland,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+412,Groningen,Westerkwartier,JA,Groningen,Westerkwartier,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+413,Groningen,Westerkwartier,NEE,Groningen,Westerkwartier,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+414,Fryslân,Noardeast-Fryslân,JA,Fryslan,Noardeast-Fryslan,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+415,Fryslân,Noardeast-Fryslân,NEE,Fryslan,Noardeast-Fryslan,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+416,Zuid-Holland,Molenlanden,NEE,Zuid-Holland,Molenlanden,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+417,Groningen,Eemsdelta,JA,Groningen,Eemsdelta,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+418,Groningen,Eemsdelta,NEE,Groningen,Eemsdelta,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+419,Noord-Holland,Dijk en Waard,NEE,Noord-Holland,Dijk en Waard,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+420,Noord-Brabant,Land van Cuijk,NEE,Noord-Brabant,Land van Cuijk,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+421,Noord-Brabant,Maashorst,NEE,Noord-Brabant,Maashorst,NEE,retain-source-latin-ascii-cldr48-v1,source-latin
+422,Zuid-Holland,Voorne aan Zee,JA,Zuid-Holland,Voorne aan Zee,JA,retain-source-latin-ascii-cldr48-v1,source-latin
+423,Zuid-Holland,Voorne aan Zee,NEE,Zuid-Holland,Voorne aan Zee,NEE,retain-source-latin-ascii-cldr48-v1,source-latin

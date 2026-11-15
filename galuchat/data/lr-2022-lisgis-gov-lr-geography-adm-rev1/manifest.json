@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "lr-2022-lisgis-gov-lr-geography-adm-rev1",
   "sourceArchive": "lr-2022-lisgis-gov-lr-geography-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/lr-2022-lisgis-gov-lr-geography-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "liberia_lisgis_2022.giswordbook",
         "size": 14104,
-        "sha256": "415f9c33f9bc32f024389525a32147706e7c6784c12395ae9f596b74a13702a1"
+        "sha256": "415f9c33f9bc32f024389525a32147706e7c6784c12395ae9f596b74a13702a1",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "liberia_lisgis_2022.en.giswordbook",
+        "size": 14258,
+        "sha256": "99017a03fff90c03a275ea8c7d8c86cdf8e4582c948220b993539727d7f7d7b4"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "liberia_lisgis_2022.names.csv",
       "size": 55112,
       "sha256": "a11a6cb208f3223169fe5fb2e67a425276fdfb57e70cd0f2fad287ebeab38fe7"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 7168,
+        "sha256": "58c974db7bac2be3e5a38b8fb08d570c819ee13c5108f5cc8db4db0d20f23c19"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "liberia_lisgis_2022.en.names.csv",
+        "size": 103325,
+        "sha256": "c470c7101d8165d2d940615d653e36d720768b8de98bcfa222b40201daad91be"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

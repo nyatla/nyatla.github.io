@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "galuchat-gis-dataset-subset",
+  "id": "world-2024-geoboundaries-org-cgaz-adm-rev2",
+  "sourceArchive": "world-2024-geoboundaries-org-cgaz-adm-rev2.zip",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.7/world-2024-geoboundaries-org-cgaz-adm-rev2.zip",
+  "sdkVersion": "0.2.8",
+  "formats": {
+    "wgsmapset": 3,
+    "imageChunk": "GI01",
+    "gisWordBook": 0
+  },
+  "files": {
+    "maps": [
+      {
+        "id": "unit-inv-1000",
+        "unitInv": 1000,
+        "cellSize": 8192,
+        "path": "geoboundaries-cgaz-best-admin-grid-8192-1000.wgsmapset.glc",
+        "size": 21438685,
+        "sha256": "b0757aaefb25559f3bf0bf5e7ed0d32844cd678a1f9b4ad1c8f14616df37e250",
+        "default": true
+      },
+      {
+        "id": "unit-inv-100",
+        "unitInv": 100,
+        "cellSize": 1024,
+        "path": "geoboundaries-cgaz-best-admin-grid-1024-100.wgsmapset.glc",
+        "size": 2945679,
+        "sha256": "0c9e1d6edf425161a51901aaf1575d06b2be5a4cb646243e81db66099c34f7aa",
+        "default": false
+      }
+    ],
+    "wordbooks": [
+      {
+        "id": "utf8",
+        "textEncoding": "utf8",
+        "tokenEncoding": "utf-8",
+        "default": true,
+        "path": "geoboundaries-cgaz-best-admin.giswordbook",
+        "size": 574432,
+        "sha256": "8ab93ccc5f81d29b77507e740f503e8a599eb8ef1b413a41baabf6239238d0fd",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "geoboundaries-cgaz-best-admin.en.giswordbook",
+        "size": 544318,
+        "sha256": "000109b99958da7dfa6d80011b2ae3440c67866fd0dc9220b906020b6c8500e5"
+      }
+    ],
+    "notice": {
+      "path": "NOTICE.md",
+      "size": 4047,
+      "sha256": "2304b11113caaa5f07b57c9efb15fe08f16fbaf9faaa72b117d62c5d15baa3f0"
+    },
+    "dataSpec": {
+      "path": "data-spec.md",
+      "size": 7830,
+      "sha256": "9f9c3b1edeb735606e286fc843adc235e7411b21aa12b37d05790da99c94a0a8"
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 9957,
+        "sha256": "416f2ff4b77214eda99ccd5cb6e61c38ade6ecf381fdb2f0aee37b8e9bca5baf"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "geoboundaries-cgaz-best-admin.en.names.csv",
+        "size": 4681269,
+        "sha256": "0bdcaeea46872a90d55ad7fd034d61974db6ccc995b8dd2d5c6f7e338e5e6b75"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
+  }
+}

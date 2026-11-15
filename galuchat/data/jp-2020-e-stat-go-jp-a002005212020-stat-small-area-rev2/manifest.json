@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "type": "galuchat-gis-dataset-subset",
+  "id": "jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2",
+  "sourceArchive": "jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2.zip",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.6/jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2.zip",
+  "sdkVersion": "0.2.8",
+  "formats": {
+    "wgsmapset": 3,
+    "imageChunk": "GI01",
+    "gisWordBook": 0
+  },
+  "files": {
+    "maps": [
+      {
+        "id": "unit-inv-10000",
+        "unitInv": 10000,
+        "cellSize": 8192,
+        "path": "estat-r2ka-jgd2011-2020-grid-8192-10000.wgsmapset.glc",
+        "size": 23792479,
+        "sha256": "18b4cf9883aaf57a207c0250a44141e4c0fbd232f83195de4dc5674381ef2cc3",
+        "default": true
+      },
+      {
+        "id": "unit-inv-5000",
+        "unitInv": 5000,
+        "cellSize": 4096,
+        "path": "estat-r2ka-jgd2011-2020-grid-4096-5000.wgsmapset.glc",
+        "size": 13569906,
+        "sha256": "a08963067c8e12557418096a490b246eb759b8b9417ccf0ed078bd94f2120dab",
+        "default": false
+      }
+    ],
+    "wordbooks": [
+      {
+        "id": "utf8",
+        "textEncoding": "utf8",
+        "tokenEncoding": "utf-8",
+        "default": true,
+        "path": "estat-r2ka-jgd2011-2020.giswordbook",
+        "size": 1935485,
+        "sha256": "0841fd450626b8c5f796209e017c81f2626cc0df1c37c43b36fb063533f5d52a",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "subdiv",
+        "codemap": "place-name-subdiv-utf8",
+        "language": "original",
+        "notice": "subdiv.NOTICE.md",
+        "default": false,
+        "path": "estat-r2ka-jgd2011-2020.subdiv.giswordbook",
+        "size": 1738888,
+        "sha256": "6d40fc8f675cd28541f7f03ba204da5891bd07c4f003d10a19e80e17edc2ba45"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "estat-r2ka-jgd2011-2020.en.giswordbook",
+        "size": 2883010,
+        "sha256": "d18808f3b8ab82a705bbfa49bf1fc3f2d4faeaa0abdb454678f1064f7d21e1f8"
+      },
+      {
+        "id": "subdiv-en",
+        "codemap": "place-name-subdiv-en",
+        "language": "en",
+        "notice": "subdiv-languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "estat-r2ka-jgd2011-2020.subdiv.en.giswordbook",
+        "size": 1888796,
+        "sha256": "775cbdf46b83272679067f0628e342fde8e09591224fb39541acd6a4d2959551"
+      }
+    ],
+    "notice": {
+      "path": "NOTICE.md",
+      "size": 4027,
+      "sha256": "48a2b5a7c5c0db2ca423f760e2222e71d97ce4cfad82844ae9e88c43f7230f9f"
+    },
+    "dataSpec": {
+      "path": "data-spec.md",
+      "size": 8880,
+      "sha256": "9a6f3b462c94a15250c378359c34cbd7eae7c3c6484e89c9840af0152f28bbc0"
+    },
+    "dictionaryNotices": [
+      {
+        "path": "subdiv.NOTICE.md",
+        "size": 3900,
+        "sha256": "4565586beb44d1153f432a4474d91ef91718a42784097bd7d0c13828a0c68f57"
+      },
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 6396,
+        "sha256": "7dec52458c2a1afac83af1709dc262b006c6e5d5ed4439608c427abfdbcc13ce"
+      },
+      {
+        "path": "subdiv-languagepack-en.NOTICE.md",
+        "size": 8973,
+        "sha256": "0b23bba8e1e86e6a11acbc597dadb127cc73c0b96b02cc48f0e642dd9bf8412c"
+      }
+    ],
+    "dictionarySpecs": [
+      {
+        "path": "subdiv.data-spec.md",
+        "size": 3869,
+        "sha256": "51dbedad64662001f96ff21cf8c1656a692190b3cad2d609afb1d8b2a3eba644"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "estat-r2ka-jgd2011-2020.en.names.csv",
+        "size": 64101434,
+        "sha256": "ab0f06e4d019a581e2a5051a101b2f7ee84b27f107b5f0a442696f5f23d7c9d8"
+      },
+      {
+        "path": "estat-r2ka-jgd2011-2020.subdiv.en.names.csv",
+        "size": 58391069,
+        "sha256": "07e8c036c53dddcd14664c87745f9fbc5f1d31448a39a0ad043bc9fa32a24374"
+      }
+    ]
+  },
+  "subdivisionReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.6/jp-2020-e-stat-go-jp-a002005212020-stat-small-area-subdiv-rev2.zip",
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
+  }
+}

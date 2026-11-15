@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "br-2022-ibge-gov-br-distritos-adm-rev1",
   "sourceArchive": "br-2022-ibge-gov-br-distritos-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/br-2022-ibge-gov-br-distritos-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "brazil_distritos_2022.giswordbook",
         "size": 152631,
-        "sha256": "2f3e2d2b62b9205ad50247598823c09dfb325af081c567a7aa684c39f17707a8"
+        "sha256": "2f3e2d2b62b9205ad50247598823c09dfb325af081c567a7aa684c39f17707a8",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "brazil_distritos_2022.en.giswordbook",
+        "size": 139410,
+        "sha256": "893d819511af086875191e75b7a462aa3226d715f84fdefc5994c30292b1fd57"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "brazil_distritos_2022.names.csv",
       "size": 1021293,
       "sha256": "d1ef2011a7428baf7ddee9b5b688a5a4b9695dc4ed263329dfc57bb3f5e20ea3"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 14890,
+        "sha256": "b51d7d90e64c498dc9be8a4ee35f872206fe88e98616af9dc3c80c753475726a"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "brazil_distritos_2022.en.names.csv",
+        "size": 1361432,
+        "sha256": "47d0e6a3ce96bf8b3abe05ab4128177aa0cf11a4db46f0c1f4c8539cbf054a1a"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

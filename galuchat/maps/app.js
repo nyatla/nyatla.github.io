@@ -5,11 +5,11 @@ const datasetById = new Map(datasets.map((dataset) => [dataset.id, dataset]));
 const defaultDatasetId = "jp-2026-mlit-go-jp-n03-adm-rev1";
 const formerDatasetIds = {
   "jp-admin-n03-2026": "jp-2026-mlit-go-jp-n03-adm-rev1",
-  "jp-estat-r2ka-2020": "jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev1",
+  "jp-estat-r2ka-2020": "jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2",
   "tw-admin-nlsc-village-2026": "tw-2026-maps-nlsc-gov-tw-village-adm-rev1",
   "uk-admin-ons-lad-2025": "gb-2025-geoportal-statistics-gov-uk-lad-adm-bfc-rev1",
   "us-admin-census-county-2025": "us-2025-census-gov-tl-county-adm2-rev1",
-  "world-geoboundaries-cgaz": "world-2024-geoboundaries-org-cgaz-adm-rev1",
+  "world-geoboundaries-cgaz": "world-2024-geoboundaries-org-cgaz-adm-rev2",
 };
 const select = document.querySelector("#dataset-select");
 const description = document.querySelector("#dataset-description");
@@ -20,6 +20,8 @@ const caveat = document.querySelector("#data-caveat");
 const licenseLink = document.querySelector("#license-link");
 const dataSpecLink = document.querySelector("#data-spec-link");
 const noticeLink = document.querySelector("#notice-link");
+const nameSelect = document.querySelector("#name-language");
+let activeWordbooks = [];
 const shell = document.querySelector("#map-shell");
 const placeName = document.querySelector("#place-name");
 const runtimeState = document.querySelector("#runtime-state");
@@ -46,6 +48,7 @@ let locationState = "";
 
 GaluchatDatasetSelect.populate(select);
 select.addEventListener("change", () => openDataset(select.value, true));
+nameSelect.addEventListener("change", () => openDataset(select.value, false));
 window.addEventListener("popstate", () => openDataset(datasetFromUrl(), false));
 window.addEventListener("machml:localechange", updateLocale);
 zoomOutButton.addEventListener("click", () => activeMap?.zoomOut());
@@ -76,6 +79,7 @@ function datasetFromUrl() {
 }
 
 function updateLocale() {
+  if (activeWordbooks.length) window.GaluchatDictionarySelect.populate(nameSelect, activeWordbooks);
   GaluchatDatasetSelect.updateLocale(select);
   renderDatasetInfo(datasetById.get(select.value || defaultDatasetId));
   renderStatus();
@@ -102,6 +106,7 @@ function renderDatasetInfo(dataset) {
   licenseLink.href = dataset.license[2];
   dataSpecLink.href = githubDocsRoot + "/data/" + dataset.id + "/data-spec.md";
   noticeLink.href = githubDocsRoot + "/data/" + dataset.id + "/NOTICE.md";
+  document.querySelector("#dataset-download").href = window.GaluchatSdkRelease.datasetUrl(dataset.id);
 }
 
 function datasetAssetUrl(dataset, filename) {
@@ -145,7 +150,12 @@ async function openDataset(id, updateUrl) {
       throw new Error("dataset files are missing: " + dataset.id);
     }
     const sortedMaps = [...maps].sort((a, b) => b.unitInv - a.unitInv);
-    const wordbook = wordbooks.find((item) => item.default) ?? wordbooks[0];
+    activeWordbooks = wordbooks;
+    window.GaluchatDictionarySelect.populate(nameSelect, wordbooks);
+    const wordbook = wordbooks.find(item => item.codemap === nameSelect.value) ?? wordbooks.find(item => item.default) ?? wordbooks[0];
+    const dictionaryNotice = document.querySelector("#dictionary-notice");
+    dictionaryNotice.hidden = !wordbook.notice || wordbook.notice === "NOTICE.md";
+    dictionaryNotice.href = githubDocsRoot + "/data/" + dataset.id + "/" + (wordbook.notice ?? "NOTICE.md");
     const [mapReaders, wordbookBytes] = await Promise.all([
       Promise.all(sortedMaps.map(async (entry) => [
         String(entry.unitInv),

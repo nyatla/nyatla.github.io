@@ -1,0 +1,594 @@
+wordbook_code,source_area_1,source_area_2,en_area_1,en_area_2,rule_id,adoption
+1,Rīga,,Riga,,retain-source-latin-ascii-cldr48-v1,source-latin
+2,Daugavpils,,Daugavpils,,retain-source-latin-ascii-cldr48-v1,source-latin
+3,Jelgava,,Jelgava,,retain-source-latin-ascii-cldr48-v1,source-latin
+4,Jūrmala,,Jurmala,,retain-source-latin-ascii-cldr48-v1,source-latin
+5,Liepāja,,Liepaja,,retain-source-latin-ascii-cldr48-v1,source-latin
+6,Rēzekne,,Rezekne,,retain-source-latin-ascii-cldr48-v1,source-latin
+7,Ventspils,,Ventspils,,retain-source-latin-ascii-cldr48-v1,source-latin
+8,Aizkraukles nov.,Aizkraukle,Aizkraukles nov.,Aizkraukle,retain-source-latin-ascii-cldr48-v1,source-latin
+9,Aizkraukles nov.,Jaunjelgava,Aizkraukles nov.,Jaunjelgava,retain-source-latin-ascii-cldr48-v1,source-latin
+10,Aizkraukles nov.,Pļaviņas,Aizkraukles nov.,Plavinas,retain-source-latin-ascii-cldr48-v1,source-latin
+11,Alūksnes nov.,Alūksne,Aluksnes nov.,Aluksne,retain-source-latin-ascii-cldr48-v1,source-latin
+12,Smiltenes nov.,Ape,Smiltenes nov.,Ape,retain-source-latin-ascii-cldr48-v1,source-latin
+13,Balvu nov.,Balvi,Balvu nov.,Balvi,retain-source-latin-ascii-cldr48-v1,source-latin
+14,Balvu nov.,Viļaka,Balvu nov.,Vilaka,retain-source-latin-ascii-cldr48-v1,source-latin
+15,Bauskas nov.,Bauska,Bauskas nov.,Bauska,retain-source-latin-ascii-cldr48-v1,source-latin
+16,Cēsu nov.,Cēsis,Cesu nov.,Cesis,retain-source-latin-ascii-cldr48-v1,source-latin
+17,Cēsu nov.,Līgatne,Cesu nov.,Ligatne,retain-source-latin-ascii-cldr48-v1,source-latin
+18,Augšdaugavas nov.,Ilūkste,Augsdaugavas nov.,Ilukste,retain-source-latin-ascii-cldr48-v1,source-latin
+19,Augšdaugavas nov.,Subate,Augsdaugavas nov.,Subate,retain-source-latin-ascii-cldr48-v1,source-latin
+20,Dobeles nov.,Dobele,Dobeles nov.,Dobele,retain-source-latin-ascii-cldr48-v1,source-latin
+21,Dobeles nov.,Auce,Dobeles nov.,Auce,retain-source-latin-ascii-cldr48-v1,source-latin
+22,Gulbenes nov.,Gulbene,Gulbenes nov.,Gulbene,retain-source-latin-ascii-cldr48-v1,source-latin
+23,Jēkabpils nov.,Aknīste,Jekabpils nov.,Akniste,retain-source-latin-ascii-cldr48-v1,source-latin
+24,Jēkabpils nov.,Viesīte,Jekabpils nov.,Viesite,retain-source-latin-ascii-cldr48-v1,source-latin
+25,Krāslavas nov.,Krāslava,Kraslavas nov.,Kraslava,retain-source-latin-ascii-cldr48-v1,source-latin
+26,Krāslavas nov.,Dagda,Kraslavas nov.,Dagda,retain-source-latin-ascii-cldr48-v1,source-latin
+27,Kuldīgas nov.,Kuldīga,Kuldigas nov.,Kuldiga,retain-source-latin-ascii-cldr48-v1,source-latin
+28,Kuldīgas nov.,Skrunda,Kuldigas nov.,Skrunda,retain-source-latin-ascii-cldr48-v1,source-latin
+29,Dienvidkurzemes nov.,Aizpute,Dienvidkurzemes nov.,Aizpute,retain-source-latin-ascii-cldr48-v1,source-latin
+30,Dienvidkurzemes nov.,Durbe,Dienvidkurzemes nov.,Durbe,retain-source-latin-ascii-cldr48-v1,source-latin
+31,Dienvidkurzemes nov.,Grobiņa,Dienvidkurzemes nov.,Grobina,retain-source-latin-ascii-cldr48-v1,source-latin
+32,Dienvidkurzemes nov.,Pāvilosta,Dienvidkurzemes nov.,Pavilosta,retain-source-latin-ascii-cldr48-v1,source-latin
+33,Dienvidkurzemes nov.,Priekule,Dienvidkurzemes nov.,Priekule,retain-source-latin-ascii-cldr48-v1,source-latin
+34,Limbažu nov.,Limbaži,Limbazu nov.,Limbazi,retain-source-latin-ascii-cldr48-v1,source-latin
+35,Limbažu nov.,Ainaži,Limbazu nov.,Ainazi,retain-source-latin-ascii-cldr48-v1,source-latin
+36,Limbažu nov.,Aloja,Limbazu nov.,Aloja,retain-source-latin-ascii-cldr48-v1,source-latin
+37,Limbažu nov.,Salacgrīva,Limbazu nov.,Salacgriva,retain-source-latin-ascii-cldr48-v1,source-latin
+38,Limbažu nov.,Staicele,Limbazu nov.,Staicele,retain-source-latin-ascii-cldr48-v1,source-latin
+39,Ludzas nov.,Ludza,Ludzas nov.,Ludza,retain-source-latin-ascii-cldr48-v1,source-latin
+40,Ludzas nov.,Kārsava,Ludzas nov.,Karsava,retain-source-latin-ascii-cldr48-v1,source-latin
+41,Ludzas nov.,Zilupe,Ludzas nov.,Zilupe,retain-source-latin-ascii-cldr48-v1,source-latin
+42,Madonas nov.,Madona,Madonas nov.,Madona,retain-source-latin-ascii-cldr48-v1,source-latin
+43,Madonas nov.,Cesvaine,Madonas nov.,Cesvaine,retain-source-latin-ascii-cldr48-v1,source-latin
+44,Madonas nov.,Lubāna,Madonas nov.,Lubana,retain-source-latin-ascii-cldr48-v1,source-latin
+45,Madonas nov.,Varakļāni,Madonas nov.,Varaklani,retain-source-latin-ascii-cldr48-v1,source-latin
+46,Ogres nov.,Ogre,Ogres nov.,Ogre,retain-source-latin-ascii-cldr48-v1,source-latin
+47,Ogres nov.,Ikšķile,Ogres nov.,Ikskile,retain-source-latin-ascii-cldr48-v1,source-latin
+48,Ogres nov.,Ķegums,Ogres nov.,Kegums,retain-source-latin-ascii-cldr48-v1,source-latin
+49,Ogres nov.,Lielvārde,Ogres nov.,Lielvarde,retain-source-latin-ascii-cldr48-v1,source-latin
+50,Preiļu nov.,Preiļi,Preilu nov.,Preili,retain-source-latin-ascii-cldr48-v1,source-latin
+51,Līvānu nov.,Līvāni,Livanu nov.,Livani,retain-source-latin-ascii-cldr48-v1,source-latin
+52,Rēzeknes nov.,Viļāni,Rezeknes nov.,Vilani,retain-source-latin-ascii-cldr48-v1,source-latin
+53,Ķekavas nov.,Baldone,Kekavas nov.,Baldone,retain-source-latin-ascii-cldr48-v1,source-latin
+54,Ķekavas nov.,Baloži,Kekavas nov.,Balozi,retain-source-latin-ascii-cldr48-v1,source-latin
+55,Olaines nov.,Olaine,Olaines nov.,Olaine,retain-source-latin-ascii-cldr48-v1,source-latin
+56,Salaspils nov.,Salaspils,Salaspils nov.,Salaspils,retain-source-latin-ascii-cldr48-v1,source-latin
+57,Saulkrastu nov.,Saulkrasti,Saulkrastu nov.,Saulkrasti,retain-source-latin-ascii-cldr48-v1,source-latin
+58,Siguldas nov.,Sigulda,Siguldas nov.,Sigulda,retain-source-latin-ascii-cldr48-v1,source-latin
+59,Ropažu nov.,Vangaži,Ropazu nov.,Vangazi,retain-source-latin-ascii-cldr48-v1,source-latin
+60,Saldus nov.,Saldus,Saldus nov.,Saldus,retain-source-latin-ascii-cldr48-v1,source-latin
+61,Saldus nov.,Brocēni,Saldus nov.,Broceni,retain-source-latin-ascii-cldr48-v1,source-latin
+62,Talsu nov.,Talsi,Talsu nov.,Talsi,retain-source-latin-ascii-cldr48-v1,source-latin
+63,Talsu nov.,Sabile,Talsu nov.,Sabile,retain-source-latin-ascii-cldr48-v1,source-latin
+64,Talsu nov.,Stende,Talsu nov.,Stende,retain-source-latin-ascii-cldr48-v1,source-latin
+65,Talsu nov.,Valdemārpils,Talsu nov.,Valdemarpils,retain-source-latin-ascii-cldr48-v1,source-latin
+66,Tukuma nov.,Tukums,Tukuma nov.,Tukums,retain-source-latin-ascii-cldr48-v1,source-latin
+67,Tukuma nov.,Kandava,Tukuma nov.,Kandava,retain-source-latin-ascii-cldr48-v1,source-latin
+68,Valkas nov.,Valka,Valkas nov.,Valka,retain-source-latin-ascii-cldr48-v1,source-latin
+69,Valmieras nov.,Seda,Valmieras nov.,Seda,retain-source-latin-ascii-cldr48-v1,source-latin
+70,Smiltenes nov.,Smiltene,Smiltenes nov.,Smiltene,retain-source-latin-ascii-cldr48-v1,source-latin
+71,Valmieras nov.,Strenči,Valmieras nov.,Strenci,retain-source-latin-ascii-cldr48-v1,source-latin
+72,Valmieras nov.,Mazsalaca,Valmieras nov.,Mazsalaca,retain-source-latin-ascii-cldr48-v1,source-latin
+73,Valmieras nov.,Rūjiena,Valmieras nov.,Rujiena,retain-source-latin-ascii-cldr48-v1,source-latin
+74,Ventspils nov.,Piltene,Ventspils nov.,Piltene,retain-source-latin-ascii-cldr48-v1,source-latin
+75,Jēkabpils nov.,Jēkabpils,Jekabpils nov.,Jekabpils,retain-source-latin-ascii-cldr48-v1,source-latin
+76,Bauskas nov.,Iecava,Bauskas nov.,Iecava,retain-source-latin-ascii-cldr48-v1,source-latin
+77,Aizkraukles nov.,Koknese,Aizkraukles nov.,Koknese,retain-source-latin-ascii-cldr48-v1,source-latin
+78,Valmieras nov.,Valmiera,Valmieras nov.,Valmiera,retain-source-latin-ascii-cldr48-v1,source-latin
+79,Mārupes nov.,Mārupe,Marupes nov.,Marupe,retain-source-latin-ascii-cldr48-v1,source-latin
+80,Ādažu nov.,Ādaži,Adazu nov.,Adazi,retain-source-latin-ascii-cldr48-v1,source-latin
+81,Ķekavas nov.,Ķekava,Kekavas nov.,Kekava,retain-source-latin-ascii-cldr48-v1,source-latin
+82,Ādažu nov.,Carnikava,Adazu nov.,Carnikava,retain-source-latin-ascii-cldr48-v1,source-latin
+83,Aizkraukles nov.,Jaunjelgavas pag.,Aizkraukles nov.,Jaunjelgavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+84,Aizkraukles nov.,Aiviekstes pag.,Aizkraukles nov.,Aiviekstes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+85,Aizkraukles nov.,Aizkraukles pag.,Aizkraukles nov.,Aizkraukles pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+86,Aizkraukles nov.,Bebru pag.,Aizkraukles nov.,Bebru pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+87,Aizkraukles nov.,Daudzeses pag.,Aizkraukles nov.,Daudzeses pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+88,Aizkraukles nov.,Iršu pag.,Aizkraukles nov.,Irsu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+89,Aizkraukles nov.,Klintaines pag.,Aizkraukles nov.,Klintaines pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+90,Aizkraukles nov.,Kokneses pag.,Aizkraukles nov.,Kokneses pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+91,Bauskas nov.,Kurmenes pag.,Bauskas nov.,Kurmenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+92,Aizkraukles nov.,Mazzalves pag.,Aizkraukles nov.,Mazzalves pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+93,Aizkraukles nov.,Neretas pag.,Aizkraukles nov.,Neretas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+94,Aizkraukles nov.,Pilskalnes pag.,Aizkraukles nov.,Pilskalnes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+95,Aizkraukles nov.,Seces pag.,Aizkraukles nov.,Seces pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+96,Aizkraukles nov.,Sērenes pag.,Aizkraukles nov.,Serenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+97,Aizkraukles nov.,Staburaga pag.,Aizkraukles nov.,Staburaga pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+98,Aizkraukles nov.,Sunākstes pag.,Aizkraukles nov.,Sunakstes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+99,Bauskas nov.,Valles pag.,Bauskas nov.,Valles pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+100,Aizkraukles nov.,Vietalvas pag.,Aizkraukles nov.,Vietalvas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+101,Aizkraukles nov.,Zalves pag.,Aizkraukles nov.,Zalves pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+102,Smiltenes nov.,Apes pag.,Smiltenes nov.,Apes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+103,Alūksnes nov.,Alsviķu pag.,Aluksnes nov.,Alsviku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+104,Alūksnes nov.,Annas pag.,Aluksnes nov.,Annas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+105,Smiltenes nov.,Gaujienas pag.,Smiltenes nov.,Gaujienas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+106,Alūksnes nov.,Ilzenes pag.,Aluksnes nov.,Ilzenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+107,Alūksnes nov.,Jaunalūksnes pag.,Aluksnes nov.,Jaunaluksnes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+108,Alūksnes nov.,Jaunannas pag.,Aluksnes nov.,Jaunannas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+109,Alūksnes nov.,Jaunlaicenes pag.,Aluksnes nov.,Jaunlaicenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+110,Alūksnes nov.,Kalncempju pag.,Aluksnes nov.,Kalncempju pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+111,Alūksnes nov.,Liepnas pag.,Aluksnes nov.,Liepnas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+112,Alūksnes nov.,Malienas pag.,Aluksnes nov.,Malienas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+113,Alūksnes nov.,Mālupes pag.,Aluksnes nov.,Malupes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+114,Alūksnes nov.,Mārkalnes pag.,Aluksnes nov.,Markalnes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+115,Smiltenes nov.,Trapenes pag.,Smiltenes nov.,Trapenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+116,Alūksnes nov.,Veclaicenes pag.,Aluksnes nov.,Veclaicenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+117,Smiltenes nov.,Virešu pag.,Smiltenes nov.,Viresu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+118,Alūksnes nov.,Zeltiņu pag.,Aluksnes nov.,Zeltinu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+119,Balvu nov.,Balvu pag.,Balvu nov.,Balvu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+120,Balvu nov.,Bērzkalnes pag.,Balvu nov.,Berzkalnes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+121,Balvu nov.,Briežuciema pag.,Balvu nov.,Briezuciema pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+122,Balvu nov.,Krišjāņu pag.,Balvu nov.,Krisjanu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+123,Balvu nov.,Kubulu pag.,Balvu nov.,Kubulu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+124,Balvu nov.,Kupravas pag.,Balvu nov.,Kupravas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+125,Balvu nov.,Lazdulejas pag.,Balvu nov.,Lazdulejas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+126,Balvu nov.,Medņevas pag.,Balvu nov.,Mednevas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+127,Balvu nov.,Rugāju pag.,Balvu nov.,Rugaju pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+128,Balvu nov.,Susāju pag.,Balvu nov.,Susaju pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+129,Balvu nov.,Šķilbēnu pag.,Balvu nov.,Skilbenu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+130,Balvu nov.,Tilžas pag.,Balvu nov.,Tilzas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+131,Balvu nov.,Vectilžas pag.,Balvu nov.,Vectilzas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+132,Balvu nov.,Vecumu pag.,Balvu nov.,Vecumu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+133,Balvu nov.,Vīksnas pag.,Balvu nov.,Viksnas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+134,Balvu nov.,Žīguru pag.,Balvu nov.,Ziguru pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+135,Bauskas nov.,Bārbeles pag.,Bauskas nov.,Barbeles pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+136,Bauskas nov.,Brunavas pag.,Bauskas nov.,Brunavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+137,Bauskas nov.,Ceraukstes pag.,Bauskas nov.,Ceraukstes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+138,Bauskas nov.,Codes pag.,Bauskas nov.,Codes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+139,Bauskas nov.,Dāviņu pag.,Bauskas nov.,Davinu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+140,Bauskas nov.,Gailīšu pag.,Bauskas nov.,Gailisu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+141,Bauskas nov.,Īslīces pag.,Bauskas nov.,Islices pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+142,Bauskas nov.,Mežotnes pag.,Bauskas nov.,Mezotnes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+143,Bauskas nov.,Rundāles pag.,Bauskas nov.,Rundales pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+144,Bauskas nov.,Skaistkalnes pag.,Bauskas nov.,Skaistkalnes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+145,Bauskas nov.,Stelpes pag.,Bauskas nov.,Stelpes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+146,Bauskas nov.,Svitenes pag.,Bauskas nov.,Svitenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+147,Bauskas nov.,Vecsaules pag.,Bauskas nov.,Vecsaules pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+148,Bauskas nov.,Vecumnieku pag.,Bauskas nov.,Vecumnieku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+149,Bauskas nov.,Viesturu pag.,Bauskas nov.,Viesturu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+150,Cēsu nov.,Amatas pag.,Cesu nov.,Amatas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+151,Cēsu nov.,Drabešu pag.,Cesu nov.,Drabesu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+152,Smiltenes nov.,Drustu pag.,Smiltenes nov.,Drustu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+153,Cēsu nov.,Dzērbenes pag.,Cesu nov.,Dzerbenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+154,Cēsu nov.,Inešu pag.,Cesu nov.,Inesu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+155,Cēsu nov.,Jaunpiebalgas pag.,Cesu nov.,Jaunpiebalgas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+156,Cēsu nov.,Kaives pag.,Cesu nov.,Kaives pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+157,Cēsu nov.,Liepas pag.,Cesu nov.,Liepas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+158,Cēsu nov.,Līgatnes pag.,Cesu nov.,Ligatnes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+159,Cēsu nov.,Mārsnēnu pag.,Cesu nov.,Marsnenu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+160,Cēsu nov.,Nītaures pag.,Cesu nov.,Nitaures pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+161,Cēsu nov.,Priekuļu pag.,Cesu nov.,Priekulu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+162,Cēsu nov.,Raiskuma pag.,Cesu nov.,Raiskuma pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+163,Cēsu nov.,Skujenes pag.,Cesu nov.,Skujenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+164,Cēsu nov.,Stalbes pag.,Cesu nov.,Stalbes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+165,Cēsu nov.,Straupes pag.,Cesu nov.,Straupes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+166,Cēsu nov.,Vaives pag.,Cesu nov.,Vaives pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+167,Cēsu nov.,Vecpiebalgas pag.,Cesu nov.,Vecpiebalgas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+168,Cēsu nov.,Veselavas pag.,Cesu nov.,Veselavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+169,Cēsu nov.,Zaubes pag.,Cesu nov.,Zaubes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+170,Augšdaugavas nov.,Prodes pag.,Augsdaugavas nov.,Prodes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+171,Augšdaugavas nov.,Ambeļu pag.,Augsdaugavas nov.,Ambelu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+172,Augšdaugavas nov.,Bebrenes pag.,Augsdaugavas nov.,Bebrenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+173,Augšdaugavas nov.,Biķernieku pag.,Augsdaugavas nov.,Bikernieku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+174,Augšdaugavas nov.,Dubnas pag.,Augsdaugavas nov.,Dubnas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+175,Augšdaugavas nov.,Dvietes pag.,Augsdaugavas nov.,Dvietes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+176,Augšdaugavas nov.,Eglaines pag.,Augsdaugavas nov.,Eglaines pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+177,Augšdaugavas nov.,Kalkūnes pag.,Augsdaugavas nov.,Kalkunes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+178,Augšdaugavas nov.,Kalupes pag.,Augsdaugavas nov.,Kalupes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+179,Augšdaugavas nov.,Laucesas pag.,Augsdaugavas nov.,Laucesas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+180,Augšdaugavas nov.,Līksnas pag.,Augsdaugavas nov.,Liksnas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+181,Augšdaugavas nov.,Maļinovas pag.,Augsdaugavas nov.,Malinovas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+182,Augšdaugavas nov.,Medumu pag.,Augsdaugavas nov.,Medumu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+183,Augšdaugavas nov.,Naujenes pag.,Augsdaugavas nov.,Naujenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+184,Augšdaugavas nov.,Nīcgales pag.,Augsdaugavas nov.,Nicgales pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+185,Augšdaugavas nov.,Pilskalnes pag.,Augsdaugavas nov.,Pilskalnes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+186,Augšdaugavas nov.,Salienas pag.,Augsdaugavas nov.,Salienas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+187,Augšdaugavas nov.,Skrudalienas pag.,Augsdaugavas nov.,Skrudalienas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+188,Augšdaugavas nov.,Sventes pag.,Augsdaugavas nov.,Sventes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+189,Augšdaugavas nov.,Šēderes pag.,Augsdaugavas nov.,Sederes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+190,Augšdaugavas nov.,Tabores pag.,Augsdaugavas nov.,Tabores pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+191,Augšdaugavas nov.,Vaboles pag.,Augsdaugavas nov.,Vaboles pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+192,Augšdaugavas nov.,Vecsalienas pag.,Augsdaugavas nov.,Vecsalienas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+193,Augšdaugavas nov.,Višķu pag.,Augsdaugavas nov.,Visku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+194,Dobeles nov.,Vecauces pag.,Dobeles nov.,Vecauces pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+195,Dobeles nov.,Annenieku pag.,Dobeles nov.,Annenieku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+196,Dobeles nov.,Augstkalnes pag.,Dobeles nov.,Augstkalnes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+197,Dobeles nov.,Auru pag.,Dobeles nov.,Auru pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+198,Dobeles nov.,Bēnes pag.,Dobeles nov.,Benes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+199,Dobeles nov.,Bērzes pag.,Dobeles nov.,Berzes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+200,Dobeles nov.,Bikstu pag.,Dobeles nov.,Bikstu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+201,Dobeles nov.,Bukaišu pag.,Dobeles nov.,Bukaisu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+202,Dobeles nov.,Dobeles pag.,Dobeles nov.,Dobeles pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+203,Dobeles nov.,Īles pag.,Dobeles nov.,Iles pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+204,Dobeles nov.,Jaunbērzes pag.,Dobeles nov.,Jaunberzes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+205,Dobeles nov.,Krimūnu pag.,Dobeles nov.,Krimunu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+206,Dobeles nov.,Lielauces pag.,Dobeles nov.,Lielauces pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+207,Dobeles nov.,Penkules pag.,Dobeles nov.,Penkules pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+208,Dobeles nov.,Tērvetes pag.,Dobeles nov.,Tervetes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+209,Dobeles nov.,Ukru pag.,Dobeles nov.,Ukru pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+210,Dobeles nov.,Zebrenes pag.,Dobeles nov.,Zebrenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+211,Gulbenes nov.,Beļavas pag.,Gulbenes nov.,Belavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+212,Gulbenes nov.,Daukstu pag.,Gulbenes nov.,Daukstu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+213,Gulbenes nov.,Druvienas pag.,Gulbenes nov.,Druvienas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+214,Gulbenes nov.,Jaungulbenes pag.,Gulbenes nov.,Jaungulbenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+215,Gulbenes nov.,Lejasciema pag.,Gulbenes nov.,Lejasciema pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+216,Gulbenes nov.,Litenes pag.,Gulbenes nov.,Litenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+217,Gulbenes nov.,Lizuma pag.,Gulbenes nov.,Lizuma pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+218,Gulbenes nov.,Rankas pag.,Gulbenes nov.,Rankas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+219,Gulbenes nov.,Stāmerienas pag.,Gulbenes nov.,Stamerienas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+220,Gulbenes nov.,Stradu pag.,Gulbenes nov.,Stradu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+221,Gulbenes nov.,Tirzas pag.,Gulbenes nov.,Tirzas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+222,Jelgavas nov.,Kalnciema pag.,Jelgavas nov.,Kalnciema pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+223,Jelgavas nov.,Cenu pag.,Jelgavas nov.,Cenu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+224,Jelgavas nov.,Elejas pag.,Jelgavas nov.,Elejas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+225,Jelgavas nov.,Glūdas pag.,Jelgavas nov.,Gludas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+226,Jelgavas nov.,Jaunsvirlaukas pag.,Jelgavas nov.,Jaunsvirlaukas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+227,Jelgavas nov.,Lielplatones pag.,Jelgavas nov.,Lielplatones pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+228,Jelgavas nov.,Līvbērzes pag.,Jelgavas nov.,Livberzes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+229,Jelgavas nov.,Ozolnieku pag.,Jelgavas nov.,Ozolnieku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+230,Jelgavas nov.,Platones pag.,Jelgavas nov.,Platones pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+231,Jelgavas nov.,Sesavas pag.,Jelgavas nov.,Sesavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+232,Jelgavas nov.,Salgales pag.,Jelgavas nov.,Salgales pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+233,Jelgavas nov.,Svētes pag.,Jelgavas nov.,Svetes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+234,Jelgavas nov.,Valgundes pag.,Jelgavas nov.,Valgundes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+235,Jelgavas nov.,Vilces pag.,Jelgavas nov.,Vilces pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+236,Jelgavas nov.,Vircavas pag.,Jelgavas nov.,Vircavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+237,Jelgavas nov.,Zaļenieku pag.,Jelgavas nov.,Zalenieku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+238,Jēkabpils nov.,Aknīstes pag.,Jekabpils nov.,Aknistes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+239,Jēkabpils nov.,Viesītes pag.,Jekabpils nov.,Viesites pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+240,Jēkabpils nov.,Asares pag.,Jekabpils nov.,Asares pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+241,Jēkabpils nov.,Atašienes pag.,Jekabpils nov.,Atasienes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+242,Jēkabpils nov.,Ābeļu pag.,Jekabpils nov.,Abelu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+243,Jēkabpils nov.,Dignājas pag.,Jekabpils nov.,Dignajas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+244,Jēkabpils nov.,Dunavas pag.,Jekabpils nov.,Dunavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+245,Jēkabpils nov.,Elkšņu pag.,Jekabpils nov.,Elksnu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+246,Jēkabpils nov.,Gārsenes pag.,Jekabpils nov.,Garsenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+247,Jēkabpils nov.,Kalna pag.,Jekabpils nov.,Kalna pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+248,Jēkabpils nov.,Krustpils pag.,Jekabpils nov.,Krustpils pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+249,Jēkabpils nov.,Kūku pag.,Jekabpils nov.,Kuku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+250,Jēkabpils nov.,Leimaņu pag.,Jekabpils nov.,Leimanu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+251,Jēkabpils nov.,Mežāres pag.,Jekabpils nov.,Mezares pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+252,Jēkabpils nov.,Rites pag.,Jekabpils nov.,Rites pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+253,Jēkabpils nov.,Rubenes pag.,Jekabpils nov.,Rubenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+254,Jēkabpils nov.,Saukas pag.,Jekabpils nov.,Saukas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+255,Jēkabpils nov.,Sēlpils pag.,Jekabpils nov.,Selpils pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+256,Jēkabpils nov.,Variešu pag.,Jekabpils nov.,Variesu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+257,Jēkabpils nov.,Zasas pag.,Jekabpils nov.,Zasas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+258,Krāslavas nov.,Andrupenes pag.,Kraslavas nov.,Andrupenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+259,Krāslavas nov.,Andzeļu pag.,Kraslavas nov.,Andzelu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+260,Krāslavas nov.,Aulejas pag.,Kraslavas nov.,Aulejas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+261,Krāslavas nov.,Bērziņu pag.,Kraslavas nov.,Berzinu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+262,Krāslavas nov.,Dagdas pag.,Kraslavas nov.,Dagdas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+263,Krāslavas nov.,Ezernieku pag.,Kraslavas nov.,Ezernieku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+264,Krāslavas nov.,Indras pag.,Kraslavas nov.,Indras pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+265,Krāslavas nov.,Izvaltas pag.,Kraslavas nov.,Izvaltas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+266,Krāslavas nov.,Kalniešu pag.,Kraslavas nov.,Kalniesu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+267,Krāslavas nov.,Kastuļinas pag.,Kraslavas nov.,Kastulinas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+268,Krāslavas nov.,Kombuļu pag.,Kraslavas nov.,Kombulu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+269,Krāslavas nov.,Konstantinovas pag.,Kraslavas nov.,Konstantinovas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+270,Krāslavas nov.,Krāslavas pag.,Kraslavas nov.,Kraslavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+271,Krāslavas nov.,Ķepovas pag.,Kraslavas nov.,Kepovas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+272,Krāslavas nov.,Piedrujas pag.,Kraslavas nov.,Piedrujas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+273,Krāslavas nov.,Robežnieku pag.,Kraslavas nov.,Robeznieku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+274,Krāslavas nov.,Skaistas pag.,Kraslavas nov.,Skaistas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+275,Krāslavas nov.,Svariņu pag.,Kraslavas nov.,Svarinu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+276,Krāslavas nov.,Šķaunes pag.,Kraslavas nov.,Skaunes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+277,Krāslavas nov.,Šķeltovas pag.,Kraslavas nov.,Skeltovas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+278,Krāslavas nov.,Ūdrīšu pag.,Kraslavas nov.,Udrisu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+279,Kuldīgas nov.,Skrundas pag.,Kuldigas nov.,Skrundas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+280,Kuldīgas nov.,Ēdoles pag.,Kuldigas nov.,Edoles pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+281,Kuldīgas nov.,Gudenieku pag.,Kuldigas nov.,Gudenieku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+282,Kuldīgas nov.,Īvandes pag.,Kuldigas nov.,Ivandes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+283,Kuldīgas nov.,Kabiles pag.,Kuldigas nov.,Kabiles pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+284,Kuldīgas nov.,Kurmāles pag.,Kuldigas nov.,Kurmales pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+285,Kuldīgas nov.,Laidu pag.,Kuldigas nov.,Laidu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+286,Kuldīgas nov.,Nīkrāces pag.,Kuldigas nov.,Nikraces pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+287,Kuldīgas nov.,Padures pag.,Kuldigas nov.,Padures pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+288,Kuldīgas nov.,Pelču pag.,Kuldigas nov.,Pelcu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+289,Kuldīgas nov.,Raņķu pag.,Kuldigas nov.,Ranku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+290,Kuldīgas nov.,Rendas pag.,Kuldigas nov.,Rendas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+291,Kuldīgas nov.,Rudbāržu pag.,Kuldigas nov.,Rudbarzu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+292,Kuldīgas nov.,Rumbas pag.,Kuldigas nov.,Rumbas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+293,Kuldīgas nov.,Snēpeles pag.,Kuldigas nov.,Snepeles pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+294,Kuldīgas nov.,Turlavas pag.,Kuldigas nov.,Turlavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+295,Kuldīgas nov.,Vārmes pag.,Kuldigas nov.,Varmes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+296,Dienvidkurzemes nov.,Durbes pag.,Dienvidkurzemes nov.,Durbes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+297,Dienvidkurzemes nov.,Aizputes pag.,Dienvidkurzemes nov.,Aizputes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+298,Dienvidkurzemes nov.,Bārtas pag.,Dienvidkurzemes nov.,Bartas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+299,Dienvidkurzemes nov.,Bunkas pag.,Dienvidkurzemes nov.,Bunkas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+300,Dienvidkurzemes nov.,Cīravas pag.,Dienvidkurzemes nov.,Ciravas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+301,Dienvidkurzemes nov.,Dunalkas pag.,Dienvidkurzemes nov.,Dunalkas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+302,Dienvidkurzemes nov.,Embūtes pag.,Dienvidkurzemes nov.,Embutes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+303,Dienvidkurzemes nov.,Gaviezes pag.,Dienvidkurzemes nov.,Gaviezes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+304,Dienvidkurzemes nov.,Gramzdas pag.,Dienvidkurzemes nov.,Gramzdas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+305,Dienvidkurzemes nov.,Kalētu pag.,Dienvidkurzemes nov.,Kaletu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+306,Dienvidkurzemes nov.,Kalvenes pag.,Dienvidkurzemes nov.,Kalvenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+307,Dienvidkurzemes nov.,Kazdangas pag.,Dienvidkurzemes nov.,Kazdangas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+308,Dienvidkurzemes nov.,Lažas pag.,Dienvidkurzemes nov.,Lazas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+309,Dienvidkurzemes nov.,Nīcas pag.,Dienvidkurzemes nov.,Nicas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+310,Dienvidkurzemes nov.,Otaņķu pag.,Dienvidkurzemes nov.,Otanku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+311,Dienvidkurzemes nov.,Priekules pag.,Dienvidkurzemes nov.,Priekules pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+312,Dienvidkurzemes nov.,Rucavas pag.,Dienvidkurzemes nov.,Rucavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+313,Dienvidkurzemes nov.,Tadaiķu pag.,Dienvidkurzemes nov.,Tadaiku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+314,Dienvidkurzemes nov.,Vaiņodes pag.,Dienvidkurzemes nov.,Vainodes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+315,Dienvidkurzemes nov.,Vecpils pag.,Dienvidkurzemes nov.,Vecpils pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+316,Dienvidkurzemes nov.,Vērgales pag.,Dienvidkurzemes nov.,Vergales pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+317,Dienvidkurzemes nov.,Virgas pag.,Dienvidkurzemes nov.,Virgas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+318,Limbažu nov.,Ainažu pag.,Limbazu nov.,Ainazu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+319,Limbažu nov.,Alojas pag.,Limbazu nov.,Alojas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+320,Limbažu nov.,Salacgrīvas pag.,Limbazu nov.,Salacgrivas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+321,Limbažu nov.,Staiceles pag.,Limbazu nov.,Staiceles pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+322,Limbažu nov.,Braslavas pag.,Limbazu nov.,Braslavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+323,Limbažu nov.,Brīvzemnieku pag.,Limbazu nov.,Brivzemnieku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+324,Limbažu nov.,Katvaru pag.,Limbazu nov.,Katvaru pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+325,Siguldas nov.,Lēdurgas pag.,Siguldas nov.,Ledurgas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+326,Limbažu nov.,Liepupes pag.,Limbazu nov.,Liepupes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+327,Limbažu nov.,Limbažu pag.,Limbazu nov.,Limbazu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+328,Limbažu nov.,Pāles pag.,Limbazu nov.,Pales pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+329,Limbažu nov.,Skultes pag.,Limbazu nov.,Skultes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+330,Limbažu nov.,Umurgas pag.,Limbazu nov.,Umurgas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+331,Limbažu nov.,Vidrižu pag.,Limbazu nov.,Vidrizu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+332,Limbažu nov.,Viļķenes pag.,Limbazu nov.,Vilkenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+333,Ludzas nov.,Blontu pag.,Ludzas nov.,Blontu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+334,Ludzas nov.,Briģu pag.,Ludzas nov.,Brigu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+335,Ludzas nov.,Ciblas pag.,Ludzas nov.,Ciblas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+336,Ludzas nov.,Cirmas pag.,Ludzas nov.,Cirmas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+337,Ludzas nov.,Goliševas pag.,Ludzas nov.,Golisevas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+338,Ludzas nov.,Isnaudas pag.,Ludzas nov.,Isnaudas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+339,Ludzas nov.,Istras pag.,Ludzas nov.,Istras pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+340,Ludzas nov.,Lauderu pag.,Ludzas nov.,Lauderu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+341,Ludzas nov.,Līdumnieku pag.,Ludzas nov.,Lidumnieku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+342,Ludzas nov.,Malnavas pag.,Ludzas nov.,Malnavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+343,Ludzas nov.,Mežvidu pag.,Ludzas nov.,Mezvidu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+344,Ludzas nov.,Mērdzenes pag.,Ludzas nov.,Merdzenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+345,Ludzas nov.,Ņukšu pag.,Ludzas nov.,Nuksu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+346,Ludzas nov.,Pasienes pag.,Ludzas nov.,Pasienes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+347,Ludzas nov.,Pildas pag.,Ludzas nov.,Pildas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+348,Ludzas nov.,Pušmucovas pag.,Ludzas nov.,Pusmucovas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+349,Ludzas nov.,Rundēnu pag.,Ludzas nov.,Rundenu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+350,Ludzas nov.,Salnavas pag.,Ludzas nov.,Salnavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+351,Ludzas nov.,Zaļesjes pag.,Ludzas nov.,Zalesjes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+352,Madonas nov.,Cesvaines pag.,Madonas nov.,Cesvaines pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+353,Madonas nov.,Aronas pag.,Madonas nov.,Aronas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+354,Madonas nov.,Barkavas pag.,Madonas nov.,Barkavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+355,Madonas nov.,Bērzaunes pag.,Madonas nov.,Berzaunes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+356,Madonas nov.,Ērgļu pag.,Madonas nov.,Erglu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+357,Madonas nov.,Indrānu pag.,Madonas nov.,Indranu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+358,Madonas nov.,Jumurdas pag.,Madonas nov.,Jumurdas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+359,Madonas nov.,Kalsnavas pag.,Madonas nov.,Kalsnavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+360,Madonas nov.,Lazdonas pag.,Madonas nov.,Lazdonas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+361,Madonas nov.,Liezēres pag.,Madonas nov.,Liezeres pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+362,Madonas nov.,Ļaudonas pag.,Madonas nov.,Laudonas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+363,Madonas nov.,Mārcienas pag.,Madonas nov.,Marcienas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+364,Madonas nov.,Mētrienas pag.,Madonas nov.,Metrienas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+365,Madonas nov.,Murmastienes pag.,Madonas nov.,Murmastienes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+366,Madonas nov.,Ošupes pag.,Madonas nov.,Osupes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+367,Madonas nov.,Praulienas pag.,Madonas nov.,Praulienas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+368,Madonas nov.,Sarkaņu pag.,Madonas nov.,Sarkanu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+369,Madonas nov.,Sausnējas pag.,Madonas nov.,Sausnejas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+370,Madonas nov.,Varakļānu pag.,Madonas nov.,Varaklanu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+371,Madonas nov.,Vestienas pag.,Madonas nov.,Vestienas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+372,Ogres nov.,Tīnūžu pag.,Ogres nov.,Tinuzu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+373,Ogres nov.,Tomes pag.,Ogres nov.,Tomes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+374,Ogres nov.,Lielvārdes pag.,Ogres nov.,Lielvardes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+375,Ogres nov.,Birzgales pag.,Ogres nov.,Birzgales pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+376,Ogres nov.,Jumpravas pag.,Ogres nov.,Jumpravas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+377,Ogres nov.,Krapes pag.,Ogres nov.,Krapes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+378,Ogres nov.,Ķeipenes pag.,Ogres nov.,Keipenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+379,Ogres nov.,Lauberes pag.,Ogres nov.,Lauberes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+380,Ogres nov.,Lēdmanes pag.,Ogres nov.,Ledmanes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+381,Ogres nov.,Madlienas pag.,Ogres nov.,Madlienas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+382,Ogres nov.,Mazozolu pag.,Ogres nov.,Mazozolu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+383,Ogres nov.,Meņģeles pag.,Ogres nov.,Mengeles pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+384,Ogres nov.,Ogresgala pag.,Ogres nov.,Ogresgala pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+385,Ogres nov.,Rembates pag.,Ogres nov.,Rembates pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+386,Ogres nov.,Suntažu pag.,Ogres nov.,Suntazu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+387,Ogres nov.,Taurupes pag.,Ogres nov.,Taurupes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+388,Preiļu nov.,Aglonas pag.,Preilu nov.,Aglonas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+389,Preiļu nov.,Aizkalnes pag.,Preilu nov.,Aizkalnes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+390,Preiļu nov.,Galēnu pag.,Preilu nov.,Galenu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+391,Līvānu nov.,Jersikas pag.,Livanu nov.,Jersikas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+392,Preiļu nov.,Preiļu pag.,Preilu nov.,Preilu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+393,Preiļu nov.,Riebiņu pag.,Preilu nov.,Riebinu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+394,Preiļu nov.,Rožkalnu pag.,Preilu nov.,Rozkalnu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+395,Līvānu nov.,Rožupes pag.,Livanu nov.,Rozupes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+396,Preiļu nov.,Rušonas pag.,Preilu nov.,Rusonas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+397,Preiļu nov.,Saunas pag.,Preilu nov.,Saunas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+398,Preiļu nov.,Silajāņu pag.,Preilu nov.,Silajanu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+399,Preiļu nov.,Sīļukalna pag.,Preilu nov.,Silukalna pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+400,Līvānu nov.,Sutru pag.,Livanu nov.,Sutru pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+401,Līvānu nov.,Turku pag.,Livanu nov.,Turku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+402,Preiļu nov.,Upmalas pag.,Preilu nov.,Upmalas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+403,Preiļu nov.,Vārkavas pag.,Preilu nov.,Varkavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+404,Rēzeknes nov.,Bērzgales pag.,Rezeknes nov.,Berzgales pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+405,Rēzeknes nov.,Čornajas pag.,Rezeknes nov.,Cornajas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+406,Rēzeknes nov.,Dekšāres pag.,Rezeknes nov.,Deksares pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+407,Rēzeknes nov.,Dricānu pag.,Rezeknes nov.,Dricanu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+408,Rēzeknes nov.,Feimaņu pag.,Rezeknes nov.,Feimanu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+409,Rēzeknes nov.,Gaigalavas pag.,Rezeknes nov.,Gaigalavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+410,Rēzeknes nov.,Griškānu pag.,Rezeknes nov.,Griskanu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+411,Rēzeknes nov.,Ilzeskalna pag.,Rezeknes nov.,Ilzeskalna pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+412,Rēzeknes nov.,Kantinieku pag.,Rezeknes nov.,Kantinieku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+413,Rēzeknes nov.,Kaunatas pag.,Rezeknes nov.,Kaunatas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+414,Rēzeknes nov.,Lendžu pag.,Rezeknes nov.,Lendzu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+415,Rēzeknes nov.,Lūznavas pag.,Rezeknes nov.,Luznavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+416,Rēzeknes nov.,Maltas pag.,Rezeknes nov.,Maltas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+417,Rēzeknes nov.,Mākoņkalna pag.,Rezeknes nov.,Makonkalna pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+418,Rēzeknes nov.,Nagļu pag.,Rezeknes nov.,Naglu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+419,Rēzeknes nov.,Ozolaines pag.,Rezeknes nov.,Ozolaines pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+420,Rēzeknes nov.,Ozolmuižas pag.,Rezeknes nov.,Ozolmuizas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+421,Rēzeknes nov.,Pušas pag.,Rezeknes nov.,Pusas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+422,Rēzeknes nov.,Rikavas pag.,Rezeknes nov.,Rikavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+423,Rēzeknes nov.,Sakstagala pag.,Rezeknes nov.,Sakstagala pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+424,Rēzeknes nov.,Silmalas pag.,Rezeknes nov.,Silmalas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+425,Rēzeknes nov.,Sokolku pag.,Rezeknes nov.,Sokolku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+426,Rēzeknes nov.,Stoļerovas pag.,Rezeknes nov.,Stolerovas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+427,Rēzeknes nov.,Stružānu pag.,Rezeknes nov.,Struzanu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+428,Rēzeknes nov.,Vērēmu pag.,Rezeknes nov.,Veremu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+429,Rēzeknes nov.,Viļānu pag.,Rezeknes nov.,Vilanu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+430,Ķekavas nov.,Baldones pag.,Kekavas nov.,Baldones pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+431,Salaspils nov.,Salaspils pag.,Salaspils nov.,Salaspils pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+432,Saulkrastu nov.,Saulkrastu pag.,Saulkrastu nov.,Saulkrastu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+433,Siguldas nov.,Allažu pag.,Siguldas nov.,Allazu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+434,Mārupes nov.,Babītes pag.,Marupes nov.,Babites pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+435,Ķekavas nov.,Daugmales pag.,Kekavas nov.,Daugmales pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+436,Siguldas nov.,Inčukalna pag.,Siguldas nov.,Incukalna pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+437,Ķekavas nov.,Ķekavas pag.,Kekavas nov.,Kekavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+438,Olaines nov.,Olaines pag.,Olaines nov.,Olaines pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+439,Mārupes nov.,Salas pag.,Marupes nov.,Salas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+440,Siguldas nov.,Siguldas pag.,Siguldas nov.,Siguldas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+441,Saldus nov.,Cieceres pag.,Saldus nov.,Cieceres pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+442,Saldus nov.,Blīdenes pag.,Saldus nov.,Blidenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+443,Saldus nov.,Ezeres pag.,Saldus nov.,Ezeres pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+444,Saldus nov.,Gaiķu pag.,Saldus nov.,Gaiku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+445,Saldus nov.,Jaunlutriņu pag.,Saldus nov.,Jaunlutrinu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+446,Saldus nov.,Kursīšu pag.,Saldus nov.,Kursisu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+447,Saldus nov.,Lutriņu pag.,Saldus nov.,Lutrinu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+448,Saldus nov.,Nīgrandes pag.,Saldus nov.,Nigrandes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+449,Saldus nov.,Novadnieku pag.,Saldus nov.,Novadnieku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+450,Saldus nov.,Pampāļu pag.,Saldus nov.,Pampalu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+451,Saldus nov.,Remtes pag.,Saldus nov.,Remtes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+452,Saldus nov.,Rubas pag.,Saldus nov.,Rubas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+453,Saldus nov.,Saldus pag.,Saldus nov.,Saldus pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+454,Saldus nov.,Šķēdes pag.,Saldus nov.,Skedes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+455,Saldus nov.,Vadakstes pag.,Saldus nov.,Vadakstes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+456,Saldus nov.,Zaņas pag.,Saldus nov.,Zanas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+457,Saldus nov.,Zirņu pag.,Saldus nov.,Zirnu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+458,Saldus nov.,Zvārdes pag.,Saldus nov.,Zvardes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+459,Talsu nov.,Ārlavas pag.,Talsu nov.,Arlavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+460,Talsu nov.,Abavas pag.,Talsu nov.,Abavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+461,Talsu nov.,Balgales pag.,Talsu nov.,Balgales pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+462,Talsu nov.,Dundagas pag.,Talsu nov.,Dundagas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+463,Talsu nov.,Ģibuļu pag.,Talsu nov.,Gibulu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+464,Talsu nov.,Īves pag.,Talsu nov.,Ives pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+465,Talsu nov.,Kolkas pag.,Talsu nov.,Kolkas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+466,Talsu nov.,Ķūļciema pag.,Talsu nov.,Kulciema pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+467,Talsu nov.,Laidzes pag.,Talsu nov.,Laidzes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+468,Talsu nov.,Laucienes pag.,Talsu nov.,Laucienes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+469,Talsu nov.,Lībagu pag.,Talsu nov.,Libagu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+470,Talsu nov.,Lubes pag.,Talsu nov.,Lubes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+471,Talsu nov.,Strazdes pag.,Talsu nov.,Strazdes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+472,Talsu nov.,Valdgales pag.,Talsu nov.,Valdgales pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+473,Talsu nov.,Vandzenes pag.,Talsu nov.,Vandzenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+474,Talsu nov.,Virbu pag.,Talsu nov.,Virbu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+475,Tukuma nov.,Cēres pag.,Tukuma nov.,Ceres pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+476,Tukuma nov.,Degoles pag.,Tukuma nov.,Degoles pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+477,Tukuma nov.,Džūkstes pag.,Tukuma nov.,Dzukstes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+478,Tukuma nov.,Engures pag.,Tukuma nov.,Engures pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+479,Tukuma nov.,Irlavas pag.,Tukuma nov.,Irlavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+480,Tukuma nov.,Jaunpils pag.,Tukuma nov.,Jaunpils pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+481,Tukuma nov.,Kandavas pag.,Tukuma nov.,Kandavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+482,Tukuma nov.,Lapmežciema pag.,Tukuma nov.,Lapmezciema pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+483,Tukuma nov.,Lestenes pag.,Tukuma nov.,Lestenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+484,Tukuma nov.,Pūres pag.,Tukuma nov.,Pures pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+485,Tukuma nov.,Sēmes pag.,Tukuma nov.,Semes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+486,Tukuma nov.,Slampes pag.,Tukuma nov.,Slampes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+487,Tukuma nov.,Smārdes pag.,Tukuma nov.,Smardes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+488,Tukuma nov.,Vānes pag.,Tukuma nov.,Vanes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+489,Tukuma nov.,Viesatu pag.,Tukuma nov.,Viesatu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+490,Tukuma nov.,Zantes pag.,Tukuma nov.,Zantes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+491,Tukuma nov.,Zemītes pag.,Tukuma nov.,Zemites pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+492,Smiltenes nov.,Bilskas pag.,Smiltenes nov.,Bilskas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+493,Smiltenes nov.,Blomes pag.,Smiltenes nov.,Blomes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+494,Smiltenes nov.,Brantu pag.,Smiltenes nov.,Brantu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+495,Valkas nov.,Ērģemes pag.,Valkas nov.,Ergemes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+496,Valmieras nov.,Ēveles pag.,Valmieras nov.,Eveles pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+497,Smiltenes nov.,Grundzāles pag.,Smiltenes nov.,Grundzales pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+498,Valmieras nov.,Jērcēnu pag.,Valmieras nov.,Jercenu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+499,Valkas nov.,Kārķu pag.,Valkas nov.,Karku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+500,Smiltenes nov.,Launkalnes pag.,Smiltenes nov.,Launkalnes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+501,Smiltenes nov.,Palsmanes pag.,Smiltenes nov.,Palsmanes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+502,Valmieras nov.,Plāņu pag.,Valmieras nov.,Planu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+503,Smiltenes nov.,Smiltenes pag.,Smiltenes nov.,Smiltenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+504,Valmieras nov.,Trikātas pag.,Valmieras nov.,Trikatas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+505,Valkas nov.,Valkas pag.,Valkas nov.,Valkas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+506,Smiltenes nov.,Variņu pag.,Smiltenes nov.,Varinu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+507,Valkas nov.,Vijciema pag.,Valkas nov.,Vijciema pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+508,Valkas nov.,Zvārtavas pag.,Valkas nov.,Zvartavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+509,Valmieras nov.,Mazsalacas pag.,Valmieras nov.,Mazsalacas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+510,Valmieras nov.,Bērzaines pag.,Valmieras nov.,Berzaines pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+511,Valmieras nov.,Brenguļu pag.,Valmieras nov.,Brengulu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+512,Valmieras nov.,Burtnieku pag.,Valmieras nov.,Burtnieku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+513,Valmieras nov.,Dikļu pag.,Valmieras nov.,Diklu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+514,Valmieras nov.,Ipiķu pag.,Valmieras nov.,Ipiku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+515,Valmieras nov.,Jeru pag.,Valmieras nov.,Jeru pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+516,Valmieras nov.,Kauguru pag.,Valmieras nov.,Kauguru pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+517,Valmieras nov.,Kocēnu pag.,Valmieras nov.,Kocenu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+518,Valmieras nov.,Ķoņu pag.,Valmieras nov.,Konu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+519,Valmieras nov.,Lodes pag.,Valmieras nov.,Lodes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+520,Valmieras nov.,Matīšu pag.,Valmieras nov.,Matisu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+521,Valmieras nov.,Naukšēnu pag.,Valmieras nov.,Nauksenu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+522,Valmieras nov.,Ramatas pag.,Valmieras nov.,Ramatas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+523,Valmieras nov.,Rencēnu pag.,Valmieras nov.,Rencenu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+524,Valmieras nov.,Sēļu pag.,Valmieras nov.,Selu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+525,Valmieras nov.,Skaņkalnes pag.,Valmieras nov.,Skankalnes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+526,Valmieras nov.,Vaidavas pag.,Valmieras nov.,Vaidavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+527,Valmieras nov.,Valmieras pag.,Valmieras nov.,Valmieras pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+528,Valmieras nov.,Vilpulkas pag.,Valmieras nov.,Vilpulkas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+529,Valmieras nov.,Zilākalna pag.,Valmieras nov.,Zilakalna pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+530,Ventspils nov.,Piltenes pag.,Ventspils nov.,Piltenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+531,Ventspils nov.,Jūrkalnes pag.,Ventspils nov.,Jurkalnes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+532,Ventspils nov.,Popes pag.,Ventspils nov.,Popes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+533,Ventspils nov.,Puzes pag.,Ventspils nov.,Puzes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+534,Ventspils nov.,Tārgales pag.,Ventspils nov.,Targales pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+535,Ventspils nov.,Usmas pag.,Ventspils nov.,Usmas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+536,Ventspils nov.,Užavas pag.,Ventspils nov.,Uzavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+537,Ventspils nov.,Vārves pag.,Ventspils nov.,Varves pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+538,Ventspils nov.,Zlēku pag.,Ventspils nov.,Zleku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+539,Alūksnes nov.,Pededzes pag.,Aluksnes nov.,Pededzes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+540,Alūksnes nov.,Ziemera pag.,Aluksnes nov.,Ziemera pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+541,Balvu nov.,Bērzpils pag.,Balvu nov.,Berzpils pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+542,Balvu nov.,Lazdukalna pag.,Balvu nov.,Lazdukalna pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+543,Siguldas nov.,Mores pag.,Siguldas nov.,Mores pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+544,Smiltenes nov.,Raunas pag.,Smiltenes nov.,Raunas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+545,Cēsu nov.,Taurenes pag.,Cesu nov.,Taurenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+546,Cēsu nov.,Zosēnu pag.,Cesu nov.,Zosenu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+547,Dobeles nov.,Naudītes pag.,Dobeles nov.,Naudites pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+548,Dobeles nov.,Vītiņu pag.,Dobeles nov.,Vitinu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+549,Gulbenes nov.,Galgauskas pag.,Gulbenes nov.,Galgauskas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+550,Gulbenes nov.,Līgo pag.,Gulbenes nov.,Ligo pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+551,Jēkabpils nov.,Salas pag.,Jekabpils nov.,Salas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+552,Jēkabpils nov.,Vīpes pag.,Jekabpils nov.,Vipes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+553,Krāslavas nov.,Asūnes pag.,Kraslavas nov.,Asunes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+554,Krāslavas nov.,Grāveru pag.,Kraslavas nov.,Graveru pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+555,Krāslavas nov.,Kaplavas pag.,Kraslavas nov.,Kaplavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+556,Dienvidkurzemes nov.,Dunikas pag.,Dienvidkurzemes nov.,Dunikas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+557,Dienvidkurzemes nov.,Grobiņas pag.,Dienvidkurzemes nov.,Grobinas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+558,Dienvidkurzemes nov.,Medzes pag.,Dienvidkurzemes nov.,Medzes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+559,Dienvidkurzemes nov.,Sakas pag.,Dienvidkurzemes nov.,Sakas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+560,Ludzas nov.,Nirzas pag.,Ludzas nov.,Nirzas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+561,Ludzas nov.,Pureņu pag.,Ludzas nov.,Purenu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+562,Ludzas nov.,Zvirgzdenes pag.,Ludzas nov.,Zvirgzdenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+563,Madonas nov.,Dzelzavas pag.,Madonas nov.,Dzelzavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+564,Preiļu nov.,Pelēču pag.,Preilu nov.,Pelecu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+565,Līvānu nov.,Rudzātu pag.,Livanu nov.,Rudzatu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+566,Preiļu nov.,Stabulnieku pag.,Preilu nov.,Stabulnieku pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+567,Rēzeknes nov.,Audriņu pag.,Rezeknes nov.,Audrinu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+568,Siguldas nov.,Krimuldas pag.,Siguldas nov.,Krimuldas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+569,Saldus nov.,Jaunauces pag.,Saldus nov.,Jaunauces pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+570,Tukuma nov.,Jaunsātu pag.,Tukuma nov.,Jaunsatu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+571,Tukuma nov.,Matkules pag.,Tukuma nov.,Matkules pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+572,Tukuma nov.,Tumes pag.,Tukuma nov.,Tumes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+573,Tukuma nov.,Zentenes pag.,Tukuma nov.,Zentenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+574,Valmieras nov.,Vecates pag.,Valmieras nov.,Vecates pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+575,Ventspils nov.,Ances pag.,Ventspils nov.,Ances pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+576,Ventspils nov.,Ugāles pag.,Ventspils nov.,Ugales pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+577,Ventspils nov.,Ziru pag.,Ventspils nov.,Ziru pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+578,Augšdaugavas nov.,Demenes pag.,Augsdaugavas nov.,Demenes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+579,Rēzeknes nov.,Nautrēnu pag.,Rezeknes nov.,Nautrenu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+580,Talsu nov.,Rojas pag.,Talsu nov.,Rojas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+581,Talsu nov.,Mērsraga pag.,Talsu nov.,Mersraga pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+582,Balvu nov.,Baltinavas pag.,Balvu nov.,Baltinavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+583,Ādažu nov.,Ādažu pag.,Adazu nov.,Adazu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+584,Ādažu nov.,Carnikavas pag.,Adazu nov.,Carnikavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+585,Saulkrastu nov.,Sējas pag.,Saulkrastu nov.,Sejas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+586,Mārupes nov.,Mārupes pag.,Marupes nov.,Marupes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+587,Bauskas nov.,Iecavas pag.,Bauskas nov.,Iecavas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+588,Aizkraukles nov.,Skrīveru pag.,Aizkraukles nov.,Skriveru pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+589,Kuldīgas nov.,Alsungas pag.,Kuldigas nov.,Alsungas pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+590,Siguldas nov.,Mālpils pag.,Siguldas nov.,Malpils pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+591,Ropažu nov.,Garkalnes pag.,Ropazu nov.,Garkalnes pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+592,Ropažu nov.,Ropažu pag.,Ropazu nov.,Ropazu pag.,retain-source-latin-ascii-cldr48-v1,source-latin
+593,Ropažu nov.,Stopiņu pag.,Ropazu nov.,Stopinu pag.,retain-source-latin-ascii-cldr48-v1,source-latin

@@ -94,7 +94,7 @@ HTTP:   GET /galuchat/mcp/apispec.json
       }
     },
     {
-      "id": "jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev1",
+      "id": "jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2",
       "title": "e-Stat 令和2年国勢調査 町丁・字等境界",
       "description": "e-Statの町丁・字等境界をGaluchat用に加工した境界データ",
       "area": {
@@ -135,7 +135,7 @@ HTTP:   GET /galuchat/mcp/apispec.json
         "source_name": "令和2年国勢調査 町丁・字等境界データ",
         "source_url": "https://www.e-stat.go.jp/gis/statmap-search?page=1&type=2&aggregateUnitForBoundary=A&toukeiCode=00200521&toukeiYear=2020&serveyId=A002005212020&coordsys=1&format=shape&datum=2011",
         "attribution": "「令和2年国勢調査 町丁・字等境界データ」（総務省統計局、e-Stat）をGaluchat用に加工して作成",
-        "notice_url": "/galuchat/data/jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev1/NOTICE.md"
+        "notice_url": "/galuchat/data/jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2/NOTICE.md"
       }
     },
     {
@@ -219,7 +219,7 @@ HTTP:   GET /galuchat/mcp/apispec.json
       }
     },
     {
-      "id": "world-2024-geoboundaries-org-cgaz-adm-rev1",
+      "id": "world-2024-geoboundaries-org-cgaz-adm-rev2",
       "title": "世界行政区域（geoBoundaries CGAZ）",
       "description": "geoBoundaries CGAZの利用可能な最詳細行政区域をGaluchat用に加工した世界行政区域データ",
       "area": {
@@ -260,7 +260,7 @@ HTTP:   GET /galuchat/mcp/apispec.json
         "source_name": "geoBoundaries CGAZ best-available administrative areas",
         "source_url": "https://www.geoboundaries.org/globalDownloads.html",
         "attribution": "Contains information from geoBoundaries, produced by the William & Mary geoLab and the geoBoundaries community, licensed under CC BY 4.0. Adapted for Galuchat.",
-        "notice_url": "/galuchat/data/world-2024-geoboundaries-org-cgaz-adm-rev1/NOTICE.md"
+        "notice_url": "/galuchat/data/world-2024-geoboundaries-org-cgaz-adm-rev2/NOTICE.md"
       }
     }
   ],

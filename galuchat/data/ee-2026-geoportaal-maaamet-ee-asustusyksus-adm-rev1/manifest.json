@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "ee-2026-geoportaal-maaamet-ee-asustusyksus-adm-rev1",
   "sourceArchive": "ee-2026-geoportaal-maaamet-ee-asustusyksus-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/ee-2026-geoportaal-maaamet-ee-asustusyksus-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "estonia_asustusyksus_2026.giswordbook",
         "size": 90257,
-        "sha256": "37a059a65bceff6dac9af42661dccbe5f191b75f94be9eb45ca2e6415c5cdc56"
+        "sha256": "37a059a65bceff6dac9af42661dccbe5f191b75f94be9eb45ca2e6415c5cdc56",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "estonia_asustusyksus_2026.en.giswordbook",
+        "size": 87769,
+        "sha256": "5db8e12029fc75a518f27d80940600fbce97f0335b7ec9834bd5e9e031ca814a"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "estonia_asustusyksus_2026.names.csv",
       "size": 327164,
       "sha256": "feb185e4df915c51aa3221387c4f6e7339ec328865086a0df46231b258f5f615"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 9749,
+        "sha256": "1e3fc92f9059b9427c5835162eb7bd552b1034d5831d15fdbd6b2857cc2c60fa"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "estonia_asustusyksus_2026.en.names.csv",
+        "size": 662798,
+        "sha256": "0de5109ca678bfc6a39139129b8306d75b9d636584112f6764b1af35f116178a"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

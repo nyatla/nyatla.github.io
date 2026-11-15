@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "nl-2026-cbs-nl-wijkbuurtkaart-stat-buurt-rev1",
   "sourceArchive": "nl-2026-cbs-nl-wijkbuurtkaart-stat-buurt-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/nl-2026-cbs-nl-wijkbuurtkaart-stat-buurt-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "netherlands_district_2026.giswordbook",
         "size": 398679,
-        "sha256": "2a624821da5d726bbbfc51c4e9006496a8233acfaf8f9e2be723d5bb34f571c4"
+        "sha256": "2a624821da5d726bbbfc51c4e9006496a8233acfaf8f9e2be723d5bb34f571c4",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "netherlands_district_2026.en.giswordbook",
+        "size": 398429,
+        "sha256": "d23579206a608ff6e1dc11482e432c926a93756b367cd8ce4dcf66bfc562afbb"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "netherlands_district_2026.names.csv",
       "size": 1592345,
       "sha256": "d99491a5d406afd81594d2d0894597aece08a43743640d53d521f24ef90a04e6"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 16725,
+        "sha256": "ccc4666ffe3a4aea6c30ad8c8416d1bcc76be81f63c4a315387cf1331d6a01a1"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "netherlands_district_2026.en.names.csv",
+        "size": 2566970,
+        "sha256": "cabef0398ce1c18d98c4a427fa687079d42891f4877bac7d2a6064f0a69737bc"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

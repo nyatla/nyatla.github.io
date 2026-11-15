@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "ro-2025-ancpi-ro-uat-adm-rev1",
   "sourceArchive": "ro-2025-ancpi-ro-uat-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/ro-2025-ancpi-ro-uat-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "romania_uat_2025.giswordbook",
         "size": 38236,
-        "sha256": "0109b1f07a677a4d6a64b407ff7e7693f920fad0ed44702d0fa2491279189a80"
+        "sha256": "0109b1f07a677a4d6a64b407ff7e7693f920fad0ed44702d0fa2491279189a80",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "romania_uat_2025.en.giswordbook",
+        "size": 36427,
+        "sha256": "637d39544d53209878e5db37fb73857d030f5e7b2540b8a8fc03f94414738a1c"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "romania_uat_2025.names.csv",
       "size": 190043,
       "sha256": "7e943ea45d6e651f37ee5bfc6657f916f06261f0b68effbc748a847f01170c9a"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 14832,
+        "sha256": "a216ae47e98560ae6fe624d7557bff51c4d8c3bbe3dc1048d0da9ae9c67ded6d"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "romania_uat_2025.en.names.csv",
+        "size": 332462,
+        "sha256": "81561820abfde07011409cee4ee272b80ceda6252051b99a2b7bcdd27fe60f44"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

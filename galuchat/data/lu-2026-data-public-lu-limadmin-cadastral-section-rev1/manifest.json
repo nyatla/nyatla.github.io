@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "lu-2026-data-public-lu-limadmin-cadastral-section-rev1",
   "sourceArchive": "lu-2026-data-public-lu-limadmin-cadastral-section-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/lu-2026-data-public-lu-limadmin-cadastral-section-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "luxembourg_limadmin_2026.giswordbook",
         "size": 7507,
-        "sha256": "bf21860287de5f6c91945c6e35f5aca8d5dec189d8bbba1598cbcd916d78f3ef"
+        "sha256": "bf21860287de5f6c91945c6e35f5aca8d5dec189d8bbba1598cbcd916d78f3ef",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "luxembourg_limadmin_2026.en.giswordbook",
+        "size": 7938,
+        "sha256": "8fa666aa22af1bd2b051d963ebf9f8bc7e93af6d00178abe57510ef63ad9554a"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "luxembourg_limadmin_2026.names.csv",
       "size": 49406,
       "sha256": "815dcc055a3d899db3944e74140786f47936e0feeb0eeb78b5111d86934d6220"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 10983,
+        "sha256": "01a58d20ad5e42e675c6c40b9938ac6f167ceec5ae3e6a38f14b927fe488e89e"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "luxembourg_limadmin_2026.en.names.csv",
+        "size": 69710,
+        "sha256": "678e4c9e8570f3a2c56591c7e77d9ee30a90440969186bf151b5d75d1d5cc8f6"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

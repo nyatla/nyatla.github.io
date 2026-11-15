@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "ch-2026-swisstopo-admin-ch-swissboundaries3d-adm-rev1",
   "sourceArchive": "ch-2026-swisstopo-admin-ch-swissboundaries3d-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/ch-2026-swisstopo-admin-ch-swissboundaries3d-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "switzerland_swissboundaries3d_2026.giswordbook",
         "size": 38596,
-        "sha256": "d18a6633250962399a4fd1e92830015adeb20891b7b0a0678b6eac32f2274af3"
+        "sha256": "d18a6633250962399a4fd1e92830015adeb20891b7b0a0678b6eac32f2274af3",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "switzerland_swissboundaries3d_2026.en.giswordbook",
+        "size": 37233,
+        "sha256": "c4e433ca2235c5d065452df45499b763ecba5081fc4a577e3574bc1b153fc456"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "switzerland_swissboundaries3d_2026.names.csv",
       "size": 142510,
       "sha256": "5178c553eb6242e0069a9ac91cd6f7ff0b8930e0f5b35c585a67e24f7ced6356"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 10007,
+        "sha256": "e0fe7f579a4f24b4124b2e1fcdff9b3ff8a59ea01166eb3874d9518bc20b5bac"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "switzerland_swissboundaries3d_2026.en.names.csv",
+        "size": 295443,
+        "sha256": "5145a5199d1bd6504fcc7a092290422c685f1b6d6c839e3da91ab98bebaf220a"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

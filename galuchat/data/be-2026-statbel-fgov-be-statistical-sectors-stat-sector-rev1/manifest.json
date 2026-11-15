@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "be-2026-statbel-fgov-be-statistical-sectors-stat-sector-rev1",
   "sourceArchive": "be-2026-statbel-fgov-be-statistical-sectors-stat-sector-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/be-2026-statbel-fgov-be-statistical-sectors-stat-sector-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "belgium_statbel_2026.giswordbook",
         "size": 521178,
-        "sha256": "f3012b7d98876d1d2d4c63626ababcd4804bc336380336c73b3f435c7dc0b99c"
+        "sha256": "f3012b7d98876d1d2d4c63626ababcd4804bc336380336c73b3f435c7dc0b99c",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "belgium_statbel_2026.en.giswordbook",
+        "size": 521545,
+        "sha256": "82f81e2aa7f8321f8978f464e26213f5d4fa409314d739bf8f3c7cc19f4ce967"
       }
     ],
     "notice": {
@@ -76,6 +90,24 @@
         "size": 102734,
         "sha256": "aaf6847a894359bfc455d272673017248771137f7b502902debcbfbe6d784ae6"
       }
+    ],
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 13827,
+        "sha256": "9129c319d6bd1e436f5cb8a6f418695016b0b3c06127adad1c02fbe92f410509"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "belgium_statbel_2026.en.names.csv",
+        "size": 5102797,
+        "sha256": "1835ffd415c85eeef62e78f63724297461e1f3c3a44b8ffb7d548ecbf3e34fa0"
+      }
     ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

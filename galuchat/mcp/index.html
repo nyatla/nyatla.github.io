@@ -10,9 +10,9 @@
     <script src="../assets/machml.min.js"></script>
     <script src="../assets/machml-switch.js"></script>
     <script src="../assets/galuchat.min.js?v=1" defer></script>
-    <script src="../maps/config.js?v=29" defer></script>
-    <script src="../assets/dataset-select.js?v=3" defer></script>
-    <script src="./app.js?v=29" defer></script>
+    <script src="../maps/config.js?v=31" defer></script>
+    <script src="../assets/dataset-select.js?v=5" defer></script>
+    <script src="./app.js?v=31" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -60,6 +60,11 @@
                 <span><ml-text ja="データセット" en="Dataset"></ml-text></span>
                 <select id="dataset" name="dataset"></select>
               </label>
+              <label class="select-label">
+                <span><ml-text ja="地名の表記" en="Place-name display"></ml-text></span>
+                <select id="name-language"><option value="place-name-utf8">Original names</option></select>
+              </label>
+              <p class="card-subtitle"><ml-text ja="英字表記には転写・説明訳を含み、正式英語名とは限りません。" en="English / ASCII names may be transliterations or descriptive translations rather than official English names."></ml-text></p>
               <select id="map" name="map" aria-label="使用する地図解像度" data-aria-ja="使用する地図解像度" data-aria-en="Map resolution used" hidden></select>
             </fieldset>
 
@@ -155,6 +160,8 @@
                 <div class="document-links">
                   <a id="data-spec-link" href="https://github.com/nyatla/nyatla.github.io/blob/master/galuchat/data/jp-2026-mlit-go-jp-n03-adm-rev1/data-spec.md"><ml-text ja="データ仕様（data-spec）" en="Dataset specification (data-spec)"></ml-text></a>
                   <a id="notice-link" href="https://github.com/nyatla/nyatla.github.io/blob/master/galuchat/data/jp-2026-mlit-go-jp-n03-adm-rev1/NOTICE.md"><ml-text ja="NOTICE（出典・利用条件）" en="NOTICE (sources and terms)"></ml-text></a>
+                  <a id="dictionary-notice" href="#" hidden><ml-text ja="表示辞書のNOTICE" en="Display dictionary NOTICE"></ml-text></a>
+                  <a id="dataset-download" href="https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/jp-2026-mlit-go-jp-n03-adm-rev1.zip"><ml-text ja="地図データZIP" en="Map dataset ZIP"></ml-text></a>
                 </div>
               </div>
             </div>

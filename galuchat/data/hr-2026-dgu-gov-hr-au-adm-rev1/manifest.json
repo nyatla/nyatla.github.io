@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "hr-2026-dgu-gov-hr-au-adm-rev1",
   "sourceArchive": "hr-2026-dgu-gov-hr-au-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/hr-2026-dgu-gov-hr-au-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "croatia_au_2026.giswordbook",
         "size": 124455,
-        "sha256": "f97fba1cb5a8fdd0ca4fc20ac6bd41c496c97f65667d51241fd8013521461f4e"
+        "sha256": "f97fba1cb5a8fdd0ca4fc20ac6bd41c496c97f65667d51241fd8013521461f4e",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "croatia_au_2026.en.giswordbook",
+        "size": 117760,
+        "sha256": "5903ded1894cd938833282d0a6846ccae8f5407667bc0fb063dd8e8151bf3329"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "croatia_au_2026.names.csv",
       "size": 503192,
       "sha256": "c5e32f4cc0d6cb4c5a2d63bfb0551642205cd3e9f02d0292a5e4930936151303"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 13186,
+        "sha256": "c9ee41f8cd70dcf613c21c85a37de709b9f73da0a983faac7d313735172fdaa8"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "croatia_au_2026.en.names.csv",
+        "size": 991351,
+        "sha256": "6108fc94aa20da0e22ffb40fbb140c669f269d5419c2ebb683a0c34372a3b7c3"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "rs-undated-data-gov-rs-hypso-struct-settl-adm-rev1",
   "sourceArchive": "rs-undated-data-gov-rs-hypso-struct-settl-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/rs-undated-data-gov-rs-hypso-struct-settl-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "serbia_hypso_struct_settl.giswordbook",
         "size": 34347,
-        "sha256": "d658f02d27bafcba97ee20fab29204fc94ffd30c3ffcaeb6f149f78ae8caea8c"
+        "sha256": "d658f02d27bafcba97ee20fab29204fc94ffd30c3ffcaeb6f149f78ae8caea8c",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "serbia_hypso_struct_settl.en.giswordbook",
+        "size": 31965,
+        "sha256": "58cea64025219d59becc708a30d255a448b541ec650497750b927bff2556a6e6"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "serbia_hypso_struct_settl.names.csv",
       "size": 372893,
       "sha256": "82dbd36d5bc12b925e587c3868ec20e26ee39f1bdcea41bc1665cd745f0180c5"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 14188,
+        "sha256": "5df06e0b1d76846b7781e1ae6290cdf02589597d03ceff6adab9392f3ef043fe"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "serbia_hypso_struct_settl.en.names.csv",
+        "size": 583187,
+        "sha256": "76e2e8dcbdadb3784c9b21964232425586fbd538578b2ebd4d153a7bac5cdace"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "si-2026-ipi-eprostor-gov-si-rpe-adm-rev1",
   "sourceArchive": "si-2026-ipi-eprostor-gov-si-rpe-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/si-2026-ipi-eprostor-gov-si-rpe-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "slovenia_rpe_2026.giswordbook",
         "size": 65963,
-        "sha256": "509444d1101cad3c0d4c249b65f1a8abbd3f7a1742430f613cbe9ebda252a4e9"
+        "sha256": "509444d1101cad3c0d4c249b65f1a8abbd3f7a1742430f613cbe9ebda252a4e9",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "slovenia_rpe_2026.en.giswordbook",
+        "size": 62532,
+        "sha256": "60f82c1d255ffee3a0a3e090f353303293ecafe347ad54bd1b68c76a9d323bc8"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "slovenia_rpe_2026.names.csv",
       "size": 485192,
       "sha256": "5642dad3eff9d3cba53370ead39f07f1404398971a83d7b58550a1299bcd1631"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 11988,
+        "sha256": "d0c831524ffc8ce594c8e17db0de0556c208909c18d27092c0c39eb957c0e50b"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "slovenia_rpe_2026.en.names.csv",
+        "size": 583100,
+        "sha256": "93b6910c6d9ab14fa8ccb516e280171a87e8dc1c2fd70841c3b3dbb55002b604"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

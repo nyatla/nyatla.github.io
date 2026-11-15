@@ -35,6 +35,9 @@
         <label for="dataset-select"><ml-text ja="表示するデータ" en="Dataset to display"></ml-text></label>
         <select id="dataset-select" aria-describedby="dataset-description"></select>
         <p id="dataset-description"></p>
+        <label for="name-language"><ml-text ja="地名の表記" en="Place-name display"></ml-text></label>
+        <select id="name-language"><option value="place-name-utf8">Original names</option></select>
+        <p><ml-text ja="英字表記には転写・説明訳を含み、すべてが正式英語名とは限りません。" en="English / ASCII names include transliterations and descriptive translations, not necessarily official English names."></ml-text></p>
       </div>
 
       <section class="map-view" aria-label="地図" data-aria-ja="地図" data-aria-en="Map">
@@ -61,7 +64,9 @@
         <p id="source-credit"></p>
         <p id="approval" hidden></p>
         <p id="data-caveat" hidden></p>
+        <p><a id="dictionary-notice" href="#" hidden><ml-text ja="表示辞書のNOTICE（出典・利用条件）" en="Display dictionary NOTICE (sources and terms)"></ml-text></a></p>
         <p class="data-links"><a id="data-spec-link" href="https://github.com/nyatla/nyatla.github.io/blob/master/galuchat/data/jp-2026-mlit-go-jp-n03-adm-rev1/data-spec.md"><ml-text ja="データ仕様（data-spec）" en="Dataset specification (data-spec)"></ml-text></a><span aria-hidden="true"> · </span><a id="notice-link" href="https://github.com/nyatla/nyatla.github.io/blob/master/galuchat/data/jp-2026-mlit-go-jp-n03-adm-rev1/NOTICE.md"><ml-text ja="この地図のNOTICE（出典・利用条件）" en="NOTICE for this map (source and terms)"></ml-text></a><span aria-hidden="true"> · </span><a id="license-link" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+        <p class="data-links"><a id="dataset-download" href="https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/jp-2026-mlit-go-jp-n03-adm-rev1.zip"><ml-text ja="地図データZIP" en="Map dataset ZIP"></ml-text></a></p>
       </section>
     </main>
 
@@ -70,8 +75,8 @@
     </footer>
   </div>
   <script src="../assets/galuchat.min.js"></script>
-  <script src="./config.js?v=29"></script>
-  <script src="../assets/dataset-select.js?v=3"></script>
-  <script src="./app.js?v=29"></script>
+  <script src="./config.js?v=31"></script>
+  <script src="../assets/dataset-select.js?v=5"></script>
+  <script src="./app.js?v=31"></script>
 </body>
 </html>

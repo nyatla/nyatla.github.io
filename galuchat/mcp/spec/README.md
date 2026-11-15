@@ -28,6 +28,23 @@ Galuchat地図内部コード
 
 地図画像生成、Canvas操作、Map Studioは初期版に含めない。既存文書は検討を再開する場合の保留資料として残すが、公開API一覧には含めない。
 
+## SDK 0.2.8と表示辞書
+
+主データセットは46件。e-Stat・海岸線反映区域・世界行政境界はrev2を使う。
+改訂前の区域コードを新しい改訂へ流用せず、地図・辞書は対応する同じ改訂を選ぶ。
+
+`codemaps`は1回の要求につき次のうち1つを選ぶ。利用可能なものは
+`galuchat_get_api_spec`の各Datasetの`codemaps`で確認する。
+
+- `place-name-utf8`: 元の名称。
+- `place-name-en`: en言語パックrev2の英字／ASCII表記。
+- `place-name-subdiv-utf8`: e-Stat本体rev2に対応する追加4階層辞書。
+- `place-name-subdiv-en`: 同じ4階層辞書の英字／ASCII表記。
+
+英字表記には転写・説明訳を含み、すべてが正式英語名とは限らない。
+各CodeMapの`notice_url`と応答`license.dictionary_notice_url`は表示辞書の利用条件を示す。
+地図の原典NOTICEに加え、使用する辞書のNOTICEも確認する。
+
 ## APIセット
 
 | API | 目的 |

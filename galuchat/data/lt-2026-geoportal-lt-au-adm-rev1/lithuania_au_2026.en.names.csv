@@ -1,0 +1,594 @@
+wordbook_code,source_area_1,source_area_2,source_area_3,en_area_1,en_area_2,en_area_3,rule_id,adoption
+1,Alytaus apskr.,Alytaus m. sav.,,Alytaus apskr.,Alytaus m. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+2,Kauno apskr.,Birštono sav.,,Kauno apskr.,Birstono sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+3,Vilniaus apskr.,Vilniaus m. sav.,,Vilniaus apskr.,Vilniaus m. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+4,Alytaus apskr.,Druskininkų sav.,,Alytaus apskr.,Druskininku sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+5,Marijampolės apskr.,Marijampolės sav.,,Marijampoles apskr.,Marijampoles sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+6,Kauno apskr.,Kauno m. sav.,,Kauno apskr.,Kauno m. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+7,Klaipėdos apskr.,Klaipėdos m. sav.,,Klaipedos apskr.,Klaipedos m. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+8,Klaipėdos apskr.,Neringos sav.,,Klaipedos apskr.,Neringos sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+9,Klaipėdos apskr.,Palangos m. sav.,,Klaipedos apskr.,Palangos m. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+10,Panevėžio apskr.,Panevėžio m. sav.,,Panevezio apskr.,Panevezio m. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+11,Šiaulių apskr.,Šiaulių m. sav.,,Siauliu apskr.,Siauliu m. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+12,Utenos apskr.,Visagino sav.,,Utenos apskr.,Visagino sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+13,Šiaulių apskr.,Akmenės r. sav.,,Siauliu apskr.,Akmenes r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+14,Alytaus apskr.,Alytaus r. sav.,,Alytaus apskr.,Alytaus r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+15,Utenos apskr.,Anykščių r. sav.,,Utenos apskr.,Anyksciu r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+16,Panevėžio apskr.,Biržų r. sav.,,Panevezio apskr.,Birzu r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+17,Alytaus apskr.,Varėnos r. sav.,,Alytaus apskr.,Varenos r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+18,Marijampolės apskr.,Vilkaviškio r. sav.,,Marijampoles apskr.,Vilkaviskio r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+19,Vilniaus apskr.,Vilniaus r. sav.,,Vilniaus apskr.,Vilniaus r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+20,Vilniaus apskr.,Elektrėnų sav.,,Vilniaus apskr.,Elektrenu sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+21,Utenos apskr.,Zarasų r. sav.,,Utenos apskr.,Zarasu r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+22,Utenos apskr.,Ignalinos r. sav.,,Utenos apskr.,Ignalinos r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+23,Kauno apskr.,Jonavos r. sav.,,Kauno apskr.,Jonavos r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+24,Šiaulių apskr.,Joniškio r. sav.,,Siauliu apskr.,Joniskio r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+25,Marijampolės apskr.,Kalvarijos sav.,,Marijampoles apskr.,Kalvarijos sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+26,Kauno apskr.,Kaišiadorių r. sav.,,Kauno apskr.,Kaisiadoriu r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+27,Kauno apskr.,Kauno r. sav.,,Kauno apskr.,Kauno r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+28,Kauno apskr.,Kėdainių r. sav.,,Kauno apskr.,Kedainiu r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+29,Šiaulių apskr.,Kelmės r. sav.,,Siauliu apskr.,Kelmes r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+30,Klaipėdos apskr.,Klaipėdos r. sav.,,Klaipedos apskr.,Klaipedos r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+31,Klaipėdos apskr.,Kretingos r. sav.,,Klaipedos apskr.,Kretingos r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+32,Panevėžio apskr.,Kupiškio r. sav.,,Panevezio apskr.,Kupiskio r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+33,Marijampolės apskr.,Kazlų Rūdos sav.,,Marijampoles apskr.,Kazlu Rudos sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+34,Alytaus apskr.,Lazdijų r. sav.,,Alytaus apskr.,Lazdiju r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+35,Telšių apskr.,Mažeikių r. sav.,,Telsiu apskr.,Mazeikiu r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+36,Utenos apskr.,Molėtų r. sav.,,Utenos apskr.,Moletu r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+37,Tauragės apskr.,Pagėgių sav.,,Taurages apskr.,Pagegiu sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+38,Šiaulių apskr.,Pakruojo r. sav.,,Siauliu apskr.,Pakruojo r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+39,Panevėžio apskr.,Panevėžio r. sav.,,Panevezio apskr.,Panevezio r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+40,Panevėžio apskr.,Pasvalio r. sav.,,Panevezio apskr.,Pasvalio r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+41,Telšių apskr.,Plungės r. sav.,,Telsiu apskr.,Plunges r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+42,Kauno apskr.,Prienų r. sav.,,Kauno apskr.,Prienu r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+43,Šiaulių apskr.,Radviliškio r. sav.,,Siauliu apskr.,Radviliskio r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+44,Kauno apskr.,Raseinių r. sav.,,Kauno apskr.,Raseiniu r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+45,Panevėžio apskr.,Rokiškio r. sav.,,Panevezio apskr.,Rokiskio r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+46,Telšių apskr.,Rietavo sav.,,Telsiu apskr.,Rietavo sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+47,Klaipėdos apskr.,Skuodo r. sav.,,Klaipedos apskr.,Skuodo r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+48,Tauragės apskr.,Tauragės r. sav.,,Taurages apskr.,Taurages r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+49,Telšių apskr.,Telšių r. sav.,,Telsiu apskr.,Telsiu r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+50,Vilniaus apskr.,Trakų r. sav.,,Vilniaus apskr.,Traku r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+51,Vilniaus apskr.,Ukmergės r. sav.,,Vilniaus apskr.,Ukmerges r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+52,Utenos apskr.,Utenos r. sav.,,Utenos apskr.,Utenos r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+53,Marijampolės apskr.,Šakių r. sav.,,Marijampoles apskr.,Sakiu r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+54,Vilniaus apskr.,Šalčininkų r. sav.,,Vilniaus apskr.,Salcininku r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+55,Vilniaus apskr.,Švenčionių r. sav.,,Vilniaus apskr.,Svencioniu r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+56,Tauragės apskr.,Šilalės r. sav.,,Taurages apskr.,Silales r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+57,Klaipėdos apskr.,Šilutės r. sav.,,Klaipedos apskr.,Silutes r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+58,Vilniaus apskr.,Širvintų r. sav.,,Vilniaus apskr.,Sirvintu r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+59,Šiaulių apskr.,Šiaulių r. sav.,,Siauliu apskr.,Siauliu r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+60,Tauragės apskr.,Jurbarko r. sav.,,Taurages apskr.,Jurbarko r. sav.,,retain-source-latin-ascii-cldr48-v1,source-latin
+61,Kauno apskr.,Birštono sav.,Birštono sen.,Kauno apskr.,Birstono sav.,Birstono sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+62,Vilniaus apskr.,Vilniaus m. sav.,Antakalnio sen.,Vilniaus apskr.,Vilniaus m. sav.,Antakalnio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+63,Vilniaus apskr.,Vilniaus m. sav.,Fabijoniškių sen.,Vilniaus apskr.,Vilniaus m. sav.,Fabijoniskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+64,Vilniaus apskr.,Vilniaus m. sav.,Justiniškių sen.,Vilniaus apskr.,Vilniaus m. sav.,Justiniskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+65,Vilniaus apskr.,Vilniaus m. sav.,Karoliniškių sen.,Vilniaus apskr.,Vilniaus m. sav.,Karoliniskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+66,Vilniaus apskr.,Vilniaus m. sav.,Lazdynų sen.,Vilniaus apskr.,Vilniaus m. sav.,Lazdynu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+67,Vilniaus apskr.,Vilniaus m. sav.,Naujamiesčio sen.,Vilniaus apskr.,Vilniaus m. sav.,Naujamiescio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+68,Vilniaus apskr.,Vilniaus m. sav.,Naujininkų sen.,Vilniaus apskr.,Vilniaus m. sav.,Naujininku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+69,Vilniaus apskr.,Vilniaus m. sav.,Naujosios Vilnios sen.,Vilniaus apskr.,Vilniaus m. sav.,Naujosios Vilnios sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+70,Vilniaus apskr.,Vilniaus m. sav.,Panerių sen.,Vilniaus apskr.,Vilniaus m. sav.,Paneriu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+71,Vilniaus apskr.,Vilniaus m. sav.,Pašilaičių sen.,Vilniaus apskr.,Vilniaus m. sav.,Pasilaiciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+72,Vilniaus apskr.,Vilniaus m. sav.,Pilaitės sen.,Vilniaus apskr.,Vilniaus m. sav.,Pilaites sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+73,Vilniaus apskr.,Vilniaus m. sav.,Rasų sen.,Vilniaus apskr.,Vilniaus m. sav.,Rasu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+74,Vilniaus apskr.,Vilniaus m. sav.,Verkių sen.,Vilniaus apskr.,Vilniaus m. sav.,Verkiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+75,Vilniaus apskr.,Vilniaus m. sav.,Senamiesčio sen.,Vilniaus apskr.,Vilniaus m. sav.,Senamiescio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+76,Vilniaus apskr.,Vilniaus m. sav.,Šeškinės sen.,Vilniaus apskr.,Vilniaus m. sav.,Seskines sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+77,Vilniaus apskr.,Vilniaus m. sav.,Šnipiškių sen.,Vilniaus apskr.,Vilniaus m. sav.,Snipiskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+78,Vilniaus apskr.,Vilniaus m. sav.,Vilkpėdės sen.,Vilniaus apskr.,Vilniaus m. sav.,Vilkpedes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+79,Vilniaus apskr.,Vilniaus m. sav.,Viršuliškių sen.,Vilniaus apskr.,Vilniaus m. sav.,Virsuliskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+80,Vilniaus apskr.,Vilniaus m. sav.,Žirmūnų sen.,Vilniaus apskr.,Vilniaus m. sav.,Zirmunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+81,Vilniaus apskr.,Vilniaus m. sav.,Žvėryno sen.,Vilniaus apskr.,Vilniaus m. sav.,Zveryno sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+82,Vilniaus apskr.,Vilniaus m. sav.,Grigiškių sen.,Vilniaus apskr.,Vilniaus m. sav.,Grigiskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+83,Alytaus apskr.,Druskininkų sav.,Leipalingio sen.,Alytaus apskr.,Druskininku sav.,Leipalingio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+84,Alytaus apskr.,Druskininkų sav.,Viečiūnų sen.,Alytaus apskr.,Druskininku sav.,Vieciunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+85,Marijampolės apskr.,Marijampolės sav.,Igliaukos sen.,Marijampoles apskr.,Marijampoles sav.,Igliaukos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+86,Marijampolės apskr.,Marijampolės sav.,Liudvinavo sen.,Marijampoles apskr.,Marijampoles sav.,Liudvinavo sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+87,Marijampolės apskr.,Marijampolės sav.,Sasnavos sen.,Marijampoles apskr.,Marijampoles sav.,Sasnavos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+88,Kauno apskr.,Kauno m. sav.,Dainavos sen.,Kauno apskr.,Kauno m. sav.,Dainavos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+89,Kauno apskr.,Kauno m. sav.,Aleksoto sen.,Kauno apskr.,Kauno m. sav.,Aleksoto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+90,Kauno apskr.,Kauno m. sav.,Eigulių sen.,Kauno apskr.,Kauno m. sav.,Eiguliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+91,Kauno apskr.,Kauno m. sav.,Vilijampolės sen.,Kauno apskr.,Kauno m. sav.,Vilijampoles sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+92,Kauno apskr.,Kauno m. sav.,Šilainių sen.,Kauno apskr.,Kauno m. sav.,Silainiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+93,Šiaulių apskr.,Šiaulių m. sav.,Rėkyvos sen.,Siauliu apskr.,Siauliu m. sav.,Rekyvos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+94,Šiaulių apskr.,Šiaulių m. sav.,Medelyno sen.,Siauliu apskr.,Siauliu m. sav.,Medelyno sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+95,Šiaulių apskr.,Akmenės r. sav.,Akmenės sen.,Siauliu apskr.,Akmenes r. sav.,Akmenes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+96,Šiaulių apskr.,Akmenės r. sav.,Kruopių sen.,Siauliu apskr.,Akmenes r. sav.,Kruopiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+97,Šiaulių apskr.,Akmenės r. sav.,Naujosios Akmenės kaimiškoji sen.,Siauliu apskr.,Akmenes r. sav.,Naujosios Akmenes kaimiskoji sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+98,Šiaulių apskr.,Akmenės r. sav.,Papilės sen.,Siauliu apskr.,Akmenes r. sav.,Papiles sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+99,Šiaulių apskr.,Akmenės r. sav.,Ventos sen.,Siauliu apskr.,Akmenes r. sav.,Ventos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+100,Šiaulių apskr.,Akmenės r. sav.,Naujosios Akmenės miesto sen.,Siauliu apskr.,Akmenes r. sav.,Naujosios Akmenes miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+101,Alytaus apskr.,Alytaus r. sav.,Alytaus sen.,Alytaus apskr.,Alytaus r. sav.,Alytaus sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+102,Alytaus apskr.,Alytaus r. sav.,Alovės sen.,Alytaus apskr.,Alytaus r. sav.,Aloves sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+103,Alytaus apskr.,Alytaus r. sav.,Butrimonių sen.,Alytaus apskr.,Alytaus r. sav.,Butrimoniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+104,Alytaus apskr.,Alytaus r. sav.,Daugų sen.,Alytaus apskr.,Alytaus r. sav.,Daugu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+105,Alytaus apskr.,Alytaus r. sav.,Krokialaukio sen.,Alytaus apskr.,Alytaus r. sav.,Krokialaukio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+106,Alytaus apskr.,Alytaus r. sav.,Miroslavo sen.,Alytaus apskr.,Alytaus r. sav.,Miroslavo sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+107,Alytaus apskr.,Alytaus r. sav.,Nemunaičio sen.,Alytaus apskr.,Alytaus r. sav.,Nemunaicio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+108,Alytaus apskr.,Alytaus r. sav.,Pivašiūnų sen.,Alytaus apskr.,Alytaus r. sav.,Pivasiunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+109,Alytaus apskr.,Alytaus r. sav.,Punios sen.,Alytaus apskr.,Alytaus r. sav.,Punios sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+110,Alytaus apskr.,Alytaus r. sav.,Raitininkų sen.,Alytaus apskr.,Alytaus r. sav.,Raitininku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+111,Alytaus apskr.,Alytaus r. sav.,Simno sen.,Alytaus apskr.,Alytaus r. sav.,Simno sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+112,Utenos apskr.,Anykščių r. sav.,Anykščių sen.,Utenos apskr.,Anyksciu r. sav.,Anyksciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+113,Utenos apskr.,Anykščių r. sav.,Andrioniškio sen.,Utenos apskr.,Anyksciu r. sav.,Andrioniskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+114,Utenos apskr.,Anykščių r. sav.,Viešintų sen.,Utenos apskr.,Anyksciu r. sav.,Viesintu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+115,Utenos apskr.,Anykščių r. sav.,Debeikių sen.,Utenos apskr.,Anyksciu r. sav.,Debeikiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+116,Utenos apskr.,Anykščių r. sav.,Kavarsko sen.,Utenos apskr.,Anyksciu r. sav.,Kavarsko sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+117,Utenos apskr.,Anykščių r. sav.,Kurklių sen.,Utenos apskr.,Anyksciu r. sav.,Kurkliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+118,Utenos apskr.,Anykščių r. sav.,Svėdasų sen.,Utenos apskr.,Anyksciu r. sav.,Svedasu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+119,Utenos apskr.,Anykščių r. sav.,Skiemonių sen.,Utenos apskr.,Anyksciu r. sav.,Skiemoniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+120,Utenos apskr.,Anykščių r. sav.,Traupio sen.,Utenos apskr.,Anyksciu r. sav.,Traupio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+121,Utenos apskr.,Anykščių r. sav.,Troškūnų sen.,Utenos apskr.,Anyksciu r. sav.,Troskunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+122,Panevėžio apskr.,Biržų r. sav.,Biržų miesto sen.,Panevezio apskr.,Birzu r. sav.,Birzu miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+123,Panevėžio apskr.,Biržų r. sav.,Širvėnos sen.,Panevezio apskr.,Birzu r. sav.,Sirvenos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+124,Panevėžio apskr.,Biržų r. sav.,Vabalninko sen.,Panevezio apskr.,Birzu r. sav.,Vabalninko sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+125,Panevėžio apskr.,Biržų r. sav.,Nemunėlio Radviliškio sen.,Panevezio apskr.,Birzu r. sav.,Nemunelio Radviliskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+126,Panevėžio apskr.,Biržų r. sav.,Pabiržės sen.,Panevezio apskr.,Birzu r. sav.,Pabirzes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+127,Panevėžio apskr.,Biržų r. sav.,Pačeriaukštės sen.,Panevezio apskr.,Birzu r. sav.,Paceriaukstes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+128,Panevėžio apskr.,Biržų r. sav.,Papilio sen.,Panevezio apskr.,Birzu r. sav.,Papilio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+129,Panevėžio apskr.,Biržų r. sav.,Parovėjos sen.,Panevezio apskr.,Birzu r. sav.,Parovejos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+130,Alytaus apskr.,Varėnos r. sav.,Valkininkų sen.,Alytaus apskr.,Varenos r. sav.,Valkininku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+131,Alytaus apskr.,Varėnos r. sav.,Varėnos sen.,Alytaus apskr.,Varenos r. sav.,Varenos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+132,Alytaus apskr.,Varėnos r. sav.,Vydenių sen.,Alytaus apskr.,Varenos r. sav.,Vydeniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+133,Alytaus apskr.,Varėnos r. sav.,Kaniavos sen.,Alytaus apskr.,Varenos r. sav.,Kaniavos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+134,Alytaus apskr.,Varėnos r. sav.,Marcinkonių sen.,Alytaus apskr.,Varenos r. sav.,Marcinkoniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+135,Alytaus apskr.,Varėnos r. sav.,Matuizų sen.,Alytaus apskr.,Varenos r. sav.,Matuizu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+136,Alytaus apskr.,Varėnos r. sav.,Merkinės sen.,Alytaus apskr.,Varenos r. sav.,Merkines sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+137,Alytaus apskr.,Varėnos r. sav.,Jakėnų sen.,Alytaus apskr.,Varenos r. sav.,Jakenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+138,Marijampolės apskr.,Vilkaviškio r. sav.,Vilkaviškio miesto sen.,Marijampoles apskr.,Vilkaviskio r. sav.,Vilkaviskio miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+139,Marijampolės apskr.,Vilkaviškio r. sav.,Bartninkų sen.,Marijampoles apskr.,Vilkaviskio r. sav.,Bartninku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+140,Marijampolės apskr.,Vilkaviškio r. sav.,Vištyčio sen.,Marijampoles apskr.,Vilkaviskio r. sav.,Vistycio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+141,Marijampolės apskr.,Vilkaviškio r. sav.,Gižų sen.,Marijampoles apskr.,Vilkaviskio r. sav.,Gizu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+142,Marijampolės apskr.,Vilkaviškio r. sav.,Gražiškių sen.,Marijampoles apskr.,Vilkaviskio r. sav.,Graziskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+143,Marijampolės apskr.,Vilkaviškio r. sav.,Klausučių sen.,Marijampoles apskr.,Vilkaviskio r. sav.,Klausuciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+144,Marijampolės apskr.,Vilkaviškio r. sav.,Keturvalakių sen.,Marijampoles apskr.,Vilkaviskio r. sav.,Keturvalakiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+145,Marijampolės apskr.,Vilkaviškio r. sav.,Kybartų sen.,Marijampoles apskr.,Vilkaviskio r. sav.,Kybartu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+146,Marijampolės apskr.,Vilkaviškio r. sav.,Pajevonio sen.,Marijampoles apskr.,Vilkaviskio r. sav.,Pajevonio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+147,Marijampolės apskr.,Vilkaviškio r. sav.,Pilviškių sen.,Marijampoles apskr.,Vilkaviskio r. sav.,Pilviskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+148,Marijampolės apskr.,Vilkaviškio r. sav.,Šeimenos sen.,Marijampoles apskr.,Vilkaviskio r. sav.,Seimenos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+149,Marijampolės apskr.,Vilkaviškio r. sav.,Virbalio sen.,Marijampoles apskr.,Vilkaviskio r. sav.,Virbalio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+150,Vilniaus apskr.,Vilniaus r. sav.,Nemenčinės miesto sen.,Vilniaus apskr.,Vilniaus r. sav.,Nemencines miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+151,Vilniaus apskr.,Vilniaus r. sav.,Avižienių sen.,Vilniaus apskr.,Vilniaus r. sav.,Avizieniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+152,Vilniaus apskr.,Vilniaus r. sav.,Buivydžių sen.,Vilniaus apskr.,Vilniaus r. sav.,Buivydziu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+153,Vilniaus apskr.,Vilniaus r. sav.,Bezdonių sen.,Vilniaus apskr.,Vilniaus r. sav.,Bezdoniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+154,Vilniaus apskr.,Vilniaus r. sav.,Zujūnų sen.,Vilniaus apskr.,Vilniaus r. sav.,Zujunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+155,Vilniaus apskr.,Vilniaus r. sav.,Pagirių sen.,Vilniaus apskr.,Vilniaus r. sav.,Pagiriu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+156,Vilniaus apskr.,Vilniaus r. sav.,Šatrininkų sen.,Vilniaus apskr.,Vilniaus r. sav.,Satrininku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+157,Vilniaus apskr.,Vilniaus r. sav.,Dūkštų sen.,Vilniaus apskr.,Vilniaus r. sav.,Dukstu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+158,Vilniaus apskr.,Vilniaus r. sav.,Kalvelių sen.,Vilniaus apskr.,Vilniaus r. sav.,Kalveliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+159,Vilniaus apskr.,Vilniaus r. sav.,Lavoriškių sen.,Vilniaus apskr.,Vilniaus r. sav.,Lavoriskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+160,Vilniaus apskr.,Vilniaus r. sav.,Maišiagalos sen.,Vilniaus apskr.,Vilniaus r. sav.,Maisiagalos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+161,Vilniaus apskr.,Vilniaus r. sav.,Marijampolio sen.,Vilniaus apskr.,Vilniaus r. sav.,Marijampolio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+162,Vilniaus apskr.,Vilniaus r. sav.,Mickūnų sen.,Vilniaus apskr.,Vilniaus r. sav.,Mickunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+163,Vilniaus apskr.,Vilniaus r. sav.,Medininkų sen.,Vilniaus apskr.,Vilniaus r. sav.,Medininku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+164,Vilniaus apskr.,Vilniaus r. sav.,Nemenčinės sen.,Vilniaus apskr.,Vilniaus r. sav.,Nemencines sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+165,Vilniaus apskr.,Vilniaus r. sav.,Nemėžio sen.,Vilniaus apskr.,Vilniaus r. sav.,Nemezio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+166,Vilniaus apskr.,Vilniaus r. sav.,Paberžės sen.,Vilniaus apskr.,Vilniaus r. sav.,Paberzes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+167,Vilniaus apskr.,Vilniaus r. sav.,Riešės sen.,Vilniaus apskr.,Vilniaus r. sav.,Rieses sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+168,Vilniaus apskr.,Vilniaus r. sav.,Rudaminos sen.,Vilniaus apskr.,Vilniaus r. sav.,Rudaminos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+169,Vilniaus apskr.,Vilniaus r. sav.,Rukainių sen.,Vilniaus apskr.,Vilniaus r. sav.,Rukainiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+170,Vilniaus apskr.,Vilniaus r. sav.,Sudervės sen.,Vilniaus apskr.,Vilniaus r. sav.,Suderves sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+171,Vilniaus apskr.,Vilniaus r. sav.,Sužionių sen.,Vilniaus apskr.,Vilniaus r. sav.,Suzioniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+172,Vilniaus apskr.,Vilniaus r. sav.,Juodšilių sen.,Vilniaus apskr.,Vilniaus r. sav.,Juodsiliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+173,Vilniaus apskr.,Elektrėnų sav.,Gilučių sen.,Vilniaus apskr.,Elektrenu sav.,Giluciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+174,Vilniaus apskr.,Elektrėnų sav.,Elektrėnų sen.,Vilniaus apskr.,Elektrenu sav.,Elektrenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+175,Vilniaus apskr.,Elektrėnų sav.,Pastrėvio sen.,Vilniaus apskr.,Elektrenu sav.,Pastrevio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+176,Vilniaus apskr.,Elektrėnų sav.,Vievio sen.,Vilniaus apskr.,Elektrenu sav.,Vievio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+177,Vilniaus apskr.,Elektrėnų sav.,Kazokiškių sen.,Vilniaus apskr.,Elektrenu sav.,Kazokiskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+178,Vilniaus apskr.,Elektrėnų sav.,Kietaviškių sen.,Vilniaus apskr.,Elektrenu sav.,Kietaviskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+179,Vilniaus apskr.,Elektrėnų sav.,Semeliškių sen.,Vilniaus apskr.,Elektrenu sav.,Semeliskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+180,Vilniaus apskr.,Elektrėnų sav.,Beižionių sen.,Vilniaus apskr.,Elektrenu sav.,Beizioniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+181,Utenos apskr.,Zarasų r. sav.,Dusetų sen.,Utenos apskr.,Zarasu r. sav.,Dusetu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+182,Utenos apskr.,Zarasų r. sav.,Zarasų sen.,Utenos apskr.,Zarasu r. sav.,Zarasu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+183,Utenos apskr.,Zarasų r. sav.,Imbrado sen.,Utenos apskr.,Zarasu r. sav.,Imbrado sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+184,Utenos apskr.,Zarasų r. sav.,Salako sen.,Utenos apskr.,Zarasu r. sav.,Salako sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+185,Utenos apskr.,Zarasų r. sav.,Turmanto sen.,Utenos apskr.,Zarasu r. sav.,Turmanto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+186,Utenos apskr.,Ignalinos r. sav.,Ignalinos miesto sen.,Utenos apskr.,Ignalinos r. sav.,Ignalinos miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+187,Utenos apskr.,Ignalinos r. sav.,Vidiškių sen.,Utenos apskr.,Ignalinos r. sav.,Vidiskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+188,Utenos apskr.,Ignalinos r. sav.,Didžiasalio sen.,Utenos apskr.,Ignalinos r. sav.,Didziasalio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+189,Utenos apskr.,Ignalinos r. sav.,Dūkšto sen.,Utenos apskr.,Ignalinos r. sav.,Duksto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+190,Utenos apskr.,Ignalinos r. sav.,Ignalinos sen.,Utenos apskr.,Ignalinos r. sav.,Ignalinos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+191,Utenos apskr.,Ignalinos r. sav.,Kazitiškio sen.,Utenos apskr.,Ignalinos r. sav.,Kazitiskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+192,Utenos apskr.,Ignalinos r. sav.,Linkmenų sen.,Utenos apskr.,Ignalinos r. sav.,Linkmenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+193,Utenos apskr.,Ignalinos r. sav.,Mielagėnų sen.,Utenos apskr.,Ignalinos r. sav.,Mielagenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+194,Utenos apskr.,Ignalinos r. sav.,Naujojo Daugėliškio sen.,Utenos apskr.,Ignalinos r. sav.,Naujojo Daugeliskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+195,Utenos apskr.,Ignalinos r. sav.,Rimšės sen.,Utenos apskr.,Ignalinos r. sav.,Rimses sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+196,Utenos apskr.,Ignalinos r. sav.,Tverečiaus sen.,Utenos apskr.,Ignalinos r. sav.,Tvereciaus sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+197,Utenos apskr.,Ignalinos r. sav.,Ceikinių sen.,Utenos apskr.,Ignalinos r. sav.,Ceikiniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+198,Kauno apskr.,Jonavos r. sav.,Jonavos sen.,Kauno apskr.,Jonavos r. sav.,Jonavos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+199,Kauno apskr.,Jonavos r. sav.,Bukonių sen.,Kauno apskr.,Jonavos r. sav.,Bukoniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+200,Kauno apskr.,Jonavos r. sav.,Šveicarijos sen.,Kauno apskr.,Jonavos r. sav.,Sveicarijos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+201,Kauno apskr.,Jonavos r. sav.,Žeimių sen.,Kauno apskr.,Jonavos r. sav.,Zeimiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+202,Kauno apskr.,Jonavos r. sav.,Kulvos sen.,Kauno apskr.,Jonavos r. sav.,Kulvos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+203,Kauno apskr.,Jonavos r. sav.,Upninkų sen.,Kauno apskr.,Jonavos r. sav.,Upninku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+204,Kauno apskr.,Jonavos r. sav.,Užusalių sen.,Kauno apskr.,Jonavos r. sav.,Uzusaliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+205,Kauno apskr.,Jonavos r. sav.,Šilų sen.,Kauno apskr.,Jonavos r. sav.,Silu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+206,Šiaulių apskr.,Joniškio r. sav.,Gataučių sen.,Siauliu apskr.,Joniskio r. sav.,Gatauciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+207,Šiaulių apskr.,Joniškio r. sav.,Gaižaičių sen.,Siauliu apskr.,Joniskio r. sav.,Gaizaiciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+208,Šiaulių apskr.,Joniškio r. sav.,Žagarės sen.,Siauliu apskr.,Joniskio r. sav.,Zagares sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+209,Šiaulių apskr.,Joniškio r. sav.,Kriukų sen.,Siauliu apskr.,Joniskio r. sav.,Kriuku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+210,Šiaulių apskr.,Joniškio r. sav.,Kepalių sen.,Siauliu apskr.,Joniskio r. sav.,Kepaliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+211,Šiaulių apskr.,Joniškio r. sav.,Rudiškių sen.,Siauliu apskr.,Joniskio r. sav.,Rudiskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+212,Šiaulių apskr.,Joniškio r. sav.,Satkūnų sen.,Siauliu apskr.,Joniskio r. sav.,Satkunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+213,Šiaulių apskr.,Joniškio r. sav.,Saugėlaukio sen.,Siauliu apskr.,Joniskio r. sav.,Saugelaukio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+214,Šiaulių apskr.,Joniškio r. sav.,Skaistgirio sen.,Siauliu apskr.,Joniskio r. sav.,Skaistgirio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+215,Šiaulių apskr.,Joniškio r. sav.,Joniškio sen.,Siauliu apskr.,Joniskio r. sav.,Joniskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+216,Marijampolės apskr.,Kalvarijos sav.,Akmenynų sen.,Marijampoles apskr.,Kalvarijos sav.,Akmenynu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+217,Marijampolės apskr.,Kalvarijos sav.,Kalvarijos sen.,Marijampoles apskr.,Kalvarijos sav.,Kalvarijos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+218,Marijampolės apskr.,Kalvarijos sav.,Liubavo sen.,Marijampoles apskr.,Kalvarijos sav.,Liubavo sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+219,Marijampolės apskr.,Kalvarijos sav.,Sangrūdos sen.,Marijampoles apskr.,Kalvarijos sav.,Sangrudos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+220,Kauno apskr.,Kaišiadorių r. sav.,Žaslių sen.,Kauno apskr.,Kaisiadoriu r. sav.,Zasliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+221,Kauno apskr.,Kaišiadorių r. sav.,Žiežmarių apylinkės sen.,Kauno apskr.,Kaisiadoriu r. sav.,Ziezmariu apylinkes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+222,Kauno apskr.,Kaišiadorių r. sav.,Žiežmarių sen.,Kauno apskr.,Kaisiadoriu r. sav.,Ziezmariu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+223,Kauno apskr.,Kaišiadorių r. sav.,Kaišiadorių miesto sen.,Kauno apskr.,Kaisiadoriu r. sav.,Kaisiadoriu miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+224,Kauno apskr.,Kaišiadorių r. sav.,Kaišiadorių apylinkės sen.,Kauno apskr.,Kaisiadoriu r. sav.,Kaisiadoriu apylinkes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+225,Kauno apskr.,Kaišiadorių r. sav.,Kruonio sen.,Kauno apskr.,Kaisiadoriu r. sav.,Kruonio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+226,Kauno apskr.,Kaišiadorių r. sav.,Nemaitonių sen.,Kauno apskr.,Kaisiadoriu r. sav.,Nemaitoniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+227,Kauno apskr.,Kaišiadorių r. sav.,Palomenės sen.,Kauno apskr.,Kaisiadoriu r. sav.,Palomenes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+228,Kauno apskr.,Kaišiadorių r. sav.,Paparčių sen.,Kauno apskr.,Kaisiadoriu r. sav.,Paparciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+229,Kauno apskr.,Kaišiadorių r. sav.,Rumšiškių sen.,Kauno apskr.,Kaisiadoriu r. sav.,Rumsiskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+230,Kauno apskr.,Kaišiadorių r. sav.,Pravieniškių sen.,Kauno apskr.,Kaisiadoriu r. sav.,Pravieniskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+231,Kauno apskr.,Kauno r. sav.,Alšėnų sen.,Kauno apskr.,Kauno r. sav.,Alsenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+232,Kauno apskr.,Kauno r. sav.,Babtų sen.,Kauno apskr.,Kauno r. sav.,Babtu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+233,Kauno apskr.,Kauno r. sav.,Ežerėlio sen.,Kauno apskr.,Kauno r. sav.,Ezerelio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+234,Kauno apskr.,Kauno r. sav.,Batniavos sen.,Kauno apskr.,Kauno r. sav.,Batniavos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+235,Kauno apskr.,Kauno r. sav.,Vandžiogalos sen.,Kauno apskr.,Kauno r. sav.,Vandziogalos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+236,Kauno apskr.,Kauno r. sav.,Vilkijos apylinkių sen.,Kauno apskr.,Kauno r. sav.,Vilkijos apylinkiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+237,Kauno apskr.,Kauno r. sav.,Vilkijos sen.,Kauno apskr.,Kauno r. sav.,Vilkijos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+238,Kauno apskr.,Kauno r. sav.,Garliavos apylinkių sen.,Kauno apskr.,Kauno r. sav.,Garliavos apylinkiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+239,Kauno apskr.,Kauno r. sav.,Garliavos sen.,Kauno apskr.,Kauno r. sav.,Garliavos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+240,Kauno apskr.,Kauno r. sav.,Domeikavos sen.,Kauno apskr.,Kauno r. sav.,Domeikavos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+241,Kauno apskr.,Kauno r. sav.,Zapyškio sen.,Kauno apskr.,Kauno r. sav.,Zapyskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+242,Kauno apskr.,Kauno r. sav.,Karmėlavos sen.,Kauno apskr.,Kauno r. sav.,Karmelavos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+243,Kauno apskr.,Kauno r. sav.,Kačerginės sen.,Kauno apskr.,Kauno r. sav.,Kacergines sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+244,Kauno apskr.,Kauno r. sav.,Kulautuvos sen.,Kauno apskr.,Kauno r. sav.,Kulautuvos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+245,Kauno apskr.,Kauno r. sav.,Linksmakalnio sen.,Kauno apskr.,Kauno r. sav.,Linksmakalnio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+246,Kauno apskr.,Kauno r. sav.,Ringaudų sen.,Kauno apskr.,Kauno r. sav.,Ringaudu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+247,Kauno apskr.,Kauno r. sav.,Neveronių sen.,Kauno apskr.,Kauno r. sav.,Neveroniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+248,Kauno apskr.,Kauno r. sav.,Lapių sen.,Kauno apskr.,Kauno r. sav.,Lapiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+249,Kauno apskr.,Kauno r. sav.,Raudondvario sen.,Kauno apskr.,Kauno r. sav.,Raudondvario sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+250,Kauno apskr.,Kauno r. sav.,Rokų sen.,Kauno apskr.,Kauno r. sav.,Roku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+251,Kauno apskr.,Kauno r. sav.,Samylų sen.,Kauno apskr.,Kauno r. sav.,Samylu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+252,Kauno apskr.,Kauno r. sav.,Taurakiemio sen.,Kauno apskr.,Kauno r. sav.,Taurakiemio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+253,Kauno apskr.,Kauno r. sav.,Užliedžių sen.,Kauno apskr.,Kauno r. sav.,Uzliedziu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+254,Kauno apskr.,Kauno r. sav.,Čekiškės sen.,Kauno apskr.,Kauno r. sav.,Cekiskes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+255,Kauno apskr.,Kauno r. sav.,Akademijos sen.,Kauno apskr.,Kauno r. sav.,Akademijos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+256,Kauno apskr.,Kėdainių r. sav.,Kėdainių miesto sen.,Kauno apskr.,Kedainiu r. sav.,Kedainiu miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+257,Kauno apskr.,Kėdainių r. sav.,Vilainių sen.,Kauno apskr.,Kedainiu r. sav.,Vilainiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+258,Kauno apskr.,Kėdainių r. sav.,Gudžiūnų sen.,Kauno apskr.,Kedainiu r. sav.,Gudziunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+259,Kauno apskr.,Kėdainių r. sav.,Dotnuvos sen.,Kauno apskr.,Kedainiu r. sav.,Dotnuvos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+260,Kauno apskr.,Kėdainių r. sav.,Josvainių sen.,Kauno apskr.,Kedainiu r. sav.,Josvainiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+261,Kauno apskr.,Kėdainių r. sav.,Krakių sen.,Kauno apskr.,Kedainiu r. sav.,Krakiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+262,Kauno apskr.,Kėdainių r. sav.,Pelėdnagių sen.,Kauno apskr.,Kedainiu r. sav.,Pelednagiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+263,Kauno apskr.,Kėdainių r. sav.,Pernaravos sen.,Kauno apskr.,Kedainiu r. sav.,Pernaravos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+264,Kauno apskr.,Kėdainių r. sav.,Surviliškio sen.,Kauno apskr.,Kedainiu r. sav.,Surviliskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+265,Kauno apskr.,Kėdainių r. sav.,Truskavos sen.,Kauno apskr.,Kedainiu r. sav.,Truskavos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+266,Kauno apskr.,Kėdainių r. sav.,Šėtos sen.,Kauno apskr.,Kedainiu r. sav.,Setos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+267,Šiaulių apskr.,Kelmės r. sav.,Kelmės sen.,Siauliu apskr.,Kelmes r. sav.,Kelmes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+268,Šiaulių apskr.,Kelmės r. sav.,Vaiguvos sen.,Siauliu apskr.,Kelmes r. sav.,Vaiguvos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+269,Šiaulių apskr.,Kelmės r. sav.,Kukečių sen.,Siauliu apskr.,Kelmes r. sav.,Kukeciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+270,Šiaulių apskr.,Kelmės r. sav.,Kelmės apylinkių sen.,Siauliu apskr.,Kelmes r. sav.,Kelmes apylinkiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+271,Šiaulių apskr.,Kelmės r. sav.,Kražių sen.,Siauliu apskr.,Kelmes r. sav.,Kraziu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+272,Šiaulių apskr.,Kelmės r. sav.,Liolių sen.,Siauliu apskr.,Kelmes r. sav.,Lioliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+273,Šiaulių apskr.,Kelmės r. sav.,Pakražančio sen.,Siauliu apskr.,Kelmes r. sav.,Pakrazancio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+274,Šiaulių apskr.,Kelmės r. sav.,Tytuvėnų sen.,Siauliu apskr.,Kelmes r. sav.,Tytuvenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+275,Šiaulių apskr.,Kelmės r. sav.,Tytuvėnų apylinkių sen.,Siauliu apskr.,Kelmes r. sav.,Tytuvenu apylinkiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+276,Šiaulių apskr.,Kelmės r. sav.,Užvenčio sen.,Siauliu apskr.,Kelmes r. sav.,Uzvencio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+277,Šiaulių apskr.,Kelmės r. sav.,Šaukėnų sen.,Siauliu apskr.,Kelmes r. sav.,Saukenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+278,Klaipėdos apskr.,Klaipėdos r. sav.,Gargždų sen.,Klaipedos apskr.,Klaipedos r. sav.,Gargzdu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+279,Klaipėdos apskr.,Klaipėdos r. sav.,Agluonėnų sen.,Klaipedos apskr.,Klaipedos r. sav.,Agluonenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+280,Klaipėdos apskr.,Klaipėdos r. sav.,Judrėnų sen.,Klaipedos apskr.,Klaipedos r. sav.,Judrenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+281,Klaipėdos apskr.,Klaipėdos r. sav.,Vėžaičių sen.,Klaipedos apskr.,Klaipedos r. sav.,Vezaiciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+282,Klaipėdos apskr.,Klaipėdos r. sav.,Veiviržėnų sen.,Klaipedos apskr.,Klaipedos r. sav.,Veivirzenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+283,Klaipėdos apskr.,Klaipėdos r. sav.,Dauparų-Kvietinių sen.,Klaipedos apskr.,Klaipedos r. sav.,Dauparu-Kvietiniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+284,Klaipėdos apskr.,Klaipėdos r. sav.,Dovilų sen.,Klaipedos apskr.,Klaipedos r. sav.,Dovilu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+285,Klaipėdos apskr.,Klaipėdos r. sav.,Kretingalės sen.,Klaipedos apskr.,Klaipedos r. sav.,Kretingales sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+286,Klaipėdos apskr.,Klaipėdos r. sav.,Priekulės sen.,Klaipedos apskr.,Klaipedos r. sav.,Priekules sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+287,Klaipėdos apskr.,Klaipėdos r. sav.,Sendvario sen.,Klaipedos apskr.,Klaipedos r. sav.,Sendvario sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+288,Klaipėdos apskr.,Klaipėdos r. sav.,Endriejavo sen.,Klaipedos apskr.,Klaipedos r. sav.,Endriejavo sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+289,Klaipėdos apskr.,Kretingos r. sav.,Kretingos miesto sen.,Klaipedos apskr.,Kretingos r. sav.,Kretingos miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+290,Klaipėdos apskr.,Kretingos r. sav.,Salantų miesto sen.,Klaipedos apskr.,Kretingos r. sav.,Salantu miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+291,Klaipėdos apskr.,Kretingos r. sav.,Darbėnų sen.,Klaipedos apskr.,Kretingos r. sav.,Darbenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+292,Klaipėdos apskr.,Kretingos r. sav.,Žalgirio sen.,Klaipedos apskr.,Kretingos r. sav.,Zalgirio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+293,Klaipėdos apskr.,Kretingos r. sav.,Imbarės sen.,Klaipedos apskr.,Kretingos r. sav.,Imbares sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+294,Klaipėdos apskr.,Kretingos r. sav.,Kartenos sen.,Klaipedos apskr.,Kretingos r. sav.,Kartenos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+295,Klaipėdos apskr.,Kretingos r. sav.,Kretingos sen.,Klaipedos apskr.,Kretingos r. sav.,Kretingos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+296,Klaipėdos apskr.,Kretingos r. sav.,Kūlupėnų sen.,Klaipedos apskr.,Kretingos r. sav.,Kulupenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+297,Panevėžio apskr.,Kupiškio r. sav.,Alizavos sen.,Panevezio apskr.,Kupiskio r. sav.,Alizavos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+298,Panevėžio apskr.,Kupiškio r. sav.,Kupiškio sen.,Panevezio apskr.,Kupiskio r. sav.,Kupiskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+299,Panevėžio apskr.,Kupiškio r. sav.,Noriūnų sen.,Panevezio apskr.,Kupiskio r. sav.,Noriunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+300,Panevėžio apskr.,Kupiškio r. sav.,Skapiškio sen.,Panevezio apskr.,Kupiskio r. sav.,Skapiskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+301,Panevėžio apskr.,Kupiškio r. sav.,Subačiaus sen.,Panevezio apskr.,Kupiskio r. sav.,Subaciaus sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+302,Panevėžio apskr.,Kupiškio r. sav.,Šimonių sen.,Panevezio apskr.,Kupiskio r. sav.,Simoniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+303,Marijampolės apskr.,Kazlų Rūdos sav.,Kazlų Rūdos sen.,Marijampoles apskr.,Kazlu Rudos sav.,Kazlu Rudos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+304,Marijampolės apskr.,Kazlų Rūdos sav.,Plutiškių sen.,Marijampoles apskr.,Kazlu Rudos sav.,Plutiskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+305,Marijampolės apskr.,Kazlų Rūdos sav.,Antanavo sen.,Marijampoles apskr.,Kazlu Rudos sav.,Antanavo sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+306,Marijampolės apskr.,Kazlų Rūdos sav.,Jankų sen.,Marijampoles apskr.,Kazlu Rudos sav.,Janku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+307,Alytaus apskr.,Lazdijų r. sav.,Lazdijų miesto sen.,Alytaus apskr.,Lazdiju r. sav.,Lazdiju miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+308,Alytaus apskr.,Lazdijų r. sav.,Būdviečio sen.,Alytaus apskr.,Lazdiju r. sav.,Budviecio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+309,Alytaus apskr.,Lazdijų r. sav.,Kapčiamiesčio sen.,Alytaus apskr.,Lazdiju r. sav.,Kapciamiescio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+310,Alytaus apskr.,Lazdijų r. sav.,Krosnos sen.,Alytaus apskr.,Lazdiju r. sav.,Krosnos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+311,Alytaus apskr.,Lazdijų r. sav.,Kučiūnų sen.,Alytaus apskr.,Lazdiju r. sav.,Kuciunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+312,Alytaus apskr.,Lazdijų r. sav.,Lazdijų sen.,Alytaus apskr.,Lazdiju r. sav.,Lazdiju sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+313,Alytaus apskr.,Lazdijų r. sav.,Noragėlių sen.,Alytaus apskr.,Lazdiju r. sav.,Norageliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+314,Alytaus apskr.,Lazdijų r. sav.,Seirijų sen.,Alytaus apskr.,Lazdiju r. sav.,Seiriju sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+315,Alytaus apskr.,Lazdijų r. sav.,Šventežerio sen.,Alytaus apskr.,Lazdiju r. sav.,Sventezerio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+316,Alytaus apskr.,Lazdijų r. sav.,Šeštokų sen.,Alytaus apskr.,Lazdiju r. sav.,Sestoku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+317,Telšių apskr.,Mažeikių r. sav.,Židikų sen.,Telsiu apskr.,Mazeikiu r. sav.,Zidiku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+318,Telšių apskr.,Mažeikių r. sav.,Mažeikių sen.,Telsiu apskr.,Mazeikiu r. sav.,Mazeikiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+319,Telšių apskr.,Mažeikių r. sav.,Laižuvos sen.,Telsiu apskr.,Mazeikiu r. sav.,Laizuvos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+320,Telšių apskr.,Mažeikių r. sav.,Mažeikių apylinkės sen.,Telsiu apskr.,Mazeikiu r. sav.,Mazeikiu apylinkes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+321,Telšių apskr.,Mažeikių r. sav.,Viekšnių sen.,Telsiu apskr.,Mazeikiu r. sav.,Vieksniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+322,Telšių apskr.,Mažeikių r. sav.,Reivyčių sen.,Telsiu apskr.,Mazeikiu r. sav.,Reivyciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+323,Telšių apskr.,Mažeikių r. sav.,Sedos sen.,Telsiu apskr.,Mazeikiu r. sav.,Sedos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+324,Telšių apskr.,Mažeikių r. sav.,Tirkšlių sen.,Telsiu apskr.,Mazeikiu r. sav.,Tirksliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+325,Telšių apskr.,Mažeikių r. sav.,Šerkšnėnų sen.,Telsiu apskr.,Mazeikiu r. sav.,Serksnenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+326,Utenos apskr.,Molėtų r. sav.,Alantos sen.,Utenos apskr.,Moletu r. sav.,Alantos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+327,Utenos apskr.,Molėtų r. sav.,Balninkų sen.,Utenos apskr.,Moletu r. sav.,Balninku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+328,Utenos apskr.,Molėtų r. sav.,Videniškių sen.,Utenos apskr.,Moletu r. sav.,Videniskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+329,Utenos apskr.,Molėtų r. sav.,Giedraičių sen.,Utenos apskr.,Moletu r. sav.,Giedraiciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+330,Utenos apskr.,Molėtų r. sav.,Dubingių sen.,Utenos apskr.,Moletu r. sav.,Dubingiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+331,Utenos apskr.,Molėtų r. sav.,Inturkės sen.,Utenos apskr.,Moletu r. sav.,Inturkes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+332,Utenos apskr.,Molėtų r. sav.,Joniškio sen.,Utenos apskr.,Moletu r. sav.,Joniskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+333,Utenos apskr.,Molėtų r. sav.,Luokesos sen.,Utenos apskr.,Moletu r. sav.,Luokesos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+334,Utenos apskr.,Molėtų r. sav.,Mindūnų sen.,Utenos apskr.,Moletu r. sav.,Mindunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+335,Utenos apskr.,Molėtų r. sav.,Suginčių sen.,Utenos apskr.,Moletu r. sav.,Suginciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+336,Utenos apskr.,Molėtų r. sav.,Čiulėnų sen.,Utenos apskr.,Moletu r. sav.,Ciulenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+337,Tauragės apskr.,Pagėgių sav.,Lumpėnų sen.,Taurages apskr.,Pagegiu sav.,Lumpenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+338,Tauragės apskr.,Pagėgių sav.,Vilkyškių sen.,Taurages apskr.,Pagegiu sav.,Vilkyskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+339,Tauragės apskr.,Pagėgių sav.,Pagėgių sen.,Taurages apskr.,Pagegiu sav.,Pagegiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+340,Tauragės apskr.,Pagėgių sav.,Natkiškių sen.,Taurages apskr.,Pagegiu sav.,Natkiskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+341,Tauragės apskr.,Pagėgių sav.,Stoniškių sen.,Taurages apskr.,Pagegiu sav.,Stoniskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+342,Šiaulių apskr.,Pakruojo r. sav.,Guostagalio sen.,Siauliu apskr.,Pakruojo r. sav.,Guostagalio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+343,Šiaulių apskr.,Pakruojo r. sav.,Žeimelio sen.,Siauliu apskr.,Pakruojo r. sav.,Zeimelio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+344,Šiaulių apskr.,Pakruojo r. sav.,Klovainių sen.,Siauliu apskr.,Pakruojo r. sav.,Klovainiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+345,Šiaulių apskr.,Pakruojo r. sav.,Lygumų sen.,Siauliu apskr.,Pakruojo r. sav.,Lygumu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+346,Šiaulių apskr.,Pakruojo r. sav.,Linkuvos sen.,Siauliu apskr.,Pakruojo r. sav.,Linkuvos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+347,Šiaulių apskr.,Pakruojo r. sav.,Pakruojo sen.,Siauliu apskr.,Pakruojo r. sav.,Pakruojo sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+348,Šiaulių apskr.,Pakruojo r. sav.,Pašvitinio sen.,Siauliu apskr.,Pakruojo r. sav.,Pasvitinio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+349,Šiaulių apskr.,Pakruojo r. sav.,Rozalimo sen.,Siauliu apskr.,Pakruojo r. sav.,Rozalimo sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+350,Panevėžio apskr.,Panevėžio r. sav.,Vadoklių sen.,Panevezio apskr.,Panevezio r. sav.,Vadokliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+351,Panevėžio apskr.,Panevėžio r. sav.,Velžio sen.,Panevezio apskr.,Panevezio r. sav.,Velzio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+352,Panevėžio apskr.,Panevėžio r. sav.,Karsakiškio sen.,Panevezio apskr.,Panevezio r. sav.,Karsakiskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+353,Panevėžio apskr.,Panevėžio r. sav.,Krekenavos sen.,Panevezio apskr.,Panevezio r. sav.,Krekenavos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+354,Panevėžio apskr.,Panevėžio r. sav.,Miežiškių sen.,Panevezio apskr.,Panevezio r. sav.,Mieziskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+355,Panevėžio apskr.,Panevėžio r. sav.,Naujamiesčio sen.,Panevezio apskr.,Panevezio r. sav.,Naujamiescio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+356,Panevėžio apskr.,Panevėžio r. sav.,Panevėžio sen.,Panevezio apskr.,Panevezio r. sav.,Panevezio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+357,Panevėžio apskr.,Panevėžio r. sav.,Raguvos sen.,Panevezio apskr.,Panevezio r. sav.,Raguvos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+358,Panevėžio apskr.,Panevėžio r. sav.,Ramygalos sen.,Panevezio apskr.,Panevezio r. sav.,Ramygalos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+359,Panevėžio apskr.,Panevėžio r. sav.,Smilgių sen.,Panevezio apskr.,Panevezio r. sav.,Smilgiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+360,Panevėžio apskr.,Panevėžio r. sav.,Upytės sen.,Panevezio apskr.,Panevezio r. sav.,Upytes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+361,Panevėžio apskr.,Panevėžio r. sav.,Paįstrio sen.,Panevezio apskr.,Panevezio r. sav.,Paistrio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+362,Panevėžio apskr.,Pasvalio r. sav.,Pasvalio miesto sen.,Panevezio apskr.,Pasvalio r. sav.,Pasvalio miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+363,Panevėžio apskr.,Pasvalio r. sav.,Joniškėlio miesto sen.,Panevezio apskr.,Pasvalio r. sav.,Joniskelio miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+364,Panevėžio apskr.,Pasvalio r. sav.,Vaškų sen.,Panevezio apskr.,Pasvalio r. sav.,Vasku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+365,Panevėžio apskr.,Pasvalio r. sav.,Daujėnų sen.,Panevezio apskr.,Pasvalio r. sav.,Daujenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+366,Panevėžio apskr.,Pasvalio r. sav.,Joniškėlio apylinkių sen.,Panevezio apskr.,Pasvalio r. sav.,Joniskelio apylinkiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+367,Panevėžio apskr.,Pasvalio r. sav.,Krinčino sen.,Panevezio apskr.,Pasvalio r. sav.,Krincino sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+368,Panevėžio apskr.,Pasvalio r. sav.,Pasvalio apylinkių sen.,Panevezio apskr.,Pasvalio r. sav.,Pasvalio apylinkiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+369,Panevėžio apskr.,Pasvalio r. sav.,Pumpėnų sen.,Panevezio apskr.,Pasvalio r. sav.,Pumpenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+370,Panevėžio apskr.,Pasvalio r. sav.,Pušaloto sen.,Panevezio apskr.,Pasvalio r. sav.,Pusaloto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+371,Panevėžio apskr.,Pasvalio r. sav.,Saločių sen.,Panevezio apskr.,Pasvalio r. sav.,Salociu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+372,Panevėžio apskr.,Pasvalio r. sav.,Namišių sen.,Panevezio apskr.,Pasvalio r. sav.,Namisiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+373,Telšių apskr.,Plungės r. sav.,Plungės miesto sen.,Telsiu apskr.,Plunges r. sav.,Plunges miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+374,Telšių apskr.,Plungės r. sav.,Alsėdžių sen.,Telsiu apskr.,Plunges r. sav.,Alsedziu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+375,Telšių apskr.,Plungės r. sav.,Babrungo sen.,Telsiu apskr.,Plunges r. sav.,Babrungo sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+376,Telšių apskr.,Plungės r. sav.,Žemaičių Kalvarijos sen.,Telsiu apskr.,Plunges r. sav.,Zemaiciu Kalvarijos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+377,Telšių apskr.,Plungės r. sav.,Žlibinų sen.,Telsiu apskr.,Plunges r. sav.,Zlibinu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+378,Telšių apskr.,Plungės r. sav.,Kulių sen.,Telsiu apskr.,Plunges r. sav.,Kuliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+379,Telšių apskr.,Plungės r. sav.,Nausodžio sen.,Telsiu apskr.,Plunges r. sav.,Nausodzio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+380,Telšių apskr.,Plungės r. sav.,Paukštakių sen.,Telsiu apskr.,Plunges r. sav.,Paukstakiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+381,Telšių apskr.,Plungės r. sav.,Platelių sen.,Telsiu apskr.,Plunges r. sav.,Plateliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+382,Telšių apskr.,Plungės r. sav.,Stalgėnų sen.,Telsiu apskr.,Plunges r. sav.,Stalgenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+383,Telšių apskr.,Plungės r. sav.,Šateikių sen.,Telsiu apskr.,Plunges r. sav.,Sateikiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+384,Kauno apskr.,Prienų r. sav.,Prienų sen.,Kauno apskr.,Prienu r. sav.,Prienu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+385,Kauno apskr.,Prienų r. sav.,Balbieriškio sen.,Kauno apskr.,Prienu r. sav.,Balbieriskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+386,Kauno apskr.,Prienų r. sav.,Veiverių sen.,Kauno apskr.,Prienu r. sav.,Veiveriu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+387,Kauno apskr.,Prienų r. sav.,Jiezno sen.,Kauno apskr.,Prienu r. sav.,Jiezno sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+388,Kauno apskr.,Prienų r. sav.,Išlaužo sen.,Kauno apskr.,Prienu r. sav.,Islauzo sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+389,Kauno apskr.,Prienų r. sav.,Naujosios Ūtos sen.,Kauno apskr.,Prienu r. sav.,Naujosios Utos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+390,Kauno apskr.,Prienų r. sav.,Pakuonio sen.,Kauno apskr.,Prienu r. sav.,Pakuonio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+391,Kauno apskr.,Prienų r. sav.,Stakliškių sen.,Kauno apskr.,Prienu r. sav.,Stakliskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+392,Kauno apskr.,Prienų r. sav.,Šilavoto sen.,Kauno apskr.,Prienu r. sav.,Silavoto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+393,Šiaulių apskr.,Radviliškio r. sav.,Aukštelkų sen.,Siauliu apskr.,Radviliskio r. sav.,Aukstelku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+394,Šiaulių apskr.,Radviliškio r. sav.,Baisogalos sen.,Siauliu apskr.,Radviliskio r. sav.,Baisogalos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+395,Šiaulių apskr.,Radviliškio r. sav.,Grinkiškio sen.,Siauliu apskr.,Radviliskio r. sav.,Grinkiskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+396,Šiaulių apskr.,Radviliškio r. sav.,Pakalniškių sen.,Siauliu apskr.,Radviliskio r. sav.,Pakalniskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+397,Šiaulių apskr.,Radviliškio r. sav.,Radviliškio sen.,Siauliu apskr.,Radviliskio r. sav.,Radviliskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+398,Šiaulių apskr.,Radviliškio r. sav.,Sidabravo sen.,Siauliu apskr.,Radviliskio r. sav.,Sidabravo sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+399,Šiaulių apskr.,Radviliškio r. sav.,Skėmių sen.,Siauliu apskr.,Radviliskio r. sav.,Skemiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+400,Šiaulių apskr.,Radviliškio r. sav.,Radviliškio miesto sen.,Siauliu apskr.,Radviliskio r. sav.,Radviliskio miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+401,Šiaulių apskr.,Radviliškio r. sav.,Šeduvos miesto sen.,Siauliu apskr.,Radviliskio r. sav.,Seduvos miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+402,Šiaulių apskr.,Radviliškio r. sav.,Šaukoto sen.,Siauliu apskr.,Radviliskio r. sav.,Saukoto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+403,Šiaulių apskr.,Radviliškio r. sav.,Šiaulėnų sen.,Siauliu apskr.,Radviliskio r. sav.,Siaulenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+404,Šiaulių apskr.,Radviliškio r. sav.,Tyrulių sen.,Siauliu apskr.,Radviliskio r. sav.,Tyruliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+405,Kauno apskr.,Raseinių r. sav.,Raseinių miesto sen.,Kauno apskr.,Raseiniu r. sav.,Raseiniu miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+406,Kauno apskr.,Raseinių r. sav.,Ariogalos miesto sen.,Kauno apskr.,Raseiniu r. sav.,Ariogalos miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+407,Kauno apskr.,Raseinių r. sav.,Ariogalos sen.,Kauno apskr.,Raseiniu r. sav.,Ariogalos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+408,Kauno apskr.,Raseinių r. sav.,Betygalos sen.,Kauno apskr.,Raseiniu r. sav.,Betygalos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+409,Kauno apskr.,Raseinių r. sav.,Viduklės sen.,Kauno apskr.,Raseiniu r. sav.,Vidukles sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+410,Kauno apskr.,Raseinių r. sav.,Girkalnio sen.,Kauno apskr.,Raseiniu r. sav.,Girkalnio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+411,Kauno apskr.,Raseinių r. sav.,Kalnujų sen.,Kauno apskr.,Raseiniu r. sav.,Kalnuju sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+412,Kauno apskr.,Raseinių r. sav.,Nemakščių sen.,Kauno apskr.,Raseiniu r. sav.,Nemaksciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+413,Kauno apskr.,Raseinių r. sav.,Pagojukų sen.,Kauno apskr.,Raseiniu r. sav.,Pagojuku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+414,Kauno apskr.,Raseinių r. sav.,Paliepių sen.,Kauno apskr.,Raseiniu r. sav.,Paliepiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+415,Kauno apskr.,Raseinių r. sav.,Raseinių sen.,Kauno apskr.,Raseiniu r. sav.,Raseiniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+416,Kauno apskr.,Raseinių r. sav.,Šiluvos sen.,Kauno apskr.,Raseiniu r. sav.,Siluvos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+417,Panevėžio apskr.,Rokiškio r. sav.,Rokiškio miesto sen.,Panevezio apskr.,Rokiskio r. sav.,Rokiskio miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+418,Panevėžio apskr.,Rokiškio r. sav.,Kazliškio sen.,Panevezio apskr.,Rokiskio r. sav.,Kazliskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+419,Panevėžio apskr.,Rokiškio r. sav.,Kamajų sen.,Panevezio apskr.,Rokiskio r. sav.,Kamaju sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+420,Panevėžio apskr.,Rokiškio r. sav.,Kriaunų sen.,Panevezio apskr.,Rokiskio r. sav.,Kriaunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+421,Panevėžio apskr.,Rokiškio r. sav.,Obelių sen.,Panevezio apskr.,Rokiskio r. sav.,Obeliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+422,Panevėžio apskr.,Rokiškio r. sav.,Pandėlio sen.,Panevezio apskr.,Rokiskio r. sav.,Pandelio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+423,Panevėžio apskr.,Rokiškio r. sav.,Panemunėlio sen.,Panevezio apskr.,Rokiskio r. sav.,Panemunelio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+424,Panevėžio apskr.,Rokiškio r. sav.,Rokiškio kaimiškoji sen.,Panevezio apskr.,Rokiskio r. sav.,Rokiskio kaimiskoji sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+425,Panevėžio apskr.,Rokiškio r. sav.,Jūžintų sen.,Panevezio apskr.,Rokiskio r. sav.,Juzintu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+426,Panevėžio apskr.,Rokiškio r. sav.,Juodupės sen.,Panevezio apskr.,Rokiskio r. sav.,Juodupes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+427,Telšių apskr.,Rietavo sav.,Rietavo miesto sen.,Telsiu apskr.,Rietavo sav.,Rietavo miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+428,Telšių apskr.,Rietavo sav.,Medingėnų sen.,Telsiu apskr.,Rietavo sav.,Medingenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+429,Telšių apskr.,Rietavo sav.,Rietavo sen.,Telsiu apskr.,Rietavo sav.,Rietavo sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+430,Telšių apskr.,Rietavo sav.,Daugėdų sen.,Telsiu apskr.,Rietavo sav.,Daugedu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+431,Telšių apskr.,Rietavo sav.,Tverų sen.,Telsiu apskr.,Rietavo sav.,Tveru sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+432,Klaipėdos apskr.,Skuodo r. sav.,Skuodo miesto sen.,Klaipedos apskr.,Skuodo r. sav.,Skuodo miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+433,Klaipėdos apskr.,Skuodo r. sav.,Aleksandrijos sen.,Klaipedos apskr.,Skuodo r. sav.,Aleksandrijos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+434,Klaipėdos apskr.,Skuodo r. sav.,Barstyčių sen.,Klaipedos apskr.,Skuodo r. sav.,Barstyciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+435,Klaipėdos apskr.,Skuodo r. sav.,Ylakių sen.,Klaipedos apskr.,Skuodo r. sav.,Ylakiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+436,Klaipėdos apskr.,Skuodo r. sav.,Lenkimų sen.,Klaipedos apskr.,Skuodo r. sav.,Lenkimu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+437,Klaipėdos apskr.,Skuodo r. sav.,Mosėdžio sen.,Klaipedos apskr.,Skuodo r. sav.,Mosedzio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+438,Klaipėdos apskr.,Skuodo r. sav.,Notėnų sen.,Klaipedos apskr.,Skuodo r. sav.,Notenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+439,Klaipėdos apskr.,Skuodo r. sav.,Skuodo sen.,Klaipedos apskr.,Skuodo r. sav.,Skuodo sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+440,Klaipėdos apskr.,Skuodo r. sav.,Šačių sen.,Klaipedos apskr.,Skuodo r. sav.,Saciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+441,Tauragės apskr.,Tauragės r. sav.,Tauragės miesto sen.,Taurages apskr.,Taurages r. sav.,Taurages miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+442,Tauragės apskr.,Tauragės r. sav.,Batakių sen.,Taurages apskr.,Taurages r. sav.,Batakiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+443,Tauragės apskr.,Tauragės r. sav.,Gaurės sen.,Taurages apskr.,Taurages r. sav.,Gaures sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+444,Tauragės apskr.,Tauragės r. sav.,Žygaičių sen.,Taurages apskr.,Taurages r. sav.,Zygaiciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+445,Tauragės apskr.,Tauragės r. sav.,Lauksargių sen.,Taurages apskr.,Taurages r. sav.,Lauksargiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+446,Tauragės apskr.,Tauragės r. sav.,Mažonų sen.,Taurages apskr.,Taurages r. sav.,Mazonu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+447,Tauragės apskr.,Tauragės r. sav.,Skaudvilės sen.,Taurages apskr.,Taurages r. sav.,Skaudviles sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+448,Tauragės apskr.,Tauragės r. sav.,Tauragės sen.,Taurages apskr.,Taurages r. sav.,Taurages sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+449,Telšių apskr.,Telšių r. sav.,Telšių miesto sen.,Telsiu apskr.,Telsiu r. sav.,Telsiu miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+450,Telšių apskr.,Telšių r. sav.,Varnių sen.,Telsiu apskr.,Telsiu r. sav.,Varniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+451,Telšių apskr.,Telšių r. sav.,Viešvėnų sen.,Telsiu apskr.,Telsiu r. sav.,Viesvenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+452,Telšių apskr.,Telšių r. sav.,Gadūnavo sen.,Telsiu apskr.,Telsiu r. sav.,Gadunavo sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+453,Telšių apskr.,Telšių r. sav.,Degaičių sen.,Telsiu apskr.,Telsiu r. sav.,Degaiciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+454,Telšių apskr.,Telšių r. sav.,Žarėnų sen.,Telsiu apskr.,Telsiu r. sav.,Zarenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+455,Telšių apskr.,Telšių r. sav.,Luokės sen.,Telsiu apskr.,Telsiu r. sav.,Luokes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+456,Telšių apskr.,Telšių r. sav.,Nevarėnų sen.,Telsiu apskr.,Telsiu r. sav.,Nevarenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+457,Telšių apskr.,Telšių r. sav.,Ryškėnų sen.,Telsiu apskr.,Telsiu r. sav.,Ryskenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+458,Telšių apskr.,Telšių r. sav.,Tryškių sen.,Telsiu apskr.,Telsiu r. sav.,Tryskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+459,Telšių apskr.,Telšių r. sav.,Upynos sen.,Telsiu apskr.,Telsiu r. sav.,Upynos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+460,Vilniaus apskr.,Trakų r. sav.,Aukštadvario sen.,Vilniaus apskr.,Traku r. sav.,Aukstadvario sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+461,Vilniaus apskr.,Trakų r. sav.,Lentvario sen.,Vilniaus apskr.,Traku r. sav.,Lentvario sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+462,Vilniaus apskr.,Trakų r. sav.,Grendavės sen.,Vilniaus apskr.,Traku r. sav.,Grendaves sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+463,Vilniaus apskr.,Trakų r. sav.,Onuškio sen.,Vilniaus apskr.,Traku r. sav.,Onuskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+464,Vilniaus apskr.,Trakų r. sav.,Paluknio sen.,Vilniaus apskr.,Traku r. sav.,Paluknio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+465,Vilniaus apskr.,Trakų r. sav.,Rūdiškių sen.,Vilniaus apskr.,Traku r. sav.,Rudiskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+466,Vilniaus apskr.,Trakų r. sav.,Senųjų Trakų sen.,Vilniaus apskr.,Traku r. sav.,Senuju Traku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+467,Vilniaus apskr.,Trakų r. sav.,Trakų sen.,Vilniaus apskr.,Traku r. sav.,Traku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+468,Vilniaus apskr.,Ukmergės r. sav.,Ukmergės miesto sen.,Vilniaus apskr.,Ukmerges r. sav.,Ukmerges miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+469,Vilniaus apskr.,Ukmergės r. sav.,Vidiškių sen.,Vilniaus apskr.,Ukmerges r. sav.,Vidiskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+470,Vilniaus apskr.,Ukmergės r. sav.,Veprių sen.,Vilniaus apskr.,Ukmerges r. sav.,Vepriu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+471,Vilniaus apskr.,Ukmergės r. sav.,Deltuvos sen.,Vilniaus apskr.,Ukmerges r. sav.,Deltuvos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+472,Vilniaus apskr.,Ukmergės r. sav.,Želvos sen.,Vilniaus apskr.,Ukmerges r. sav.,Zelvos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+473,Vilniaus apskr.,Ukmergės r. sav.,Žemaitkiemio sen.,Vilniaus apskr.,Ukmerges r. sav.,Zemaitkiemio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+474,Vilniaus apskr.,Ukmergės r. sav.,Lyduokių sen.,Vilniaus apskr.,Ukmerges r. sav.,Lyduokiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+475,Vilniaus apskr.,Ukmergės r. sav.,Pabaisko sen.,Vilniaus apskr.,Ukmerges r. sav.,Pabaisko sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+476,Vilniaus apskr.,Ukmergės r. sav.,Siesikų sen.,Vilniaus apskr.,Ukmerges r. sav.,Siesiku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+477,Vilniaus apskr.,Ukmergės r. sav.,Taujėnų sen.,Vilniaus apskr.,Ukmerges r. sav.,Taujenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+478,Vilniaus apskr.,Ukmergės r. sav.,Pivonijos sen.,Vilniaus apskr.,Ukmerges r. sav.,Pivonijos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+479,Vilniaus apskr.,Ukmergės r. sav.,Šešuolių sen.,Vilniaus apskr.,Ukmerges r. sav.,Sesuoliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+480,Utenos apskr.,Utenos r. sav.,Utenos miesto sen.,Utenos apskr.,Utenos r. sav.,Utenos miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+481,Utenos apskr.,Utenos r. sav.,Vyžuonų sen.,Utenos apskr.,Utenos r. sav.,Vyzuonu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+482,Utenos apskr.,Utenos r. sav.,Daugailių sen.,Utenos apskr.,Utenos r. sav.,Daugailiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+483,Utenos apskr.,Utenos r. sav.,Kuktiškių sen.,Utenos apskr.,Utenos r. sav.,Kuktiskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+484,Utenos apskr.,Utenos r. sav.,Leliūnų sen.,Utenos apskr.,Utenos r. sav.,Leliunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+485,Utenos apskr.,Utenos r. sav.,Saldutiškio sen.,Utenos apskr.,Utenos r. sav.,Saldutiskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+486,Utenos apskr.,Utenos r. sav.,Sudeikių sen.,Utenos apskr.,Utenos r. sav.,Sudeikiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+487,Utenos apskr.,Utenos r. sav.,Tauragnų sen.,Utenos apskr.,Utenos r. sav.,Tauragnu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+488,Utenos apskr.,Utenos r. sav.,Utenos sen.,Utenos apskr.,Utenos r. sav.,Utenos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+489,Utenos apskr.,Utenos r. sav.,Užpalių sen.,Utenos apskr.,Utenos r. sav.,Uzpaliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+490,Marijampolės apskr.,Šakių r. sav.,Barzdų sen.,Marijampoles apskr.,Sakiu r. sav.,Barzdu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+491,Marijampolės apskr.,Šakių r. sav.,Kudirkos Naumiesčio sen.,Marijampoles apskr.,Sakiu r. sav.,Kudirkos Naumiescio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+492,Marijampolės apskr.,Šakių r. sav.,Gelgaudiškio sen.,Marijampoles apskr.,Sakiu r. sav.,Gelgaudiskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+493,Marijampolės apskr.,Šakių r. sav.,Griškabūdžio sen.,Marijampoles apskr.,Sakiu r. sav.,Griskabudzio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+494,Marijampolės apskr.,Šakių r. sav.,Kidulių sen.,Marijampoles apskr.,Sakiu r. sav.,Kiduliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+495,Marijampolės apskr.,Šakių r. sav.,Kriūkų sen.,Marijampoles apskr.,Sakiu r. sav.,Kriuku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+496,Marijampolės apskr.,Šakių r. sav.,Lukšių sen.,Marijampoles apskr.,Sakiu r. sav.,Luksiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+497,Marijampolės apskr.,Šakių r. sav.,Lekėčių sen.,Marijampoles apskr.,Sakiu r. sav.,Lekeciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+498,Marijampolės apskr.,Šakių r. sav.,Plokščių sen.,Marijampoles apskr.,Sakiu r. sav.,Ploksciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+499,Marijampolės apskr.,Šakių r. sav.,Sintautų sen.,Marijampoles apskr.,Sakiu r. sav.,Sintautu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+500,Marijampolės apskr.,Šakių r. sav.,Slavikų sen.,Marijampoles apskr.,Sakiu r. sav.,Slaviku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+501,Marijampolės apskr.,Šakių r. sav.,Sudargo sen.,Marijampoles apskr.,Sakiu r. sav.,Sudargo sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+502,Marijampolės apskr.,Šakių r. sav.,Šakių sen.,Marijampoles apskr.,Sakiu r. sav.,Sakiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+503,Marijampolės apskr.,Šakių r. sav.,Žvirgždaičių sen.,Marijampoles apskr.,Sakiu r. sav.,Zvirgzdaiciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+504,Vilniaus apskr.,Šalčininkų r. sav.,Baltosios Vokės sen.,Vilniaus apskr.,Salcininku r. sav.,Baltosios Vokes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+505,Vilniaus apskr.,Šalčininkų r. sav.,Akmenynės sen.,Vilniaus apskr.,Salcininku r. sav.,Akmenynes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+506,Vilniaus apskr.,Šalčininkų r. sav.,Butrimonių sen.,Vilniaus apskr.,Salcininku r. sav.,Butrimoniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+507,Vilniaus apskr.,Šalčininkų r. sav.,Gerviškių sen.,Vilniaus apskr.,Salcininku r. sav.,Gerviskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+508,Vilniaus apskr.,Šalčininkų r. sav.,Dainavos sen.,Vilniaus apskr.,Salcininku r. sav.,Dainavos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+509,Vilniaus apskr.,Šalčininkų r. sav.,Dieveniškių sen.,Vilniaus apskr.,Salcininku r. sav.,Dieveniskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+510,Vilniaus apskr.,Šalčininkų r. sav.,Kalesninkų sen.,Vilniaus apskr.,Salcininku r. sav.,Kalesninku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+511,Vilniaus apskr.,Šalčininkų r. sav.,Pabarės sen.,Vilniaus apskr.,Salcininku r. sav.,Pabares sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+512,Vilniaus apskr.,Šalčininkų r. sav.,Poškonių sen.,Vilniaus apskr.,Salcininku r. sav.,Poskoniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+513,Vilniaus apskr.,Šalčininkų r. sav.,Turgelių sen.,Vilniaus apskr.,Salcininku r. sav.,Turgeliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+514,Vilniaus apskr.,Šalčininkų r. sav.,Šalčininkų sen.,Vilniaus apskr.,Salcininku r. sav.,Salcininku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+515,Vilniaus apskr.,Šalčininkų r. sav.,Eišiškių sen.,Vilniaus apskr.,Salcininku r. sav.,Eisiskiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+516,Vilniaus apskr.,Šalčininkų r. sav.,Jašiūnų sen.,Vilniaus apskr.,Salcininku r. sav.,Jasiunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+517,Vilniaus apskr.,Švenčionių r. sav.,Švenčionių sen.,Vilniaus apskr.,Svencioniu r. sav.,Svencioniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+518,Vilniaus apskr.,Švenčionių r. sav.,Adutiškio sen.,Vilniaus apskr.,Svencioniu r. sav.,Adutiskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+519,Vilniaus apskr.,Švenčionių r. sav.,Kaltanėnų sen.,Vilniaus apskr.,Svencioniu r. sav.,Kaltanenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+520,Vilniaus apskr.,Švenčionių r. sav.,Labanoro sen.,Vilniaus apskr.,Svencioniu r. sav.,Labanoro sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+521,Vilniaus apskr.,Švenčionių r. sav.,Magūnų sen.,Vilniaus apskr.,Svencioniu r. sav.,Magunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+522,Vilniaus apskr.,Švenčionių r. sav.,Pabradės sen.,Vilniaus apskr.,Svencioniu r. sav.,Pabrades sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+523,Vilniaus apskr.,Švenčionių r. sav.,Sarių sen.,Vilniaus apskr.,Svencioniu r. sav.,Sariu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+524,Vilniaus apskr.,Švenčionių r. sav.,Svirkų sen.,Vilniaus apskr.,Svencioniu r. sav.,Svirku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+525,Vilniaus apskr.,Švenčionių r. sav.,Strūnaičio sen.,Vilniaus apskr.,Svencioniu r. sav.,Strunaicio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+526,Vilniaus apskr.,Švenčionių r. sav.,Cirkliškio sen.,Vilniaus apskr.,Svencioniu r. sav.,Cirkliskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+527,Vilniaus apskr.,Švenčionių r. sav.,Švenčionėlių sen.,Vilniaus apskr.,Svencioniu r. sav.,Svencioneliu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+528,Tauragės apskr.,Šilalės r. sav.,Šilalės miesto sen.,Taurages apskr.,Silales r. sav.,Silales miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+529,Tauragės apskr.,Šilalės r. sav.,Bijotų sen.,Taurages apskr.,Silales r. sav.,Bijotu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+530,Tauragės apskr.,Šilalės r. sav.,Bilionių sen.,Taurages apskr.,Silales r. sav.,Bilioniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+531,Tauragės apskr.,Šilalės r. sav.,Didkiemio sen.,Taurages apskr.,Silales r. sav.,Didkiemio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+532,Tauragės apskr.,Šilalės r. sav.,Kaltinėnų sen.,Taurages apskr.,Silales r. sav.,Kaltinenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+533,Tauragės apskr.,Šilalės r. sav.,Kvėdarnos sen.,Taurages apskr.,Silales r. sav.,Kvedarnos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+534,Tauragės apskr.,Šilalės r. sav.,Laukuvos sen.,Taurages apskr.,Silales r. sav.,Laukuvos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+535,Tauragės apskr.,Šilalės r. sav.,Pajūrio sen.,Taurages apskr.,Silales r. sav.,Pajurio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+536,Tauragės apskr.,Šilalės r. sav.,Palentinio sen.,Taurages apskr.,Silales r. sav.,Palentinio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+537,Tauragės apskr.,Šilalės r. sav.,Tenenių sen.,Taurages apskr.,Silales r. sav.,Teneniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+538,Tauragės apskr.,Šilalės r. sav.,Upynos sen.,Taurages apskr.,Silales r. sav.,Upynos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+539,Tauragės apskr.,Šilalės r. sav.,Šilalės kaimiškoji sen.,Taurages apskr.,Silales r. sav.,Silales kaimiskoji sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+540,Tauragės apskr.,Šilalės r. sav.,Traksėdžio sen.,Taurages apskr.,Silales r. sav.,Traksedzio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+541,Tauragės apskr.,Šilalės r. sav.,Žadeikių sen.,Taurages apskr.,Silales r. sav.,Zadeikiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+542,Klaipėdos apskr.,Šilutės r. sav.,Šilutės sen.,Klaipedos apskr.,Silutes r. sav.,Silutes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+543,Klaipėdos apskr.,Šilutės r. sav.,Vainuto sen.,Klaipedos apskr.,Silutes r. sav.,Vainuto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+544,Klaipėdos apskr.,Šilutės r. sav.,Gardamo sen.,Klaipedos apskr.,Silutes r. sav.,Gardamo sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+545,Klaipėdos apskr.,Šilutės r. sav.,Žemaičių Naumiesčio sen.,Klaipedos apskr.,Silutes r. sav.,Zemaiciu Naumiescio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+546,Klaipėdos apskr.,Šilutės r. sav.,Katyčių sen.,Klaipedos apskr.,Silutes r. sav.,Katyciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+547,Klaipėdos apskr.,Šilutės r. sav.,Kintų sen.,Klaipedos apskr.,Silutes r. sav.,Kintu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+548,Klaipėdos apskr.,Šilutės r. sav.,Rusnės sen.,Klaipedos apskr.,Silutes r. sav.,Rusnes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+549,Klaipėdos apskr.,Šilutės r. sav.,Saugų sen.,Klaipedos apskr.,Silutes r. sav.,Saugu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+550,Klaipėdos apskr.,Šilutės r. sav.,Usėnų sen.,Klaipedos apskr.,Silutes r. sav.,Usenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+551,Klaipėdos apskr.,Šilutės r. sav.,Švėkšnos sen.,Klaipedos apskr.,Silutes r. sav.,Sveksnos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+552,Klaipėdos apskr.,Šilutės r. sav.,Juknaičių sen.,Klaipedos apskr.,Silutes r. sav.,Juknaiciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+553,Vilniaus apskr.,Širvintų r. sav.,Alionių sen.,Vilniaus apskr.,Sirvintu r. sav.,Alioniu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+554,Vilniaus apskr.,Širvintų r. sav.,Kernavės sen.,Vilniaus apskr.,Sirvintu r. sav.,Kernaves sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+555,Vilniaus apskr.,Širvintų r. sav.,Gelvonų sen.,Vilniaus apskr.,Sirvintu r. sav.,Gelvonu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+556,Vilniaus apskr.,Širvintų r. sav.,Zibalų sen.,Vilniaus apskr.,Sirvintu r. sav.,Zibalu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+557,Vilniaus apskr.,Širvintų r. sav.,Musninkų sen.,Vilniaus apskr.,Sirvintu r. sav.,Musninku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+558,Vilniaus apskr.,Širvintų r. sav.,Čiobiškio sen.,Vilniaus apskr.,Sirvintu r. sav.,Ciobiskio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+559,Vilniaus apskr.,Širvintų r. sav.,Širvintų sen.,Vilniaus apskr.,Sirvintu r. sav.,Sirvintu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+560,Vilniaus apskr.,Širvintų r. sav.,Jauniūnų sen.,Vilniaus apskr.,Sirvintu r. sav.,Jauniunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+561,Šiaulių apskr.,Šiaulių r. sav.,Kuršėnų miesto sen.,Siauliu apskr.,Siauliu r. sav.,Kursenu miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+562,Šiaulių apskr.,Šiaulių r. sav.,Bubių sen.,Siauliu apskr.,Siauliu r. sav.,Bubiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+563,Šiaulių apskr.,Šiaulių r. sav.,Ginkūnų sen.,Siauliu apskr.,Siauliu r. sav.,Ginkunu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+564,Šiaulių apskr.,Šiaulių r. sav.,Gruzdžių sen.,Siauliu apskr.,Siauliu r. sav.,Gruzdziu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+565,Šiaulių apskr.,Šiaulių r. sav.,Kairių sen.,Siauliu apskr.,Siauliu r. sav.,Kairiu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+566,Šiaulių apskr.,Šiaulių r. sav.,Kužių sen.,Siauliu apskr.,Siauliu r. sav.,Kuziu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+567,Šiaulių apskr.,Šiaulių r. sav.,Kuršėnų kaimiškoji sen.,Siauliu apskr.,Siauliu r. sav.,Kursenu kaimiskoji sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+568,Šiaulių apskr.,Šiaulių r. sav.,Meškuičių sen.,Siauliu apskr.,Siauliu r. sav.,Meskuiciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+569,Šiaulių apskr.,Šiaulių r. sav.,Raudėnų sen.,Siauliu apskr.,Siauliu r. sav.,Raudenu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+570,Šiaulių apskr.,Šiaulių r. sav.,Šakynos sen.,Siauliu apskr.,Siauliu r. sav.,Sakynos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+571,Šiaulių apskr.,Šiaulių r. sav.,Šiaulių kaimiškoji sen.,Siauliu apskr.,Siauliu r. sav.,Siauliu kaimiskoji sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+572,Tauragės apskr.,Jurbarko r. sav.,Veliuonos sen.,Taurages apskr.,Jurbarko r. sav.,Veliuonos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+573,Tauragės apskr.,Jurbarko r. sav.,Viešvilės sen.,Taurages apskr.,Jurbarko r. sav.,Viesviles sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+574,Tauragės apskr.,Jurbarko r. sav.,Girdžių sen.,Taurages apskr.,Jurbarko r. sav.,Girdziu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+575,Tauragės apskr.,Jurbarko r. sav.,Raudonės sen.,Taurages apskr.,Jurbarko r. sav.,Raudones sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+576,Tauragės apskr.,Jurbarko r. sav.,Skirsnemunės sen.,Taurages apskr.,Jurbarko r. sav.,Skirsnemunes sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+577,Tauragės apskr.,Jurbarko r. sav.,Seredžiaus sen.,Taurages apskr.,Jurbarko r. sav.,Seredziaus sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+578,Tauragės apskr.,Jurbarko r. sav.,Smalininkų sen.,Taurages apskr.,Jurbarko r. sav.,Smalininku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+579,Tauragės apskr.,Jurbarko r. sav.,Šimkaičių sen.,Taurages apskr.,Jurbarko r. sav.,Simkaiciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+580,Tauragės apskr.,Jurbarko r. sav.,Eržvilko sen.,Taurages apskr.,Jurbarko r. sav.,Erzvilko sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+581,Tauragės apskr.,Jurbarko r. sav.,Juodaičių sen.,Taurages apskr.,Jurbarko r. sav.,Juodaiciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+582,Tauragės apskr.,Jurbarko r. sav.,Jurbarko miesto sen.,Taurages apskr.,Jurbarko r. sav.,Jurbarko miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+583,Tauragės apskr.,Jurbarko r. sav.,Jurbarkų sen.,Taurages apskr.,Jurbarko r. sav.,Jurbarku sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+584,Alytaus apskr.,Lazdijų r. sav.,Veisiejų sen.,Alytaus apskr.,Lazdiju r. sav.,Veisieju sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+585,Klaipėdos apskr.,Kretingos r. sav.,Vydmantų sen.,Klaipedos apskr.,Kretingos r. sav.,Vydmantu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+586,Vilniaus apskr.,Širvintų r. sav.,Širvintų miesto sen.,Vilniaus apskr.,Sirvintu r. sav.,Sirvintu miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+587,Marijampolės apskr.,Marijampolės sav.,Marijampolės miesto sen.,Marijampoles apskr.,Marijampoles sav.,Marijampoles miesto sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+588,Marijampolės apskr.,Marijampolės sav.,Mokolų sen.,Marijampoles apskr.,Marijampoles sav.,Mokolu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+589,Marijampolės apskr.,Marijampolės sav.,Patašinės sen.,Marijampoles apskr.,Marijampoles sav.,Patasines sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+590,Kauno apskr.,Kauno m. sav.,Žemosios Fredos sen.,Kauno apskr.,Kauno m. sav.,Zemosios Fredos sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+591,Kauno apskr.,Kauno m. sav.,Centro-Žaliakalnio sen.,Kauno apskr.,Kauno m. sav.,Centro-Zaliakalnio sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+592,Kauno apskr.,Kauno m. sav.,Panemunės-Šančių sen.,Kauno apskr.,Kauno m. sav.,Panemunes-Sanciu sen.,retain-source-latin-ascii-cldr48-v1,source-latin
+593,Kauno apskr.,Kauno m. sav.,Petrašiūnų-Gričiupio sen.,Kauno apskr.,Kauno m. sav.,Petrasiunu-Griciupio sen.,retain-source-latin-ascii-cldr48-v1,source-latin

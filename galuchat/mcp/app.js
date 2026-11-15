@@ -37,8 +37,8 @@ const datasets = {
     },
     maps: [],
   },
-  "jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev1": {
-    manifestUrl: `${DATA_ROOT}/jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev1/manifest.json`,
+  "jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2": {
+    manifestUrl: `${DATA_ROOT}/jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2/manifest.json`,
     title: "e-Stat 令和2年国勢調査 町丁・字等境界",
     description: "e-Statの町丁・字等境界をGaluchat用に加工した境界データ",
     area: { west: 122.9338, south: 20.425, east: 153.9829, north: 45.5231 },
@@ -54,7 +54,7 @@ const datasets = {
       sourceName: "令和2年国勢調査 町丁・字等境界データ",
       sourceUrl: "https://www.e-stat.go.jp/gis/statmap-search?page=1&type=2&aggregateUnitForBoundary=A&toukeiCode=00200521&toukeiYear=2020&serveyId=A002005212020&coordsys=1&format=shape&datum=2011",
       attribution: "「令和2年国勢調査 町丁・字等境界データ」（総務省統計局、e-Stat）をGaluchat用に加工して作成",
-      noticeUrl: `${DATA_ROOT}/jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev1/NOTICE.md`,
+      noticeUrl: `${DATA_ROOT}/jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2/NOTICE.md`,
     },
     maps: [],
   },
@@ -124,8 +124,8 @@ const datasets = {
     },
     maps: [],
   },
-  "world-2024-geoboundaries-org-cgaz-adm-rev1": {
-    manifestUrl: `${DATA_ROOT}/world-2024-geoboundaries-org-cgaz-adm-rev1/manifest.json`,
+  "world-2024-geoboundaries-org-cgaz-adm-rev2": {
+    manifestUrl: `${DATA_ROOT}/world-2024-geoboundaries-org-cgaz-adm-rev2/manifest.json`,
     title: "世界行政区域（geoBoundaries CGAZ）",
     description: "geoBoundaries CGAZの利用可能な最詳細行政区域をGaluchat用に加工した世界行政区域データ",
     area: { west: -180, south: -89.999, east: 180.001, north: 83.617 },
@@ -141,7 +141,7 @@ const datasets = {
       sourceName: "geoBoundaries CGAZ best-available administrative areas",
       sourceUrl: "https://www.geoboundaries.org/globalDownloads.html",
       attribution: "Contains information from geoBoundaries, produced by the William & Mary geoLab and the geoBoundaries community, licensed under CC BY 4.0. Adapted for Galuchat.",
-      noticeUrl: `${DATA_ROOT}/world-2024-geoboundaries-org-cgaz-adm-rev1/NOTICE.md`,
+      noticeUrl: `${DATA_ROOT}/world-2024-geoboundaries-org-cgaz-adm-rev2/NOTICE.md`,
     },
     maps: [],
   },
@@ -160,7 +160,7 @@ const additionalDatasetDetails = {
     sourceName: "国土数値情報 行政区域データ N03-2025",
     sourceUrl: "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2025.html",
   },
-  "jp-2026-nyatla-jp-estat-coastline-rev1": {
+  "jp-2026-nyatla-jp-estat-coastline-rev2": {
     area: { west: 122.9326, south: 20.4227, east: 153.9868, north: 45.5573 },
     sourceName: "国土数値情報 行政区域データ N03-2026",
     sourceUrl: "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html",
@@ -334,6 +334,7 @@ const attribution = document.querySelector("#attribution");
 const approval = document.querySelector("#approval");
 const dataSpecLink = document.querySelector("#data-spec-link");
 const noticeLink = document.querySelector("#notice-link");
+const nameSelect = document.querySelector("#name-language");
 const codemapList = document.querySelector("#codemap-list");
 const submitButton = document.querySelector("#submit-button");
 const timeline = document.querySelector("#timeline");
@@ -370,8 +371,14 @@ async function initialize() {
   await loadDatasetManifests();
   GaluchatDatasetSelect.populate(datasetSelect);
 
-  datasetSelect.value = "jp-2026-mlit-go-jp-n03-adm-rev1";
+  const requested = new URL(location.href).searchParams.get("dataset");
+  const requestedId = window.GaluchatDatasetAliases[requested] ?? requested;
+  datasetSelect.value = mapConfigById.has(requestedId) ? requestedId : "jp-2026-mlit-go-jp-n03-adm-rev1";
   updateMapOptions("unit-inv-10000");
+  if (requested && mapConfigById.has(requestedId)) {
+    const { lon, lat } = datasets[requestedId].samples[0];
+    setCoordinateRows([{ lon, lat }]);
+  }
 
   renderHistory();
   isInitialized = true;
@@ -424,6 +431,15 @@ async function loadDatasetManifests() {
       size: wordbook.size,
       url: new URL(wordbook.path, baseUrl).href,
     };
+    dataset.wordbooks = Object.fromEntries(manifest.files.wordbooks.map(record => [record.codemap ?? "place-name-utf8", {
+      size: record.size,
+      url: new URL(record.path, baseUrl).href,
+      codemap: record.codemap ?? "place-name-utf8",
+      language: record.language ?? "original",
+      notice: record.notice ?? "NOTICE.md",
+      noticeUrl: new URL(record.notice ?? "NOTICE.md", baseUrl).href,
+    }]));
+    dataset.codemaps = Object.keys(dataset.wordbooks);
     if (manifest.files.notice) {
       dataset.license.noticeUrl = new URL(manifest.files.notice.path, baseUrl).href;
     }
@@ -431,6 +447,7 @@ async function loadDatasetManifests() {
 }
 
 datasetSelect.addEventListener("change", () => updateMapOptions());
+nameSelect.addEventListener("change", () => { updateDatasetMeta(); updateMapMeta(); });
 mapSelect.addEventListener("change", updateMapMeta);
 
 coordinateList.addEventListener("input", (event) => {
@@ -521,11 +538,12 @@ form.addEventListener("submit", async (event) => {
   updateDuplicateNotice(positions);
   const datasetId = datasetSelect.value;
   const mapId = mapSelect.value;
+  const codemap = nameSelect.value;
   let operation = "loading";
 
   try {
     setBusy("loading");
-    const geocoder = await ensureResourcesLoaded(datasetId, mapId);
+    const geocoder = await ensureResourcesLoaded(datasetId, mapId, undefined, codemap);
     operation = "resolving";
     setBusy("resolving");
     const map = selectedMap(datasetId, mapId);
@@ -534,7 +552,7 @@ form.addEventListener("submit", async (event) => {
       positions,
       datasetId,
       map,
-      codemaps: datasets[datasetId].codemaps,
+      codemaps: [codemap],
       ...execution,
     });
     prependHistoryEntry(entry);
@@ -744,7 +762,7 @@ downloadCsvButton.addEventListener("click", () => {
     "timestamp", "search_type", "input_count", "input_index", "longitude", "latitude",
     "dataset", "map", "resolution_lon", "resolution_lat",
     "status", "galuchat_map_code", "name", "elapsed_ms",
-    "source_name", "source_url", "license", "license_url", "attribution", "approval", "notice_url",
+    "source_name", "source_url", "license", "license_url", "attribution", "approval", "notice_url", "codemap", "dictionary_notice_url",
   ];
   const rows = history.flatMap(historyCsvRows);
   const csv = [header, ...rows].map((row) => row.map(csvCell).join(",")).join("\n");
@@ -778,6 +796,8 @@ function historyCsvRows(record) {
     license.attribution ?? "",
     license.approval ?? "",
     license.notice_url ?? "",
+    record.input.codemaps?.[0] ?? "place-name-utf8",
+    license.dictionary_notice_url ?? license.notice_url ?? "",
   ];
 
   if (!isMultipleRecord(record)) {
@@ -785,7 +805,7 @@ function historyCsvRows(record) {
       record.input.position,
       record.result.status,
       record.result.code,
-      record.result.values?.["place-name-utf8"]?.name,
+      record.result.values?.[record.input.codemaps?.[0] ?? "place-name-utf8"]?.name,
       1,
       1,
     )];
@@ -795,7 +815,7 @@ function historyCsvRows(record) {
     const code = record.result.codes[index];
     const name = code === null
       ? ""
-      : record.result.values?.["place-name-utf8"]?.[String(code)]?.name ?? "";
+      : record.result.values?.[record.input.codemaps?.[0] ?? "place-name-utf8"]?.[String(code)]?.name ?? "";
     return common(
       position,
       record.statuses?.[index] ?? (code === null ? "not_found" : "found"),
@@ -832,7 +852,8 @@ function updateMapOptions(preferredMap = null) {
 
 function updateMapMeta() {
   const map = selectedMap(datasetSelect.value, mapSelect.value);
-  const isLoaded = loadedResources.has(mapResourceKey(datasetSelect.value, map.id));
+  const isLoaded = loadedResources.has(mapResourceKey(datasetSelect.value, map.id))
+    && loadedResources.has(`codemaps:${datasetSelect.value}:${nameSelect.value}`);
   mapMeta.replaceChildren(
     metaCell(localize("解像度", "Resolution"), `${map.resolution.lon}° × ${map.resolution.lat}°`),
     metaCell(localize("地上解像度", "Ground resolution"), localize(map.note, `About ${Math.round(111000 * map.resolution.lat)} m/px north–south`)),
@@ -843,6 +864,11 @@ function updateMapMeta() {
 
 function updateDatasetMeta() {
   const dataset = datasets[datasetSelect.value];
+  window.GaluchatDictionarySelect.populate(nameSelect, Object.values(dataset.wordbooks));
+  const dictionary = dataset.wordbooks[nameSelect.value];
+  const dictionaryNotice = document.querySelector("#dictionary-notice");
+  dictionaryNotice.hidden = dictionary.notice === "NOTICE.md";
+  dictionaryNotice.href = `${GITHUB_DOCS_ROOT}/data/${datasetSelect.value}/${dictionary.notice}`;
   const license = dataset.license;
   licenseLink.textContent = license.name;
   licenseLink.href = license.url;
@@ -854,9 +880,10 @@ function updateDatasetMeta() {
   dataSpecLink.href = `${GITHUB_DOCS_ROOT}/data/${datasetSelect.value}/data-spec.md`;
   // The UI opens GitHub's Markdown view; the API still exposes the raw site NOTICE URL.
   noticeLink.href = `${GITHUB_DOCS_ROOT}/data/${datasetSelect.value}/NOTICE.md`;
+  document.querySelector("#dataset-download").href = window.GaluchatSdkRelease.datasetUrl(datasetSelect.value);
 
   codemapList.replaceChildren();
-  for (const name of dataset.codemaps) {
+  for (const name of [nameSelect.value]) {
     codemapList.append(textElement("code", name));
   }
 
@@ -1033,7 +1060,7 @@ function createResultBlock(record) {
       : localize("地域情報がない地点です（海上など）", "No region information at this point (for example, at sea)");
     block.append(textElement("p", message, "not-found"));
   } else {
-    const place = record.result.values["place-name-utf8"];
+    const place = record.result.values[record.input.codemaps?.[0] ?? "place-name-utf8"];
     block.append(textElement("p", place.name, "place-path"));
     const facts = document.createElement("div");
     facts.className = "result-facts";
@@ -1106,27 +1133,28 @@ function textElement(tag, text, className = "") {
   return element;
 }
 
-async function ensureResourcesLoaded(datasetId, mapId, signal = undefined) {
+async function ensureResourcesLoaded(datasetId, mapId, signal = undefined, codemap = "place-name-utf8") {
   const dataset = datasets[datasetId];
   const map = selectedMap(datasetId, mapId);
-  const geocoderKey = `${datasetId}:${map.id}`;
+  const geocoderKey = `${datasetId}:${map.id}:${codemap}`;
   if (geocoders.has(geocoderKey)) return geocoders.get(geocoderKey);
 
-  await loadResources(dataset, [mapResource(datasetId, map), wordbookResource(datasetId, dataset)], signal);
+  await loadResources(dataset, [mapResource(datasetId, map), wordbookResource(datasetId, dataset, codemap)], signal);
 
   const geocoder = new Galuchat.ReverseGeocoder(
     mapReaders.get(mapResourceKey(datasetId, map.id)),
-    wordbookReaders.get(datasetId),
+    wordbookReaders.get(`${datasetId}:${codemap}`),
   );
   geocoders.set(geocoderKey, geocoder);
   return geocoder;
 }
 
-async function ensureWordbookLoaded(datasetId, signal = undefined) {
-  if (wordbookReaders.has(datasetId)) return wordbookReaders.get(datasetId);
+async function ensureWordbookLoaded(datasetId, signal = undefined, codemap = "place-name-utf8") {
+  const key = `${datasetId}:${codemap}`;
+  if (wordbookReaders.has(key)) return wordbookReaders.get(key);
   const dataset = datasets[datasetId];
-  await loadResources(dataset, [wordbookResource(datasetId, dataset)], signal);
-  return wordbookReaders.get(datasetId);
+  await loadResources(dataset, [wordbookResource(datasetId, dataset, codemap)], signal);
+  return wordbookReaders.get(key);
 }
 
 async function ensureMapLoaded(datasetId, map, signal = undefined) {
@@ -1147,13 +1175,14 @@ function mapResource(datasetId, map) {
   };
 }
 
-function wordbookResource(datasetId, dataset) {
+function wordbookResource(datasetId, dataset, codemap = "place-name-utf8") {
+  const dictionary = dataset.wordbooks[codemap];
   return {
-    key: `codemaps:${datasetId}`,
-    label: `CodeMap ${dataset.codemaps.join(" + ")}`,
-    size: dataset.wordbook.size,
-    url: dataset.wordbook.url,
-    createReader: (bytes) => wordbookReaders.set(datasetId, Galuchat.GaluchatGisWordBookReader.fromUint8Array(bytes)),
+    key: `codemaps:${datasetId}:${codemap}`,
+    label: `CodeMap ${codemap}`,
+    size: dictionary.size,
+    url: dictionary.url,
+    createReader: (bytes) => wordbookReaders.set(`${datasetId}:${codemap}`, Galuchat.GaluchatGisWordBookReader.fromUint8Array(bytes)),
   };
 }
 
@@ -1283,7 +1312,7 @@ const datasetSchema = Object.freeze({
 
 const codemapsSchema = Object.freeze({
   type: "array",
-  items: { type: "string", enum: ["place-name-utf8"] },
+  items: { type: "string", enum: ["place-name-utf8", "place-name-en", "place-name-subdiv-utf8", "place-name-subdiv-en"] },
   minItems: 1,
   maxItems: 1,
   uniqueItems: true,
@@ -1292,7 +1321,7 @@ const codemapsSchema = Object.freeze({
 
 const mapSchema = Object.freeze({
   type: "string",
-  enum: [...new Set(Object.values(datasets).flatMap((dataset) => dataset.maps.map((map) => map.id)))],
+  get enum() { return [...new Set(Object.values(datasets).flatMap(dataset => dataset.maps.map(map => map.id)))]; },
   description: "Map ID for the selected dataset. The highest resolution is used when omitted.",
 });
 
@@ -1508,6 +1537,7 @@ function buildApiSpec() {
   return {
     ok: true,
     version: "galuchat-webmcp/0;GaluchatJavaScript/0.5.2",
+    sdk_version: "0.2.8",
     default_dataset_id: "jp-2026-mlit-go-jp-n03-adm-rev1",
     limits: { ...SYSTEM_LIMITS },
     datasets: Object.entries(datasets).map(([id, dataset]) => ({
@@ -1521,9 +1551,10 @@ function buildApiSpec() {
         description: "Dataset-local dense Galuchat map code. It is not a municipality code, census code, ISO code, or another official identifier.",
       },
       maps: dataset.maps.map((map) => ({ id: map.id, resolution: map.resolution, size_bytes: map.size })),
-      codemaps: [{
-        name: "place-name-utf8",
-        description: "地図コードに対応する地名階層",
+      codemaps: dataset.codemaps.map(name => ({
+        name,
+        description: window.GaluchatDictionarySelect.labels[name][1],
+        language: dataset.wordbooks[name].language,
         format: "GisWordBook/0",
         code_type: "uint32",
         text_encoding: "utf8",
@@ -1531,8 +1562,9 @@ function buildApiSpec() {
           { name: "path", type: "string[]", description: "上位地域から順に並べた地名階層" },
           { name: "name", type: "string", description: "空要素を除いて結合した表示名" },
         ],
-        size_bytes: dataset.wordbook.size,
-      }],
+        size_bytes: dataset.wordbooks[name].size,
+        notice_url: dataset.wordbooks[name].noticeUrl,
+      })),
       license: serializeLicense(dataset.license),
     })),
     tools: [...WEBMCP_TOOL_NAMES],
@@ -1541,7 +1573,7 @@ function buildApiSpec() {
 
 async function resolvePositionTool(input, signal) {
   const { datasetId, map, codemaps } = validateResolvePositionInput(input);
-  const geocoder = await ensureResourcesLoaded(datasetId, map.id, signal);
+  const geocoder = await ensureResourcesLoaded(datasetId, map.id, signal, codemaps[0]);
   const execution = reverseGeocodePositions(geocoder, [input.position]);
   const record = createSearchHistoryEntry({
     positions: [input.position],
@@ -1565,7 +1597,7 @@ async function resolvePositionsTool(input, signal) {
   }
   input.positions.forEach((position, index) => validatePosition(position, `positions[${index}]`));
   const { datasetId, map, codemaps } = validateDatasetMapCodemaps(input);
-  const geocoder = await ensureResourcesLoaded(datasetId, map.id, signal);
+  const geocoder = await ensureResourcesLoaded(datasetId, map.id, signal, codemaps[0]);
   const execution = reverseGeocodePositions(geocoder, input.positions);
   const record = createSearchHistoryEntry({
     positions: input.positions,
@@ -1582,12 +1614,12 @@ async function resolveCodeTool(input, signal) {
   requireObject(input, "input");
   validateCode(input.code, "code");
   const { datasetId, codemaps } = validateDatasetAndCodemaps(input);
-  const wordbook = await ensureWordbookLoaded(datasetId, signal);
+  const wordbook = await ensureWordbookLoaded(datasetId, signal, codemaps[0]);
   return {
     dataset: datasetId,
     code: input.code,
     values: codeValues(wordbook, input.code, codemaps),
-    license: datasetLicense(datasetId),
+    license: datasetLicense(datasetId, codemaps[0]),
   };
 }
 
@@ -1602,13 +1634,13 @@ async function resolveCodesTool(input, signal) {
   }
   input.codes.forEach((code, index) => validateCode(code, `codes[${index}]`));
   const { datasetId, codemaps } = validateDatasetAndCodemaps(input);
-  const wordbook = await ensureWordbookLoaded(datasetId, signal);
+  const wordbook = await ensureWordbookLoaded(datasetId, signal, codemaps[0]);
   const values = Object.fromEntries(codemaps.map((codemap) => [codemap, {}]));
   for (const code of new Set(input.codes)) {
     const resolved = codeValues(wordbook, code, codemaps);
     for (const codemap of codemaps) values[codemap][String(code)] = resolved[codemap];
   }
-  return { dataset: datasetId, codes: [...input.codes], values, license: datasetLicense(datasetId) };
+  return { dataset: datasetId, codes: [...input.codes], values, license: datasetLicense(datasetId, codemaps[0]) };
 }
 
 async function getCodeMapTool(input, signal) {
@@ -1763,8 +1795,8 @@ function validateDatasetAndCodemaps(input) {
   if (typeof input.dataset !== "string" || datasets[input.dataset] === undefined) {
     throw new GaluchatToolError("dataset_not_found", `dataset is not available: ${String(input.dataset)}`, { field: "dataset" });
   }
-  if (!Array.isArray(input.codemaps) || input.codemaps.length === 0) {
-    throw new GaluchatToolError("invalid_argument", "codemaps must be a non-empty array", { field: "codemaps" });
+  if (!Array.isArray(input.codemaps) || input.codemaps.length !== 1) {
+    throw new GaluchatToolError("invalid_argument", "select exactly one codemap", { field: "codemaps" });
   }
   const dataset = datasets[input.dataset];
   for (const codemap of input.codemaps) {
@@ -1816,7 +1848,7 @@ function positionToolResult(datasetId, map, codemaps, resolved) {
     resolution: map.resolution,
     code: resolved.found ? resolved.code : null,
     values: Object.fromEntries(codemaps.map((codemap) => [codemap, resolved.found ? placeValue(resolved.path) : null])),
-    license: datasetLicense(datasetId),
+    license: datasetLicense(datasetId, codemaps[0]),
   };
 }
 
@@ -1828,7 +1860,7 @@ function positionsToolResult(datasetId, map, codemaps, resolvedItems) {
     resolution: map.resolution,
     codes,
     values: valuesByCodes(codemaps, codes, resolvedItems),
-    license: datasetLicense(datasetId),
+    license: datasetLicense(datasetId, codemaps[0]),
   };
 }
 
@@ -1860,6 +1892,8 @@ function addWebMcpHistory(record, datasetId, mapId, positions) {
   prependHistoryEntry(record);
   datasetSelect.value = datasetId;
   updateMapOptions(mapId);
+  nameSelect.value = record.input.codemaps[0];
+  updateDatasetMeta();
   setCoordinateRows(positions);
   coordinateError.textContent = "";
   updateDuplicateNotice(positions);
@@ -1880,8 +1914,9 @@ function serializeLicense(license) {
   };
 }
 
-function datasetLicense(datasetId) {
-  return serializeLicense(datasets[datasetId].license);
+function datasetLicense(datasetId, codemap = "place-name-utf8") {
+  const dataset = datasets[datasetId];
+  return { ...serializeLicense(dataset.license), dictionary_notice_url: dataset.wordbooks[codemap].noticeUrl };
 }
 
 function loadHistory() {

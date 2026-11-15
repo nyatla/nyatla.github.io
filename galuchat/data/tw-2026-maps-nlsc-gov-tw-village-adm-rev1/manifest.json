@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "tw-2026-maps-nlsc-gov-tw-village-adm-rev1",
   "sourceArchive": "tw-2026-maps-nlsc-gov-tw-village-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/tw-2026-maps-nlsc-gov-tw-village-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "VILLAGE_NLSC_1150817.giswordbook",
         "size": 58445,
-        "sha256": "7d2df93f5d31015e93260e010f63c64abdc07c0b7e0feff606f9acf37de571bc"
+        "sha256": "7d2df93f5d31015e93260e010f63c64abdc07c0b7e0feff606f9acf37de571bc",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "VILLAGE_NLSC_1150817.en.giswordbook",
+        "size": 51931,
+        "sha256": "a5ddf259deeee0c5e002690df59b38b2a195f621850efb37141c0ca67d51d8c4"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "VILLAGE_NLSC_1150817.names.csv",
       "size": 687385,
       "sha256": "ee326d6b6fe1e9b3254c2aa55214a3c98ebb87491d1988f11d9db710cf51867f"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 7408,
+        "sha256": "f1437f9055ba9df7bac95096f7fe2617b1327fc48b5e631f5317426c7ec8d78b"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "VILLAGE_NLSC_1150817.en.names.csv",
+        "size": 3040734,
+        "sha256": "09407170db77a8453f8060b88a723402aaa676cf9d734a5bc1ffc39b50c29510"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "se-2025-scb-se-regso-stat-regso-rev1",
   "sourceArchive": "se-2025-scb-se-regso-stat-regso-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/se-2025-scb-se-regso-stat-regso-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "sweden_regso_2025.giswordbook",
         "size": 75805,
-        "sha256": "0f1bf894fde8a214fefb04e16ea882c22dff5fd29db27d15d382894232ceadad"
+        "sha256": "0f1bf894fde8a214fefb04e16ea882c22dff5fd29db27d15d382894232ceadad",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "sweden_regso_2025.en.giswordbook",
+        "size": 67925,
+        "sha256": "16134df6a9a5ff15dd05ab5fa6fda38e2b465bd5578fb5adef583cd90499e484"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "sweden_regso_2025.names.csv",
       "size": 251354,
       "sha256": "716b2f8c7692bea66926ee8cf739d6c114800b8ddbc9434796219267ffc868c4"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 12529,
+        "sha256": "8e4baf9b14fd2242cfee45ba99037c207791fb243c3885f72a23a0947546bdab"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "sweden_regso_2025.en.names.csv",
+        "size": 474013,
+        "sha256": "50ae3997f796ebd0512b95e348d34a9eed9bb8a76ede31f8618965818d54abf6"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

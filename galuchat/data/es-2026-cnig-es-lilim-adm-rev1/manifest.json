@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "es-2026-cnig-es-lilim-adm-rev1",
   "sourceArchive": "es-2026-cnig-es-lilim-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/es-2026-cnig-es-lilim-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "spain_bddae_2026.giswordbook",
         "size": 112683,
-        "sha256": "2545d909a5f747d64483d8356de9fb1273cba752b46e06ee416886ba8252f185"
+        "sha256": "2545d909a5f747d64483d8356de9fb1273cba752b46e06ee416886ba8252f185",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "spain_bddae_2026.en.giswordbook",
+        "size": 104482,
+        "sha256": "b4270f0f54bf7e27ff2f8f8d8c9e32afb4700bc334071912e111e8e86a605507"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "spain_bddae_2026.names.csv",
       "size": 958662,
       "sha256": "905ed58f25aa8ba4f070255abdd93d390b82222b32ef55c78b50cf4a668f5a99"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 12176,
+        "sha256": "60e63bf902b423e7b56ced3f872c2c41430476643ad3e17924cab6e2356349b9"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "spain_bddae_2026.en.names.csv",
+        "size": 1074852,
+        "sha256": "84e28c6162f8d3134f96026e47277742e43fa004f162610e7def2bc0740ca315"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

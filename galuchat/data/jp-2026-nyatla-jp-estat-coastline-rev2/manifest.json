@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "galuchat-gis-dataset-subset",
+  "id": "jp-2026-nyatla-jp-estat-coastline-rev2",
+  "sourceArchive": "jp-2026-nyatla-jp-estat-coastline-rev2.zip",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.6/jp-2026-nyatla-jp-estat-coastline-rev2.zip",
+  "sdkVersion": "0.2.8",
+  "formats": {
+    "wgsmapset": 3,
+    "imageChunk": "GI01",
+    "gisWordBook": 0
+  },
+  "files": {
+    "maps": [
+      {
+        "id": "unit-inv-10000",
+        "unitInv": 10000,
+        "cellSize": 8192,
+        "path": "gis-estat-integrated-grid-8192-10000.wgsmapset.glc",
+        "size": 25230211,
+        "sha256": "224cb5f0748762ae7e7063c2f833e10d45bd413f3dfb03cf726c960a5b518d03",
+        "default": true
+      }
+    ],
+    "wordbooks": [
+      {
+        "id": "utf8",
+        "textEncoding": "utf8",
+        "tokenEncoding": "utf-8",
+        "default": true,
+        "path": "gis-estat-integrated.giswordbook",
+        "size": 1764637,
+        "sha256": "4dc13e0679ef98e32f6256f3b6e4a89bec33d4fce16d080e42875e7ae915e5a9",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "gis-estat-integrated.en.giswordbook",
+        "size": 1913392,
+        "sha256": "ab8fc389fd85f8f7e15ac5a7e071717365bf8d34516c5d8917195add929204a1"
+      }
+    ],
+    "notice": {
+      "path": "NOTICE.md",
+      "size": 6509,
+      "sha256": "37a0f8a9c0126ce56fabc6d0fd11e0c2490706ffdab226e5179db376a16be80b"
+    },
+    "dataSpec": {
+      "path": "data-spec.md",
+      "size": 8270,
+      "sha256": "25e9ba2ff793ef8d0148ad20321205dbfa170d09c77d701680f8ca567298300c"
+    },
+    "metadata": {
+      "path": "X7115_metadata.xml",
+      "size": 7898,
+      "sha256": "6f13d317b01c0613dd72af5888337f2a6414b5bfdb25f3e4563e1abe9c85fa28"
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 9717,
+        "sha256": "5abc36daff6d62b64590a38f2f169bc236a0527d4f297fd5beaf65de656c9978"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "gis-estat-integrated.en.names.csv",
+        "size": 83592209,
+        "sha256": "6af8f606b9df36ae2bf56bd7c85b40154326eda8613108c2262cde30be5a1373"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
+  }
+}

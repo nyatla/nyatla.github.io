@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "kr-2025-sgis-mods-go-kr-admin-boundary-adm-rev1",
   "sourceArchive": "kr-2025-sgis-mods-go-kr-admin-boundary-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/kr-2025-sgis-mods-go-kr-admin-boundary-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "sgis-admin-2025.giswordbook",
         "size": 25334,
-        "sha256": "a47bd6350d394acf9e32f0050e1c5f0d5aeb8097b632b28bf0d5a95b914aeeee"
+        "sha256": "a47bd6350d394acf9e32f0050e1c5f0d5aeb8097b632b28bf0d5a95b914aeeee",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "sgis-admin-2025.en.giswordbook",
+        "size": 33219,
+        "sha256": "381da96496e039d94f130bc6f08d6757d7b355f91a9c4ac5767bc53f88c84be4"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "sgis-admin-2025.names.csv",
       "size": 242081,
       "sha256": "5eb761a3e483a80d8cfafadab944dd18e6ef11432f10311a121d3017e4b88cca"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 8218,
+        "sha256": "b6feb40a0db3cd1556eff64eec4f40a3a92180d69ea6311d649b76807c0d35c4"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "sgis-admin-2025.en.names.csv",
+        "size": 853673,
+        "sha256": "defa6ab8f07f089c15ea4dcc7856cae53859d949af1549b3efb07a62260be446"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }

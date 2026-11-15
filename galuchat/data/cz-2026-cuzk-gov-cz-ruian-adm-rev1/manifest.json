@@ -3,7 +3,8 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "cz-2026-cuzk-gov-cz-ruian-adm-rev1",
   "sourceArchive": "cz-2026-cuzk-gov-cz-ruian-adm-rev1.zip",
-  "sdkVersion": "0.2.4",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.4/cz-2026-cuzk-gov-cz-ruian-adm-rev1.zip",
+  "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
     "imageChunk": "GI01",
@@ -47,7 +48,20 @@
         "default": true,
         "path": "czechia_ruian_2026.giswordbook",
         "size": 136441,
-        "sha256": "0f57717c1b211e3ca47f1c1156ca665c88e074445ef9e45afc9fe5b0221b89c4"
+        "sha256": "0f57717c1b211e3ca47f1c1156ca665c88e074445ef9e45afc9fe5b0221b89c4",
+        "codemap": "place-name-utf8",
+        "language": "original",
+        "notice": "NOTICE.md"
+      },
+      {
+        "id": "en",
+        "codemap": "place-name-en",
+        "language": "en",
+        "notice": "languagepack-en.NOTICE.md",
+        "default": false,
+        "path": "czechia_ruian_2026.en.giswordbook",
+        "size": 123013,
+        "sha256": "91026663563231287095b42e7cc527c41a9fa77052abf0d1e4151ca1db54b195"
       }
     ],
     "notice": {
@@ -64,6 +78,24 @@
       "path": "czechia_ruian_2026.names.csv",
       "size": 432539,
       "sha256": "380a502d1fe7239bda4b0ad17c3d9dee80f9ed4906ddd65278172e08e9468e4b"
-    }
+    },
+    "dictionaryNotices": [
+      {
+        "path": "languagepack-en.NOTICE.md",
+        "size": 11747,
+        "sha256": "554f989b3365fe807e630054d21e0b3eb69701e5d7fed0c28f93b84d16e291d9"
+      }
+    ],
+    "dictionaryNames": [
+      {
+        "path": "czechia_ruian_2026.en.names.csv",
+        "size": 898744,
+        "sha256": "3c48c3317a4d15cc44aaf09aa067f1d9ae708b42f546081be9f95ec306307600"
+      }
+    ]
+  },
+  "languagePack": {
+    "archive": "galuchat-languagepack-en-rev2.zip",
+    "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"
   }
 }
