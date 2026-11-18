@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja" data-title-ja="セットアップ — Geoputer" data-title-en="Setup — Geoputer">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Geoputerの対応機器、M5Burnerでの書込み、マップセット導入手順。" data-description-ja="Geoputerの対応機器、M5Burnerでの書込み、マップセット導入手順。" data-description-en="Hardware requirements, M5Burner installation and mapset setup for Geoputer.">
+  <title>セットアップ — Geoputer</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="../galuchat/assets/machml.min.js"></script>
+  <script src="../galuchat/assets/machml-switch.js"></script>
+</head>
+<body>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="./">Geoputer</a>
+    <nav class="site-nav" aria-label="主なページ" data-aria-ja="主なページ" data-aria-en="Main pages">
+      <a href="./"><ml-text ja="概要" en="Overview"></ml-text></a><a href="./setup.html" aria-current="page"><ml-text ja="セットアップ" en="Setup"></ml-text></a><a href="./mapsets.html"><ml-text ja="マップセット" en="Mapsets"></ml-text></a><a href="https://github.com/nyatla/geoputer">GitHub</a>
+    </nav>
+    <nav class="language-switch" aria-label="Language / 言語"><button type="button" data-machml-locale="ja">日本語</button><button type="button" data-machml-locale="en">English</button></nav>
+  </div></header>
+  <main class="wrap">
+    <div class="page-intro prose">
+      <h1><ml-text ja="セットアップ" en="Setup"></ml-text></h1>
+      <p><ml-text ja="M5Burnerでファームウェアを書き込み、地域に合うマップセットをmicroSDカードへ配置します。" en="Install the firmware with M5Burner, then copy a regional mapset to a microSD card."></ml-text></p>
+    </div>
+    <div class="prose">
+      <section>
+        <h2><ml-text ja="1. 対応機器" en="1. Hardware"></ml-text></h2>
+        <ul><li>M5Stack Cardputer ADV</li><li><ml-text ja="GNSSを搭載したCap LoRa-1262" en="Cap LoRa-1262 with GNSS"></ml-text></li><li><ml-text ja="FAT32形式のmicroSDカード" en="FAT32-formatted microSD card"></ml-text></li></ul>
+        <p class="note"><ml-text ja="CapのLoRa無線機能は使用しません。外付けGPSは現行ファームウェアでは未対応です。" en="The Cap's LoRa radio is not used. External GPS is not supported by the current firmware."></ml-text></p>
+      </section>
+      <section>
+        <h2><ml-text ja="2. M5Burnerで書き込む" en="2. Install with M5Burner"></ml-text></h2>
+        <ol>
+          <li><ml-text ja="Cardputer ADVをUSBケーブルでPCに接続します。" en="Connect the Cardputer ADV to your computer with a USB data cable."></ml-text></li>
+          <li><ml-block><span data-lang="ja"><a href="https://burner.m5stack.com/54NPB2">M5BurnerのGeoputer公開ページ</a>を開き、案内に従って書き込みます。</span><span data-lang="en">Open the <a href="https://burner.m5stack.com/54NPB2">Geoputer page in M5Burner</a> and follow its flashing instructions.</span></ml-block></li>
+          <li><ml-text ja="書込み後に端末を起動し、Geoputerの画面が出ることを確認します。" en="Start the device and confirm that the Geoputer screen appears."></ml-text></li>
+        </ol>
+        <p class="note"><ml-text ja="M5Burner用ファームを書き込むと端末内の設定が初期化されます。microSDカード上のファイルは変更されません。" en="Flashing the M5Burner image resets settings stored in the device. It does not change files on the microSD card."></ml-text></p>
+      </section>
+      <section>
+        <h2><ml-text ja="3. マップセットを選んで取得する" en="3. Choose and download a mapset"></ml-text></h2>
+        <p><ml-block><span data-lang="ja"><a href="./mapsets.html">マップセット一覧</a>で対象地域と区域の細かさを確認します。たとえば日本の<code>jp-n03-y2026-1</code>は都道府県・市区町村、<code>jp-est-y2020-2</code>は町丁・字等の区域を扱います。必要な識別名を控えてください。</span><span data-lang="en">Use the <a href="./mapsets.html">mapset catalog</a> to choose a region and level of detail. For Japan, <code>jp-n03-y2026-1</code> covers prefectures and municipalities; <code>jp-est-y2020-2</code> covers smaller town and sub-town areas. Note the mapset ID you choose.</span></ml-block></p>
+        <p><ml-block><span data-lang="ja"><a href="https://github.com/nyatla/geoputer/releases/tag/v0.1.0">GitHub Release v0.1.0</a>から、識別名と同じ名前のZIP（例：<code>jp-n03-y2026-1.zip</code>）をダウンロードします。ファームウェアのBINではなく、マップセットのZIPを選びます。</span><span data-lang="en">Download the ZIP named after that ID (for example, <code>jp-n03-y2026-1.zip</code>) from <a href="https://github.com/nyatla/geoputer/releases/tag/v0.1.0">GitHub Release v0.1.0</a>. Choose a mapset ZIP, not a firmware BIN.</span></ml-block></p>
+      </section>
+      <section>
+        <h2><ml-text ja="4. SDカードへコピーする" en="4. Copy it to the SD card"></ml-text></h2>
+        <ol>
+          <li><ml-text ja="ZIPと同じ識別名のフォルダを作り、その中にZIPを展開します。ZIP内のファイルをもう一段深いフォルダへ入れないでください。" en="Create a folder with the mapset ID as its name, then extract the ZIP directly into it. Do not add an extra folder level inside it."></ml-text></li>
+          <li><ml-block><span data-lang="ja">そのフォルダをSDカードの<code>/geoputer/dataset/</code>へコピーします。<code>dataset.ini</code>と<code>map.glc</code>が識別名フォルダの直下にあることを確認します。</span><span data-lang="en">Copy that folder to <code>/geoputer/dataset/</code> on the SD card. Check that <code>dataset.ini</code> and <code>map.glc</code> are directly inside the ID folder.</span></ml-block></li>
+          <li><ml-text ja="SDカードを端末へ挿入します。カードがFAT32でない場合や初期構成がない場合は、端末の案内を確認してください。初期構成を作成した後は再起動します。" en="Insert the card into the device. If it is not FAT32-formatted or lacks the initial Geoputer folders, follow the on-device prompt. Restart after creating the initial folders."></ml-text></li>
+        </ol>
+        <p><ml-text ja="SDカード上の配置例：" en="Example SD card layout:"></ml-text></p>
+        <pre class="file-tree">/geoputer/dataset/jp-n03-y2026-1/
+  dataset.ini
+  map.glc
+  N03-20260101.giswordbook
+  N03-20260101.en.giswordbook
+  README.md
+  NOTICE-map.md
+  NOTICE-en.md</pre>
+        <p class="note"><ml-text ja="ZIPに入っているWordbookはまとめてコピーしてください。日本の3セットは日本語と英語、その他のセットは英語を収録します。別のマップセットも識別名ごとのフォルダに置けます。" en="Copy every Wordbook included in the ZIP. The three Japanese mapsets include Japanese and English; the other mapsets include English. Additional mapsets can sit in separate ID folders."></ml-text></p>
+      </section>
+      <section>
+        <h2><ml-text ja="5. 端末で適用する" en="5. Select the mapset on the device"></ml-text></h2>
+        <ol>
+          <li><ml-text ja="通常画面で0を押して設定を開き、「データセット選択」→「データセットを選択」へ進みます。" en="From the main screen, press 0 for Settings, then open データセット選択 (Datasets) → データセットを選択 (Select dataset)."></ml-text></li>
+          <li><ml-text ja="コピーした識別名を選びます。日本語・英語両方のWordbookがある場合は、選択画面の「辞書／WORD」でjaまたはenを選びます。" en="Choose the copied mapset ID. If it has both Japanese and English Wordbooks, choose ja or en in its 辞書 / WORD field."></ml-text></li>
+          <li><ml-text ja="「適用する／Apply」を選び、索引の生成が完了するまで待ちます。設定画面に戻ったら、現在地画面で地名が表示されることを確認します。" en="Choose 適用する / Apply and wait for index creation to finish. Return to the live screen and check that place names appear."></ml-text></li>
+        </ol>
+        <p class="note"><ml-text ja="マップセットを選ばなくてもGPSログは記録できます。地名表示と区域地図には、利用可能なマップセットの選択が必要です。" en="GPS logging also works without a mapset. Place names and the area map require a selected, working mapset."></ml-text></p>
+      </section>
+      <section>
+        <h2><ml-text ja="6. 表示言語と記録" en="6. Display language and logging"></ml-text></h2>
+        <p><ml-text ja="画面の表示言語はWordbookの選択とは別です。0 →「動作設定」→「表示言語」で日本語／Englishを切り替えられます。値は左右キーで変更し、別項目へ移ると確定します。" en="The interface language is separate from the Wordbook choice. The device initially shows Japanese. Press 0 → 動作設定 (Operation) → 表示言語 (Language); use Left/Right to select English, then move to another item to confirm. Choose the en Wordbook in the mapset screen if you also want English place names."></ml-text></p>
+        <p><ml-text ja="屋外でGPSの測位を待ち、GPS画面から記録を開始します。" en="Wait outdoors for a GPS fix, then start recording from the GPS screen."></ml-text></p>
+      </section>
+      <section>
+        <h2><ml-text ja="詳しいマニュアル" en="Detailed manuals"></ml-text></h2>
+        <p><ml-block><span data-lang="ja">SDカードやデータセットの問題、手動書込みは<a href="https://github.com/nyatla/geoputer/blob/master/doc/setup.md">セットアップマニュアル</a>、画面・ログ・設定の操作は<a href="https://github.com/nyatla/geoputer/blob/master/doc/user-manual.md">操作マニュアル</a>にまとめています。</span><span data-lang="en">For SD cards, mapsets and manual flashing, see the <a href="https://github.com/nyatla/geoputer/blob/master/doc/setup.md">setup manual</a>. For screens, logging and settings, see the <a href="https://github.com/nyatla/geoputer/blob/master/doc/user-manual.md">user manual</a>. Both detailed manuals are currently in Japanese.</span></ml-block></p>
+      </section>
+      <section id="manual-flash">
+        <details>
+          <summary><ml-text ja="補足：BINを使って手動で書き込む場合" en="Supplement: manual BIN flashing"></ml-text></summary>
+          <p><ml-block><span data-lang="ja"><a href="https://github.com/nyatla/geoputer/releases/tag/v0.1.0">GitHub Release v0.1.0</a>から<code>geoputer-v0.1.0-m5burner.bin</code>を取得します。esptoolを導入したPCから、端末のポート名を指定してFlash先頭へ書き込めます。</span><span data-lang="en">Download <code>geoputer-v0.1.0-m5burner.bin</code> from <a href="https://github.com/nyatla/geoputer/releases/tag/v0.1.0">GitHub Release v0.1.0</a>. With esptool installed, write it at the start of flash using your device's port.</span></ml-block></p>
+          <pre class="file-tree">python -m esptool --chip esp32s3 --port PORT write_flash 0x0 geoputer-v0.1.0-m5burner.bin</pre>
+          <p class="note"><ml-text ja="PORTは接続した端末のポート名に置き換えてください。standalone-0x10000.binはアプリ領域の更新専用です。Flash先頭やM5Burnerには指定しないでください。" en="Replace PORT with your device's serial port. The standalone-0x10000.bin image updates only the application partition; do not write it at offset 0 or use it in M5Burner."></ml-text></p>
+          <p class="note"><ml-block><span data-lang="ja">自分でビルドする場合は<a href="https://github.com/nyatla/geoputer/blob/master/doc/dev/release.md">リリース作成手順</a>を参照してください。</span><span data-lang="en">To build it yourself, see the <a href="https://github.com/nyatla/geoputer/blob/master/doc/dev/release.md">release build instructions</a>.</span></ml-block></p>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><p>Geoputer · v0.1.0</p><p><ml-block><span data-lang="ja"><a href="https://github.com/nyatla/geoputer">ソースコード・ライセンス</a> · <a href="../galuchat/">Galuchat GIS SDK</a></span><span data-lang="en"><a href="https://github.com/nyatla/geoputer">Source code and licenses</a> · <a href="../galuchat/">Galuchat GIS SDK</a></span></ml-block></p></div></footer>
+</body>
+</html>

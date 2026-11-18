@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja" data-title-ja="Geoputer" data-title-en="Geoputer">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GeoputerはCardputer ADV用のオフラインGPSロガーです。区域名と境界を表示します。" data-description-ja="GeoputerはCardputer ADV用のオフラインGPSロガーです。区域名と境界を表示します。" data-description-en="Geoputer is an offline GPS logger for Cardputer ADV that displays area names and boundaries.">
+  <title>Geoputer</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="../galuchat/assets/machml.min.js"></script>
+  <script src="../galuchat/assets/machml-switch.js"></script>
+  <script src="./screens.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="./">Geoputer</a>
+    <nav class="site-nav" aria-label="主なページ" data-aria-ja="主なページ" data-aria-en="Main pages">
+      <a href="./" aria-current="page"><ml-text ja="概要" en="Overview"></ml-text></a>
+      <a href="./setup.html"><ml-text ja="セットアップ" en="Setup"></ml-text></a>
+      <a href="./mapsets.html"><ml-text ja="マップセット" en="Mapsets"></ml-text></a>
+      <a href="https://github.com/nyatla/geoputer"><ml-text ja="ソースコード" en="Source code"></ml-text></a>
+    </nav>
+    <nav class="language-switch" aria-label="Language / 言語"><button type="button" data-machml-locale="ja">日本語</button><button type="button" data-machml-locale="en">English</button></nav>
+  </div></header>
+  <main class="wrap">
+    <div class="intro">
+      <h1>Geoputer</h1>
+      <p class="lead"><ml-block><span data-lang="ja">Geoputerは、<a href="../galuchat/">Galuchat GIS SDK</a>をM5Stack Cardputer ADVへ組み込んだGPSロガーです。GPSの座標に対応する地名と区域の境界を表示し、測位点をmicroSDカードへ記録します。</span><span data-lang="en">Geoputer is a GPS logger for the M5Stack Cardputer ADV built with <a href="../galuchat/">Galuchat GIS SDK</a>. It displays place names and area boundaries for your GPS position and records fixes to a microSD card.</span></ml-block></p>
+      <p><ml-text ja="地名検索と地図表示には端末内のマップセットを使用します。測位と記録はネットワーク接続なしで動作します。" en="Place lookup and map display use mapsets stored on the device. Positioning and logging work without a network connection."></ml-text></p>
+    </div>
+    <figure class="device-photo"><img src="./assets/device.jpg" width="1533" height="1288" alt="Geoputer on a Cardputer ADV with a GNSS Cap"><figcaption><ml-text ja="Cardputer ADVとGNSS搭載のCap LoRa-1262" en="Cardputer ADV with the GNSS-equipped Cap LoRa-1262"></ml-text></figcaption></figure>
+    <section class="section" id="screens">
+      <h2><ml-text ja="画面イメージ" en="Screens"></ml-text></h2>
+      <div class="screen-carousel" aria-label="Geoputerの画面例" data-aria-ja="Geoputerの画面例" data-aria-en="Geoputer screen examples">
+        <figure class="screen-slide"><img src="./assets/live.png" width="240" height="135" alt="Live screen with place name, coordinates and speed"><figcaption><ml-text ja="現在地" en="Live position"></ml-text></figcaption></figure>
+        <figure class="screen-slide" hidden><img src="./assets/map.png" width="240" height="135" alt="Map of area boundaries around the current position"><figcaption><ml-text ja="区域境界地図" en="Area boundary map"></ml-text></figcaption></figure>
+        <figure class="screen-slide" hidden><img src="./assets/gps.png" width="240" height="135" alt="GPS and recording status"><figcaption><ml-text ja="GPS・記録状態" en="GPS and logging"></ml-text></figcaption></figure>
+        <figure class="screen-slide" hidden><img src="./assets/logs.png" width="240" height="135" alt="List of saved GPS logs"><figcaption><ml-text ja="ログ一覧" en="Saved logs"></ml-text></figcaption></figure>
+        <div class="screen-controls" hidden>
+          <button type="button" id="screen-prev" aria-label="前の画面" data-aria-ja="前の画面" data-aria-en="Previous screen"><ml-text ja="前へ" en="Previous"></ml-text></button>
+          <span id="screen-count" aria-live="polite">1 / 4</span>
+          <button type="button" id="screen-next" aria-label="次の画面" data-aria-ja="次の画面" data-aria-en="Next screen"><ml-text ja="次へ" en="Next"></ml-text></button>
+        </div>
+      </div>
+      <p class="note"><ml-text ja="画面画像はファームウェアの描画処理から生成した表示例です。" en="The screen images are examples generated from the firmware's drawing code."></ml-text></p>
+    </section>
+    <section class="section" id="getting-started">
+      <h2>Getting Started</h2>
+      <p><ml-text ja="Cardputer ADV、GNSS搭載のCap、microSDカードを用意します。M5BurnerのGeoputer公開ページからファームウェアを書き込み、地域に合うマップセットをSDカードへ配置します。" en="Prepare a Cardputer ADV, a GNSS-equipped Cap and a microSD card. Install the firmware from Geoputer's M5Burner page, then copy a suitable regional mapset to the card."></ml-text></p>
+      <p><ml-block><span data-lang="ja"><a href="https://burner.m5stack.com/54NPB2">M5BurnerでGeoputerを開く</a> · <a href="./setup.html">セットアップ手順</a> · <a href="./mapsets.html">マップセット一覧</a></span><span data-lang="en"><a href="https://burner.m5stack.com/54NPB2">Open Geoputer in M5Burner</a> · <a href="./setup.html">Setup guide</a> · <a href="./mapsets.html">Mapset catalog</a></span></ml-block></p>
+      <p class="note"><ml-block><span data-lang="ja">BINを使って手動で書き込む場合は、<a href="./setup.html#manual-flash">補足の手順</a>を参照してください。</span><span data-lang="en">For a manual BIN installation, see the <a href="./setup.html#manual-flash">supplementary instructions</a>.</span></ml-block></p>
+    </section>
+    <section class="section" id="functions">
+      <h2><ml-text ja="実装している機能" en="Features"></ml-text></h2>
+      <dl class="function-list">
+        <div><dt><ml-text ja="現在地" en="Live position"></ml-text></dt><dd><ml-text ja="地名、座標、速度、進行方位、測位状態を表示。" en="Shows place name, coordinates, speed, heading and GPS status."></ml-text></dd></div>
+        <div><dt><ml-text ja="区域地図" en="Area map"></ml-text></dt><dd><ml-text ja="現在地の周辺を境界線で表示。表示倍率を切り替え可能。" en="Draws nearby area boundaries at selectable scales."></ml-text></dd></div>
+        <div><dt><ml-text ja="GPSログ" en="GPS logs"></ml-text></dt><dd><ml-text ja="測位点をmicroSDへ保存し、端末で閲覧・地図再生。GPX・KML・CSVへ書き出し可能。" en="Records fixes to microSD; browse or replay them on the device and export GPX, KML or CSV."></ml-text></dd></div>
+        <div><dt><ml-text ja="区域アラート" en="Area alerts"></ml-text></dt><dd><ml-text ja="区域コードの変化を音で通知。" en="Sounds an alert when the area code changes."></ml-text></dd></div>
+        <div><dt><ml-text ja="ファイル管理" en="File management"></ml-text></dt><dd><ml-text ja="USBマスストレージモードとWi-Fi管理画面を用意。" en="Includes USB mass storage mode and a Wi-Fi management page."></ml-text></dd></div>
+      </dl>
+    </section>
+    <section class="section" id="hardware">
+      <h2><ml-text ja="動作環境" en="Hardware"></ml-text></h2>
+      <dl class="function-list">
+        <div><dt><ml-text ja="本体" en="Device"></ml-text></dt><dd>M5Stack Cardputer ADV</dd></div>
+        <div><dt>GNSS</dt><dd><ml-text ja="Cap LoRa-1262に搭載されたGNSSを使用。LoRa無線機能は使用しません。" en="Uses the GNSS receiver in the Cap LoRa-1262. Its LoRa radio is not used."></ml-text></dd></div>
+        <div><dt><ml-text ja="記憶媒体" en="Storage"></ml-text></dt><dd><ml-text ja="FAT32形式のmicroSDカード" en="FAT32-formatted microSD card"></ml-text></dd></div>
+      </dl>
+      <p class="note"><ml-text ja="外付けGPSは設計対象ですが、現行ファームウェアでは未対応です。" en="External GPS is planned but is not supported by the current firmware."></ml-text></p>
+      <p><ml-block><span data-lang="ja"><a href="https://burner.m5stack.com/54NPB2">M5Burnerで書き込む</a> · <a href="./setup.html">セットアップ手順</a></span><span data-lang="en"><a href="https://burner.m5stack.com/54NPB2">Install with M5Burner</a> · <a href="./setup.html">Setup guide</a></span></ml-block></p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><p>Geoputer · v0.1.0</p><p><ml-block><span data-lang="ja"><a href="https://github.com/nyatla/geoputer">ソースコード・ライセンス</a> · <a href="../galuchat/">Galuchat GIS SDK</a></span><span data-lang="en"><a href="https://github.com/nyatla/geoputer">Source code and licenses</a> · <a href="../galuchat/">Galuchat GIS SDK</a></span></ml-block></p></div></footer>
+</body>
+</html>
