@@ -3,7 +3,7 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "world-2024-geoboundaries-org-cgaz-adm-rev2",
   "sourceArchive": "world-2024-geoboundaries-org-cgaz-adm-rev2.zip",
-  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.7/world-2024-geoboundaries-org-cgaz-adm-rev2.zip",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/world-2024-geoboundaries-org-cgaz-adm-rev2.zip",
   "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,

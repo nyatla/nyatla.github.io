@@ -8,4 +8,4 @@ GitHub Pagesの`/geoputer/`向け静的サイト。日本語・英語の切替�
 python3 geoputer/tools/generate_catalog.py /path/to/geoputer/mapsets
 ```
 
-ファームウェアの書込みは[M5BurnerのGeoputer公開ページ](https://burner.m5stack.com/54NPB2)を主な案内先とする。マップセットZIPと手動書込み用のBINはこのサイトへ追加せず、`nyatla/geoputer`のGitHub Releasesタグ`v0.1.0`へ配置する。サイトのバージョン表記とリリースリンクは、`application/Version.h`と配布タグに合わせて更新する。
+ファームウェアの書込みは[M5BurnerのGeoputer公開ページ](https://burner.m5stack.com/54NPB2)を主な案内先とする。現行ファームウェアはv0.2.0。手動書込み用BINは[GitHub Release v0.2.0](https://github.com/nyatla/geoputer/releases/tag/v0.2.0)へ案内し、M5Burnerではv0.2.0が審査中と表示する。マップセットZIPは引き続きv0.1.0の配布先を参照する。ファームウェアを更新する際は、サイトのバージョン表記とBINのリンクを`application/Version.h`と配布タグに合わせる。

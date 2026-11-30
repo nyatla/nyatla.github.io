@@ -30,17 +30,18 @@
       </section>
       <section>
         <h2><ml-text ja="2. M5Burnerで書き込む" en="2. Install with M5Burner"></ml-text></h2>
+        <p class="note"><ml-block><span data-lang="ja">M5Burnerのv0.2.0は審査中です。v0.2.0を使う場合は、<a href="#manual-flash">BINを使う手順</a>をご覧ください。</span><span data-lang="en">v0.2.0 is pending review on M5Burner. To install v0.2.0, see the <a href="#manual-flash">manual BIN instructions</a>.</span></ml-block></p>
         <ol>
           <li><ml-text ja="Cardputer ADVをUSBケーブルでPCに接続します。" en="Connect the Cardputer ADV to your computer with a USB data cable."></ml-text></li>
           <li><ml-block><span data-lang="ja"><a href="https://burner.m5stack.com/54NPB2">M5BurnerのGeoputer公開ページ</a>を開き、案内に従って書き込みます。</span><span data-lang="en">Open the <a href="https://burner.m5stack.com/54NPB2">Geoputer page in M5Burner</a> and follow its flashing instructions.</span></ml-block></li>
-          <li><ml-text ja="書込み後に端末を起動し、Geoputerの画面が出ることを確認します。" en="Start the device and confirm that the Geoputer screen appears."></ml-text></li>
+          <li><ml-text ja="書込み後に端末を起動します。v0.2.0で時刻の取得を待っている場合は、そのままGPS時刻を待つか、Esc / Delで手動設定へ進みます。" en="Start the device after flashing. If v0.2.0 is waiting for the time, wait for GPS time or press Esc / Del to set it manually."></ml-text></li>
         </ol>
         <p class="note"><ml-text ja="M5Burner用ファームを書き込むと端末内の設定が初期化されます。microSDカード上のファイルは変更されません。" en="Flashing the M5Burner image resets settings stored in the device. It does not change files on the microSD card."></ml-text></p>
       </section>
       <section>
         <h2><ml-text ja="3. マップセットを選んで取得する" en="3. Choose and download a mapset"></ml-text></h2>
         <p><ml-block><span data-lang="ja"><a href="./mapsets.html">マップセット一覧</a>で対象地域と区域の細かさを確認します。たとえば日本の<code>jp-n03-y2026-1</code>は都道府県・市区町村、<code>jp-est-y2020-2</code>は町丁・字等の区域を扱います。必要な識別名を控えてください。</span><span data-lang="en">Use the <a href="./mapsets.html">mapset catalog</a> to choose a region and level of detail. For Japan, <code>jp-n03-y2026-1</code> covers prefectures and municipalities; <code>jp-est-y2020-2</code> covers smaller town and sub-town areas. Note the mapset ID you choose.</span></ml-block></p>
-        <p><ml-block><span data-lang="ja"><a href="https://github.com/nyatla/geoputer/releases/tag/v0.1.0">GitHub Release v0.1.0</a>から、識別名と同じ名前のZIP（例：<code>jp-n03-y2026-1.zip</code>）をダウンロードします。ファームウェアのBINではなく、マップセットのZIPを選びます。</span><span data-lang="en">Download the ZIP named after that ID (for example, <code>jp-n03-y2026-1.zip</code>) from <a href="https://github.com/nyatla/geoputer/releases/tag/v0.1.0">GitHub Release v0.1.0</a>. Choose a mapset ZIP, not a firmware BIN.</span></ml-block></p>
+        <p><ml-block><span data-lang="ja"><a href="https://github.com/nyatla/geoputer/releases/tag/v0.1.0">GitHub Release v0.1.0</a>から、識別名と同じ名前のZIP（例：<code>jp-n03-y2026-1.zip</code>）をダウンロードします。v0.2.0でも導入済みのマップセットをそのまま使えます。</span><span data-lang="en">Download the ZIP named after that ID (for example, <code>jp-n03-y2026-1.zip</code>) from <a href="https://github.com/nyatla/geoputer/releases/tag/v0.1.0">GitHub Release v0.1.0</a>. If you already have a mapset installed, you can keep using it with v0.2.0.</span></ml-block></p>
       </section>
       <section>
         <h2><ml-text ja="4. SDカードへコピーする" en="4. Copy it to the SD card"></ml-text></h2>
@@ -63,7 +64,7 @@
       <section>
         <h2><ml-text ja="5. 端末で適用する" en="5. Select the mapset on the device"></ml-text></h2>
         <ol>
-          <li><ml-text ja="通常画面で0を押して設定を開き、「データセット選択」→「データセットを選択」へ進みます。" en="From the main screen, press 0 for Settings, then open データセット選択 (Datasets) → データセットを選択 (Select dataset)."></ml-text></li>
+          <li><ml-text ja="通常画面で0を押して設定を開き、v0.2.0では「データセット」→「切り替え」、v0.1.0では「データセット選択」→「データセットを選択」へ進みます。" en="From the main screen, press 0 for Settings. In v0.2.0, choose データセット (Datasets) → 切り替え (Switch dataset). In v0.1.0, choose データセット選択 (Datasets) → データセットを選択 (Select dataset)."></ml-text></li>
           <li><ml-text ja="コピーした識別名を選びます。日本語・英語両方のWordbookがある場合は、選択画面の「辞書／WORD」でjaまたはenを選びます。" en="Choose the copied mapset ID. If it has both Japanese and English Wordbooks, choose ja or en in its 辞書 / WORD field."></ml-text></li>
           <li><ml-text ja="「適用する／Apply」を選び、索引の生成が完了するまで待ちます。設定画面に戻ったら、現在地画面で地名が表示されることを確認します。" en="Choose 適用する / Apply and wait for index creation to finish. Return to the live screen and check that place names appear."></ml-text></li>
         </ol>
@@ -81,14 +82,14 @@
       <section id="manual-flash">
         <details>
           <summary><ml-text ja="補足：BINを使って手動で書き込む場合" en="Supplement: manual BIN flashing"></ml-text></summary>
-          <p><ml-block><span data-lang="ja"><a href="https://github.com/nyatla/geoputer/releases/tag/v0.1.0">GitHub Release v0.1.0</a>から<code>geoputer-v0.1.0-m5burner.bin</code>を取得します。esptoolを導入したPCから、端末のポート名を指定してFlash先頭へ書き込めます。</span><span data-lang="en">Download <code>geoputer-v0.1.0-m5burner.bin</code> from <a href="https://github.com/nyatla/geoputer/releases/tag/v0.1.0">GitHub Release v0.1.0</a>. With esptool installed, write it at the start of flash using your device's port.</span></ml-block></p>
-          <pre class="file-tree">python -m esptool --chip esp32s3 --port PORT write_flash 0x0 geoputer-v0.1.0-m5burner.bin</pre>
+          <p><ml-block><span data-lang="ja"><a href="https://github.com/nyatla/geoputer/releases/tag/v0.2.0">GitHub Release v0.2.0</a>から<code>geoputer-v0.2.0-m5burner.bin</code>を取得します。esptoolを導入したPCから、端末のポート名を指定してFlash先頭へ書き込めます。</span><span data-lang="en">Download <code>geoputer-v0.2.0-m5burner.bin</code> from <a href="https://github.com/nyatla/geoputer/releases/tag/v0.2.0">GitHub Release v0.2.0</a>. With esptool installed, write it at the start of flash using your device's port.</span></ml-block></p>
+          <pre class="file-tree">python -m esptool --chip esp32s3 --port PORT write_flash 0x0 geoputer-v0.2.0-m5burner.bin</pre>
           <p class="note"><ml-text ja="PORTは接続した端末のポート名に置き換えてください。standalone-0x10000.binはアプリ領域の更新専用です。Flash先頭やM5Burnerには指定しないでください。" en="Replace PORT with your device's serial port. The standalone-0x10000.bin image updates only the application partition; do not write it at offset 0 or use it in M5Burner."></ml-text></p>
           <p class="note"><ml-block><span data-lang="ja">自分でビルドする場合は<a href="https://github.com/nyatla/geoputer/blob/master/doc/dev/release.md">リリース作成手順</a>を参照してください。</span><span data-lang="en">To build it yourself, see the <a href="https://github.com/nyatla/geoputer/blob/master/doc/dev/release.md">release build instructions</a>.</span></ml-block></p>
         </details>
       </section>
     </div>
   </main>
-  <footer class="site-footer"><div class="wrap footer-inner"><p>Geoputer · v0.1.0</p><p><ml-block><span data-lang="ja"><a href="https://github.com/nyatla/geoputer">ソースコード・ライセンス</a> · <a href="../galuchat/">Galuchat GIS SDK</a></span><span data-lang="en"><a href="https://github.com/nyatla/geoputer">Source code and licenses</a> · <a href="../galuchat/">Galuchat GIS SDK</a></span></ml-block></p></div></footer>
+  <footer class="site-footer"><div class="wrap footer-inner"><p>Geoputer · v0.2.0</p><p><ml-block><span data-lang="ja"><a href="https://github.com/nyatla/geoputer">ソースコード・ライセンス</a> · <a href="../galuchat/">Galuchat GIS SDK</a></span><span data-lang="en"><a href="https://github.com/nyatla/geoputer">Source code and licenses</a> · <a href="../galuchat/">Galuchat GIS SDK</a></span></ml-block></p></div></footer>
 </body>
 </html>

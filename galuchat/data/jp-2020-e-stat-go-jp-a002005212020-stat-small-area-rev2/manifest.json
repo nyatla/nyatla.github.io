@@ -3,7 +3,7 @@
   "type": "galuchat-gis-dataset-subset",
   "id": "jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2",
   "sourceArchive": "jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2.zip",
-  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.6/jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2.zip",
+  "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2.zip",
   "sdkVersion": "0.2.8",
   "formats": {
     "wgsmapset": 3,
@@ -122,7 +122,7 @@
       }
     ]
   },
-  "subdivisionReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.6/jp-2020-e-stat-go-jp-a002005212020-stat-small-area-subdiv-rev2.zip",
+  "subdivisionReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/jp-2020-e-stat-go-jp-a002005212020-stat-small-area-subdiv-rev2.zip",
   "languagePack": {
     "archive": "galuchat-languagepack-en-rev2.zip",
     "sourceReleaseUrl": "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/galuchat-languagepack-en-rev2.zip"

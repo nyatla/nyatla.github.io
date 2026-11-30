@@ -42,7 +42,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2",
-    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.6/jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2.zip",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/jp-2020-e-stat-go-jp-a002005212020-stat-small-area-rev2.zip",
     title: ["日本の町丁・字等境界（2020）", "Japanese town-block and small-area boundaries (2020)"],
     description: ["町丁・字等の小地域を表示します。", "Explore town blocks and census small areas."],
     area: ["対象: 日本の町丁・字等境界", "Coverage: Japan's town blocks and census small areas"],
@@ -55,7 +55,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "jp-2026-nyatla-jp-estat-coastline-rev2",
-    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.6/jp-2026-nyatla-jp-estat-coastline-rev2.zip",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/jp-2026-nyatla-jp-estat-coastline-rev2.zip",
     title: ["日本の海岸線反映区域（2026・2020）", "Japan coastline-adjusted areas (2026 and 2020)"],
     description: ["2026年版の行政区域と2020年の町丁・字等境界を統合した区域を表示します。", "Explore areas combining 2026 administrative boundaries with 2020 census small-area boundaries."],
     area: ["対象: 日本の海岸線反映区域", "Coverage: Japan's coastline-adjusted areas"],
@@ -107,7 +107,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "us-2025-census-gov-tl-stat-cousub-rev1",
-    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.6/us-2025-census-gov-tl-stat-cousub-rev1.zip",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/us-2025-census-gov-tl-stat-cousub-rev1.zip",
     title: ["米国のCounty Subdivision境界（2025）", "U.S. county subdivision boundaries (2025)"],
     description: ["州・County・County Subdivisionの区域と、County／末端区域の種別を表示します。", "Explore State, County, and County Subdivision areas, with county and subdivision type attributes."],
     area: ["対象: 米国50州・DC・Puerto Rico・4つのIsland Areas", "Coverage: the 50 U.S. states, DC, Puerto Rico, and four Island Areas"],
@@ -151,7 +151,7 @@ window.GaluchatMapDatasets = [
   },
   {
     id: "world-2024-geoboundaries-org-cgaz-adm-rev2",
-    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.7/world-2024-geoboundaries-org-cgaz-adm-rev2.zip",
+    sourceReleaseUrl: "https://github.com/nyatla/galuchat-gis-sdk/releases/download/v0.2.8/world-2024-geoboundaries-org-cgaz-adm-rev2.zip",
     title: ["世界の行政区域（2024）", "Administrative areas worldwide (2024)"],
     description: ["国と、各地域で利用可能な最詳細の行政区域を表示します。", "Explore countries and the most detailed available administrative area in each region."],
     area: ["対象: 世界の行政区域（地域によって粒度が異なります）", "Coverage: worldwide administrative areas (detail varies by region)"],
